@@ -1,0 +1,203 @@
+# Paint Fiction — Goth Vocabulary Acquisition
+
+## Objective
+
+Research, extract and curate 1,000 unique lexical entries for the Goth dimension of Paint Fiction, a deterministic procedural color-naming application.
+
+## Sources
+
+Primary lexical repository: Open English WordNet.
+
+
+
+[https://en-word.net/](https://en-word.net/)\
+[https://github.com/globalwordnet/english-wordnet](https://github.com/globalwordnet/english-wordnet)
+
+
+
+Secondary phonetic repository: Carnegie Mellon Pronouncing Dictionary.
+
+
+
+[https://github.com/cmusphinx/cmudict](https://github.com/cmusphinx/cmudict)
+
+
+
+Retrieve vocabulary and pronunciation data from the actual source datasets. Do not fabricate lexical provenance or phonetic records.
+
+
+
+Record dataset versions, source URLs, licensing requirements, source fingerprints and extraction methodology.
+
+## Creative philosophy
+
+Paint Fiction explores the relationship between color, language, memory and human imagination.
+
+
+
+The objective is to create conditions for unexpected emotional associations, including involuntary autobiographical memory, through constrained serendipity.
+
+- Evocation over description.
+- Specificity over abstraction.
+- Resonance over agreement.
+- Serendipity over predictability.
+- Musicality without predictability.
+
+Nonsense is permissible. Banality is undesirable.
+
+## Creative dimension: Goth
+
+Explore the intersection of mortality, beauty, mystery, ritual, vulnerability and dark romanticism.
+
+
+
+Draw vocabulary from the following semantic territories without restricting exploration exclusively to them:
+
+- Victorian mourning customs
+- Funerary objects and occupations
+- Ecclesiastical architecture and furnishings
+- Religious ceremony and ritual
+- Superstition and folklore
+- Medieval artifacts
+- Anatomy and antiquated medicine
+- Apothecaries and remedies
+- Cemetery landscapes
+- Decaying aristocratic grandeur
+- Abandoned estates
+- Dark romantic literature
+- Occult traditions
+- Historical conflict and its human consequences
+- Celestial phenomena
+- Nocturnal creatures
+- Botanical decay
+- Antique textiles and garments
+- Relics and personal mementos
+- Spiritual uncertainty
+- Grief, longing and remembrance
+- The passage of time
+
+Follow unexpected conceptual relationships within WordNet. Actively explore beyond the initial editorial search seeds.
+
+## Editorial direction
+
+Favor the specificity of a reliquary over the abstraction of darkness.
+
+
+
+Favor a sexton over a generic reference to death.
+
+
+
+Favor a mourning brooch over a generic expression of sorrow.
+
+
+
+Do not reduce Goth to Halloween imagery, fantasy creatures or stereotypical gothic fashion.
+
+
+
+Include tenderness, innocence, faded beauty and solemn dignity alongside unsettling and macabre vocabulary.
+
+
+
+Explore the tension between the sacred and the mundane, the beautiful and the disturbing, the living and the inanimate.
+
+
+
+Maintain vocabulary capable of evoking associations across the entire color spectrum, including pale, bright and neutral colors.
+
+
+
+Avoid excessive reliance on predictable terms such as midnight, shadow, blood, raven, darkness and eternal.
+
+
+
+Our creative benchmark is Gettysburg Gauze: two independently meaningful words whose juxtaposition evokes a powerful historical, visual and emotional association.
+
+
+
+Do not reproduce this benchmark as a predefined name.
+
+## Acquisition requirements
+
+Extract 1,000 unique lexical entries:
+
+- Approximately 700 nouns and noun compounds.
+- Approximately 300 adjectives and grammatically suitable modifiers.
+
+Favor specific, recognizable vocabulary over decorative abstractions.
+
+
+
+Established multiword lexical entries are acceptable.
+
+
+
+Do not require every entry to have an intrinsic color association.
+
+
+
+Do not generate finished paint names.
+
+
+
+Preserve opportunities for semantic dissonance, melancholy, tenderness, discomfort, humor and absurdity.
+
+## Phonetic enrichment
+
+Using CMUdict, programmatically enrich eligible lexical entries with:
+
+- ARPABET pronunciation.
+- Initial phonetic sound.
+- Rhyme key derived from the final stressed vowel and subsequent phonemes.
+- Syllable count.
+- Alternative pronunciations where available.
+
+Preserve entries that lack pronunciation records.
+
+
+
+Do not invent pronunciations or bias vocabulary acquisition toward rhyming or alliterative words.
+
+## Editorial quality control
+
+Remove duplicates, unnecessary inflections, excessively obscure terminology and gratuitously offensive vocabulary.
+
+
+
+Avoid overrepresentation of any single semantic territory.
+
+
+
+Do not excessively sanitize unsettling or macabre associations.
+
+
+
+Clearly distinguish externally sourced vocabulary from any AI-generated additions.
+
+## Deliverables
+
+Provide a downloadable ZIP archive containing:
+
+1. goth_vocabulary.json
+2. goth_vocabulary.csv
+3. editorial_sample_50.csv
+4. counts.json
+5. README.md documenting provenance and methodology.
+6. Reproducible acquisition and enrichment scripts.
+7. Editorial search seeds.
+8. Applicable source citations and license notices.
+
+Maintain compatibility with the vocabulary interchange structure established by the Paint Fiction Grunge acquisition.
+
+
+
+Report actual measured counts, phonetic coverage and the proportion of entries discovered through lexical graph exploration versus direct editorial seed matching.
+
+
+
+If a source dataset cannot be accessed, report the limitation rather than fabricating results.
+
+
+
+Do not modify the Paint Fiction application.

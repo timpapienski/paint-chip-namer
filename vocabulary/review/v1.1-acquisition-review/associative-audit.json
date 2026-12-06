@@ -1,0 +1,3025 @@
+{
+  "submitted": 1000,
+  "unique_spellings": 1000,
+  "counts": {
+    "total": 1000,
+    "categories": {
+      "noun": 1000,
+      "adjective": 0
+    },
+    "exact_pronunciation_entries": 896,
+    "missing_pronunciation_entries": 104,
+    "graph_discoveries": 361,
+    "editorial_seed_matches": 639
+  },
+  "graph_paths_verified": 361,
+  "entries_with_alternates": 92,
+  "unique_verified_territories": {
+    "Architecture and inhabited environments": 75,
+    "Bureaucracy and institutions": 71,
+    "Childhood and education": 60,
+    "Clothing and possessions": 68,
+    "Commerce and employment": 72,
+    "Communication and technology": 74,
+    "Domestic life": 65,
+    "Food and hospitality": 70,
+    "Human relationships and social circumstances": 59,
+    "Miscellaneous human artifacts": 66,
+    "Nature and living things": 61,
+    "Public life": 66,
+    "Recreation and culture": 67,
+    "Time change and life events": 63,
+    "Travel and transportation": 63
+  },
+  "territory_lexfiles": {
+    "Architecture and inhabited environments": {
+      "noun.artifact": 75
+    },
+    "Bureaucracy and institutions": {
+      "noun.communication": 43,
+      "noun.group": 8,
+      "noun.person": 13,
+      "noun.artifact": 3,
+      "noun.act": 3,
+      "noun.possession": 1
+    },
+    "Childhood and education": {
+      "noun.artifact": 45,
+      "noun.person": 6,
+      "noun.act": 2,
+      "noun.group": 2,
+      "noun.communication": 4,
+      "noun.location": 1
+    },
+    "Clothing and possessions": {
+      "noun.artifact": 68
+    },
+    "Commerce and employment": {
+      "noun.act": 2,
+      "noun.person": 30,
+      "noun.artifact": 39,
+      "noun.communication": 1
+    },
+    "Communication and technology": {
+      "noun.artifact": 70,
+      "noun.communication": 4
+    },
+    "Domestic life": {
+      "noun.artifact": 65
+    },
+    "Food and hospitality": {
+      "noun.artifact": 41,
+      "noun.person": 6,
+      "noun.food": 23
+    },
+    "Human relationships and social circumstances": {
+      "noun.person": 50,
+      "noun.group": 7,
+      "noun.communication": 1,
+      "noun.act": 1
+    },
+    "Miscellaneous human artifacts": {
+      "noun.artifact": 66
+    },
+    "Nature and living things": {
+      "noun.plant": 10,
+      "noun.object": 24,
+      "noun.substance": 5,
+      "noun.location": 3,
+      "noun.artifact": 7,
+      "noun.animal": 10,
+      "noun.group": 1,
+      "noun.phenomenon": 1
+    },
+    "Public life": {
+      "noun.artifact": 41,
+      "noun.location": 4,
+      "noun.person": 11,
+      "noun.act": 4,
+      "noun.group": 5,
+      "noun.communication": 1
+    },
+    "Recreation and culture": {
+      "noun.artifact": 61,
+      "noun.act": 2,
+      "noun.communication": 4
+    },
+    "Time change and life events": {
+      "noun.act": 41,
+      "noun.event": 14,
+      "noun.time": 5,
+      "noun.artifact": 1,
+      "noun.communication": 2
+    },
+    "Travel and transportation": {
+      "noun.artifact": 58,
+      "noun.communication": 2,
+      "noun.act": 2,
+      "noun.person": 1
+    }
+  },
+  "licenses": {
+    "matches_pinned_notices": {
+      "oewn": [
+        "WORDNET_LICENSE.md"
+      ],
+      "princeton": [],
+      "citation": [],
+      "cmudict": [
+        "CMUDICT_LICENSE.txt"
+      ]
+    },
+    "supplied": [
+      "CMUDICT_LICENSE.txt",
+      "WORDNET_LICENSE.md"
+    ]
+  },
+  "package_manifest": {
+    "manifest": null,
+    "files_checked": 0,
+    "mismatches": []
+  },
+  "findings": {
+    "polysemous": [
+      "attic",
+      "basement",
+      "beam",
+      "building",
+      "column",
+      "cornice",
+      "den",
+      "drawing room",
+      "entrance",
+      "garden",
+      "landing",
+      "molding",
+      "niche",
+      "nook",
+      "observatory",
+      "panel",
+      "parlor",
+      "passage",
+      "passageway",
+      "pillar",
+      "planetarium",
+      "portal",
+      "quoin",
+      "rafter",
+      "ramp",
+      "room",
+      "sash",
+      "shoring",
+      "shutter",
+      "sill",
+      "stud",
+      "studio",
+      "study",
+      "suite",
+      "threshold",
+      "topiary",
+      "tower",
+      "transom",
+      "truss",
+      "vestibule",
+      "wainscot",
+      "wall",
+      "well",
+      "window",
+      "wing",
+      "agency",
+      "application",
+      "auditor",
+      "ballot",
+      "binder",
+      "board",
+      "certificate",
+      "commissioner",
+      "committee",
+      "contract",
+      "deed",
+      "department",
+      "director",
+      "enactment",
+      "endorsement",
+      "envelope",
+      "file",
+      "folder",
+      "form",
+      "indenture",
+      "indictment",
+      "inspector",
+      "judge",
+      "jury",
+      "lease",
+      "loophole",
+      "mandate",
+      "pardon",
+      "passport",
+      "patent",
+      "payroll",
+      "permit",
+      "petition",
+      "probate",
+      "record",
+      "registrar",
+      "registration",
+      "report",
+      "repository",
+      "reprieve",
+      "rubber stamp",
+      "seal",
+      "stamp",
+      "stub",
+      "summons",
+      "superintendent",
+      "tally",
+      "testament",
+      "testimony",
+      "voucher",
+      "warrant",
+      "balloon",
+      "chancellor",
+      "compass",
+      "crib",
+      "detention",
+      "doll",
+      "dollhouse",
+      "game",
+      "kaleidoscope",
+      "kite",
+      "locker",
+      "marble",
+      "notebook",
+      "outing",
+      "pacifier",
+      "pencil",
+      "playground",
+      "pupil",
+      "rattle",
+      "ruler",
+      "sandbox",
+      "schoolmaster",
+      "scooter",
+      "slide",
+      "swing",
+      "toy",
+      "yardstick",
+      "yearbook",
+      "apron",
+      "belt",
+      "boot",
+      "bracelet",
+      "cardigan",
+      "glove",
+      "jacket",
+      "knickers",
+      "lining",
+      "livery",
+      "Loafer",
+      "mantilla",
+      "muffler",
+      "overcoat",
+      "pantaloon",
+      "pendant",
+      "pin",
+      "pocket",
+      "portmanteau",
+      "purse",
+      "regalia",
+      "ring",
+      "scarf",
+      "shaver",
+      "skirt",
+      "sneaker",
+      "sweater",
+      "tweed",
+      "veil",
+      "weekender",
+      "auction",
+      "baker",
+      "bulletin board",
+      "butcher",
+      "cashier",
+      "clerk",
+      "cobbler",
+      "commissary",
+      "counter",
+      "cubicle",
+      "florist",
+      "haberdashery",
+      "jeweler",
+      "ledger",
+      "marketplace",
+      "mechanic",
+      "mill",
+      "newsroom",
+      "office",
+      "outfitter",
+      "receipt",
+      "salon",
+      "sawmill",
+      "secretary",
+      "shop",
+      "till",
+      "workshop",
+      "antenna",
+      "computer",
+      "dial",
+      "facsimile",
+      "filter",
+      "flasher",
+      "joystick",
+      "keyboard",
+      "lithograph",
+      "mainframe",
+      "monitor",
+      "mouse",
+      "mouthpiece",
+      "playback",
+      "plotter",
+      "printer",
+      "prism",
+      "readout",
+      "receiver",
+      "recorder",
+      "rectifier",
+      "register",
+      "router",
+      "scanner",
+      "server",
+      "slate",
+      "stereo",
+      "telephone",
+      "television",
+      "timer",
+      "transmitter",
+      "tuner",
+      "videotape",
+      "appliance",
+      "bedding",
+      "blanket",
+      "bowl",
+      "broom",
+      "curtain",
+      "cushion",
+      "dipper",
+      "dispenser",
+      "divan",
+      "doormat",
+      "drawer",
+      "dustpan",
+      "hinge",
+      "kettle",
+      "napkin",
+      "radiator",
+      "screwdriver",
+      "scuttle",
+      "sink",
+      "stool",
+      "toaster",
+      "wardrobe",
+      "washbasin",
+      "whisk",
+      "wrench",
+      "bill",
+      "buffet",
+      "canteen",
+      "casserole",
+      "delicatessen",
+      "diner",
+      "dishwasher",
+      "dumpling",
+      "flatware",
+      "goblet",
+      "Host",
+      "hostel",
+      "hostess",
+      "jug",
+      "loaf",
+      "meal",
+      "menu",
+      "mug",
+      "oatmeal",
+      "patty",
+      "pitcher",
+      "platter",
+      "poacher",
+      "pottage",
+      "rotisserie",
+      "saloon",
+      "saucer",
+      "smorgasbord",
+      "tumbler",
+      "waiter",
+      "wrap",
+      "acquaintance",
+      "colleague",
+      "companion",
+      "godfather",
+      "guest",
+      "nanny",
+      "neighbor",
+      "parent",
+      "patron",
+      "quartet",
+      "recipient",
+      "resident",
+      "salute",
+      "spectator",
+      "stroller",
+      "tenant",
+      "tribe",
+      "trio",
+      "triplet",
+      "tryst",
+      "Twin",
+      "uncle",
+      "vigil",
+      "ward",
+      "anvil",
+      "bit",
+      "bolt",
+      "brace",
+      "die",
+      "drill",
+      "fixture",
+      "harness",
+      "jack",
+      "lever",
+      "mallet",
+      "nut",
+      "plane",
+      "rasp",
+      "rivet",
+      "saw",
+      "scissors",
+      "screw",
+      "shoebox",
+      "shuttle",
+      "snare",
+      "snuffer",
+      "soapbox",
+      "spatula",
+      "spike",
+      "stave",
+      "stoup",
+      "stylus",
+      "tackle",
+      "teacup",
+      "throttle",
+      "tiller",
+      "tinderbox",
+      "toggle",
+      "token",
+      "ventilator",
+      "washboard",
+      "washer",
+      "wick",
+      "yarn",
+      "yoke",
+      "bluff",
+      "branch",
+      "burr",
+      "clay",
+      "clearing",
+      "creek",
+      "ditch",
+      "mound",
+      "nest",
+      "oak",
+      "pasture",
+      "pine",
+      "puddle",
+      "quarry",
+      "quill",
+      "redpoll",
+      "reef",
+      "ridge",
+      "rill",
+      "shamrock",
+      "silkworm",
+      "slough",
+      "soil",
+      "stream",
+      "swamp",
+      "thrush",
+      "weed",
+      "bench",
+      "caretaker",
+      "carnival",
+      "cortege",
+      "courthouse",
+      "festival",
+      "fountain",
+      "hydrant",
+      "mailbox",
+      "monument",
+      "parade",
+      "park",
+      "pavement",
+      "plaque",
+      "platform",
+      "plaza",
+      "Post Office",
+      "privy",
+      "procession",
+      "ranger",
+      "sanitation",
+      "sculpture",
+      "spigot",
+      "terminus",
+      "amusement",
+      "balcony",
+      "box office",
+      "camera",
+      "cinema",
+      "craft",
+      "deuce",
+      "drumstick",
+      "film",
+      "fingerboard",
+      "flute",
+      "hobby",
+      "joker",
+      "loge",
+      "masquerade",
+      "multiplex",
+      "opera",
+      "orchestra",
+      "parquet",
+      "projector",
+      "reel",
+      "score",
+      "screen",
+      "singleton",
+      "spotlight",
+      "stage",
+      "theater",
+      "turntable",
+      "viola",
+      "absence",
+      "accident",
+      "appointment",
+      "arrival",
+      "audition",
+      "cancellation",
+      "closing",
+      "commencement",
+      "dedication",
+      "delay",
+      "departure",
+      "dismissal",
+      "examination",
+      "holiday",
+      "homecoming",
+      "immigration",
+      "inauguration",
+      "leave",
+      "migration",
+      "milestone",
+      "opening",
+      "performance",
+      "postmortem",
+      "postponement",
+      "promotion",
+      "rebirth",
+      "recitation",
+      "reconstruction",
+      "rehabilitation",
+      "rehearsal",
+      "reinstatement",
+      "reparation",
+      "resignation",
+      "retirement",
+      "retrieval",
+      "return",
+      "reunion",
+      "rite",
+      "salvage",
+      "severance",
+      "shipwreck",
+      "suspension",
+      "transfer",
+      "trial",
+      "vacation",
+      "wreck",
+      "bus",
+      "caboose",
+      "carriage",
+      "cruiser",
+      "dashboard",
+      "depot",
+      "fender",
+      "ferry",
+      "galley",
+      "helm",
+      "lorry",
+      "navigation",
+      "pier",
+      "pontoon",
+      "raft",
+      "runway",
+      "scow",
+      "steamroller",
+      "subway",
+      "ticket",
+      "train",
+      "tram",
+      "trestle",
+      "wagon",
+      "wherry"
+    ],
+    "high_polysemy": [
+      {
+        "text": "column",
+        "territory": "Architecture and inhabited environments",
+        "sense_count": 9,
+        "selected": [
+          "a vertical glass tube used in column chromatography; a mixture is poured in the top and washed through a stationary substance where components of the mixture are adsorbed selectively to form colored bands"
+        ],
+        "alternatives": [
+          {
+            "synset": "08446009-n",
+            "definition": [
+              "a line of units following one after another"
+            ]
+          },
+          {
+            "synset": "08450585-n",
+            "definition": [
+              "a vertical array of numbers or other information"
+            ]
+          },
+          {
+            "synset": "13923115-n",
+            "definition": [
+              "anything that approximates the shape of a column or tower"
+            ]
+          },
+          {
+            "synset": "06279220-n",
+            "definition": [
+              "an article giving opinions or perspectives"
+            ]
+          },
+          {
+            "synset": "03078384-n",
+            "definition": [
+              "a vertical cylindrical structure standing alone and not supporting anything (such as a monument)"
+            ]
+          },
+          {
+            "synset": "03077981-n",
+            "definition": [
+              "(architecture) a tall vertical cylindrical structure standing upright and used to support a structure"
+            ]
+          },
+          {
+            "synset": "06279010-n",
+            "definition": [
+              "a page or text that is vertically divided"
+            ]
+          },
+          {
+            "synset": "05593649-n",
+            "definition": [
+              "any tubular or pillar-like supporting structure in the body"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "panel",
+        "territory": "Architecture and inhabited environments",
+        "sense_count": 8,
+        "selected": [
+          "sheet that forms a distinct (usually flat and rectangular) section or component of something"
+        ],
+        "alternatives": [
+          {
+            "synset": "08431764-n",
+            "definition": [
+              "a committee appointed to judge a competition"
+            ]
+          },
+          {
+            "synset": "08431565-n",
+            "definition": [
+              "(law) a group of people summoned for jury service (from whom a jury will be chosen)"
+            ]
+          },
+          {
+            "synset": "08431338-n",
+            "definition": [
+              "a group of people gathered for a special purpose as to plan or discuss an issue or judge a contest etc"
+            ]
+          },
+          {
+            "synset": "03888043-n",
+            "definition": [
+              "a soft pad placed under a saddle"
+            ]
+          },
+          {
+            "synset": "03453197-n",
+            "definition": [
+              "a piece of cloth that is generally triangular or tapering; used in making garments or umbrellas or sails"
+            ]
+          },
+          {
+            "synset": "03191952-n",
+            "definition": [
+              "(computer science) a small temporary window in a graphical user interface that appears in order to request information from the user; after the information has been provided the user dismisses the box with ‘okay’ or ‘cancel’"
+            ]
+          },
+          {
+            "synset": "03102791-n",
+            "definition": [
+              "electrical device consisting of a flat insulated surface that contains switches and dials and meters for controlling other electrical devices"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "passage",
+        "territory": "Architecture and inhabited environments",
+        "sense_count": 10,
+        "selected": [
+          "a way through or along which someone or something may pass"
+        ],
+        "alternatives": [
+          {
+            "synset": "00201907-n",
+            "definition": [
+              "the act of passing from one state or place to the next"
+            ]
+          },
+          {
+            "synset": "06411914-n",
+            "definition": [
+              "a section of text; particularly a section of medium length"
+            ]
+          },
+          {
+            "synset": "01129177-n",
+            "definition": [
+              "the passing of a law by a legislative body"
+            ]
+          },
+          {
+            "synset": "00309941-n",
+            "definition": [
+              "a journey usually by ship"
+            ]
+          },
+          {
+            "synset": "07058663-n",
+            "definition": [
+              "a short section of a musical composition"
+            ]
+          },
+          {
+            "synset": "05255524-n",
+            "definition": [
+              "a path or channel or duct through or along which something may pass"
+            ]
+          },
+          {
+            "synset": "00867278-n",
+            "definition": [
+              "a bodily reaction of changing from one place or stage to another"
+            ]
+          },
+          {
+            "synset": "07325260-n",
+            "definition": [
+              "the motion of one object relative to another"
+            ]
+          },
+          {
+            "synset": "00318861-n",
+            "definition": [
+              "the act of passing something to another person"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "study",
+        "territory": "Architecture and inhabited environments",
+        "sense_count": 10,
+        "selected": [
+          "a room used for reading and writing and studying"
+        ],
+        "alternatives": [
+          {
+            "synset": "00645746-n",
+            "definition": [
+              "a detailed critical inspection"
+            ]
+          },
+          {
+            "synset": "05763880-n",
+            "definition": [
+              "applying the mind to learning and understanding a subject (especially by reading)"
+            ]
+          },
+          {
+            "synset": "07233130-n",
+            "definition": [
+              "a written document describing the findings of some individual or group"
+            ]
+          },
+          {
+            "synset": "05713302-n",
+            "definition": [
+              "a state of deep mental absorption"
+            ]
+          },
+          {
+            "synset": "06005806-n",
+            "definition": [
+              "a branch of knowledge"
+            ]
+          },
+          {
+            "synset": "04234206-n",
+            "definition": [
+              "preliminary drawing for later elaboration"
+            ]
+          },
+          {
+            "synset": "05792247-n",
+            "definition": [
+              "attentive consideration and meditation"
+            ]
+          },
+          {
+            "synset": "10685903-n",
+            "definition": [
+              "someone who memorizes quickly and easily (as the lines for a part in a play)"
+            ]
+          },
+          {
+            "synset": "07062685-n",
+            "definition": [
+              "a composition intended to develop one aspect of the performer's technique"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "wall",
+        "territory": "Architecture and inhabited environments",
+        "sense_count": 8,
+        "selected": [
+          "an architectural partition with a height and length greater than its thickness; used to divide or enclose an area or to support another structure"
+        ],
+        "alternatives": [
+          {
+            "synset": "09497292-n",
+            "definition": [
+              "anything that suggests a wall in structure or function or effect"
+            ]
+          },
+          {
+            "synset": "05612009-n",
+            "definition": [
+              "(anatomy) a layer (a lining or membrane) that encloses a structure"
+            ]
+          },
+          {
+            "synset": "14588360-n",
+            "definition": [
+              "a difficult or awkward situation"
+            ]
+          },
+          {
+            "synset": "09497542-n",
+            "definition": [
+              "a vertical (or almost vertical) smooth rock face (as of a cave or mountain)"
+            ]
+          },
+          {
+            "synset": "04555107-n",
+            "definition": [
+              "a layer of material that encloses space"
+            ]
+          },
+          {
+            "synset": "04554878-n",
+            "definition": [
+              "a masonry fence (as around an estate or garden)"
+            ]
+          },
+          {
+            "synset": "04058937-n",
+            "definition": [
+              "an embankment built around a space for defensive purposes"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "window",
+        "territory": "Architecture and inhabited environments",
+        "sense_count": 8,
+        "selected": [
+          "a framework of wood or metal that contains a glass windowpane and is built into a wall or roof to admit light or air"
+        ],
+        "alternatives": [
+          {
+            "synset": "04595668-n",
+            "definition": [
+              "a transparent opening in a vehicle that allow vision out of the sides or back; usually is capable of being opened"
+            ]
+          },
+          {
+            "synset": "04595890-n",
+            "definition": [
+              "a transparent panel (as of an envelope) inserted in an otherwise opaque material"
+            ]
+          },
+          {
+            "synset": "09503207-n",
+            "definition": [
+              "an opening that resembles a window in appearance or function"
+            ]
+          },
+          {
+            "synset": "15325026-n",
+            "definition": [
+              "the time period that is considered best for starting or finishing something"
+            ]
+          },
+          {
+            "synset": "04597048-n",
+            "definition": [
+              "a pane of glass in a window"
+            ]
+          },
+          {
+            "synset": "04596289-n",
+            "definition": [
+              "an opening in a wall or screen that admits light and air and through which customers can be served"
+            ]
+          },
+          {
+            "synset": "04596042-n",
+            "definition": [
+              "(computer science) a rectangular part of a computer screen that contains a display different from the rest of the screen"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "wing",
+        "territory": "Architecture and inhabited environments",
+        "sense_count": 11,
+        "selected": [
+          "an addition that extends a main building"
+        ],
+        "alternatives": [
+          {
+            "synset": "02154277-n",
+            "definition": [
+              "a movable organ for flying (one of a pair)"
+            ]
+          },
+          {
+            "synset": "04600068-n",
+            "definition": [
+              "one of the horizontal airfoils on either side of the fuselage of an airplane"
+            ]
+          },
+          {
+            "synset": "04600289-n",
+            "definition": [
+              "a stage area out of sight of the audience"
+            ]
+          },
+          {
+            "synset": "08236414-n",
+            "definition": [
+              "a unit of military aircraft"
+            ]
+          },
+          {
+            "synset": "08499124-n",
+            "definition": [
+              "the side of military or naval formation"
+            ]
+          },
+          {
+            "synset": "10801811-n",
+            "definition": [
+              "a hockey player stationed in a forward position on either side"
+            ]
+          },
+          {
+            "synset": "08510835-n",
+            "definition": [
+              "(in flight formation) a position to the side and just to the rear of another aircraft"
+            ]
+          },
+          {
+            "synset": "08503316-n",
+            "definition": [
+              "a group within a political party or legislature or other organization that holds distinct views or has a particular function"
+            ]
+          },
+          {
+            "synset": "07664158-n",
+            "definition": [
+              "the wing of a fowl"
+            ]
+          },
+          {
+            "synset": "03332786-n",
+            "definition": [
+              "a barrier that surrounds the wheels of a vehicle to block splashing water or mud"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "board",
+        "territory": "Bureaucracy and institutions",
+        "sense_count": 9,
+        "selected": [
+          "a committee having supervisory powers"
+        ],
+        "alternatives": [
+          {
+            "synset": "15126421-n",
+            "definition": [
+              "a stout length of sawn timber; made in a wide variety of sizes and used for many purposes"
+            ]
+          },
+          {
+            "synset": "02859743-n",
+            "definition": [
+              "a flat piece of material designed for a special purpose"
+            ]
+          },
+          {
+            "synset": "07580824-n",
+            "definition": [
+              "food or meals in general"
+            ]
+          },
+          {
+            "synset": "03216337-n",
+            "definition": [
+              "a vertical surface on which information can be displayed to public view"
+            ]
+          },
+          {
+            "synset": "03205892-n",
+            "definition": [
+              "a table at which meals are served"
+            ]
+          },
+          {
+            "synset": "03102791-n",
+            "definition": [
+              "electrical device consisting of a flat insulated surface that contains switches and dials and meters for controlling other electrical devices"
+            ]
+          },
+          {
+            "synset": "03037971-n",
+            "definition": [
+              "a printed circuit that can be inserted into expansion slots in a computer to increase the computer's capabilities"
+            ]
+          },
+          {
+            "synset": "02860303-n",
+            "definition": [
+              "a flat portable surface (usually rectangular) designed for board games"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "form",
+        "territory": "Bureaucracy and institutions",
+        "sense_count": 16,
+        "selected": [
+          "the phonological or orthographic sound or appearance of a word that can be used to describe or identify something"
+        ],
+        "alternatives": [
+          {
+            "synset": "05847533-n",
+            "definition": [
+              "a category of things distinguished by some common characteristic or quality"
+            ]
+          },
+          {
+            "synset": "05939522-n",
+            "definition": [
+              "a perceptual structure"
+            ]
+          },
+          {
+            "synset": "05071206-n",
+            "definition": [
+              "any spatial attributes (especially as defined by outline)"
+            ]
+          },
+          {
+            "synset": "05224424-n",
+            "definition": [
+              "alternative names for the body of a human being"
+            ]
+          },
+          {
+            "synset": "00028005-n",
+            "definition": [
+              "the spatial arrangement of something as distinct from its substance"
+            ]
+          },
+          {
+            "synset": "04684871-n",
+            "definition": [
+              "the visual appearance of something or someone"
+            ]
+          },
+          {
+            "synset": "06485234-n",
+            "definition": [
+              "a printed document with spaces in which to write"
+            ]
+          },
+          {
+            "synset": "08128123-n",
+            "definition": [
+              "(biology) a group of organisms within a species that differ in trivial ways from similar groups"
+            ]
+          },
+          {
+            "synset": "07106984-n",
+            "definition": [
+              "an arrangement of the elements in a composition or discourse"
+            ]
+          },
+          {
+            "synset": "04937655-n",
+            "definition": [
+              "a particular mode in which something is manifested"
+            ]
+          },
+          {
+            "synset": "14503649-n",
+            "definition": [
+              "(physical chemistry) a distinct state of matter in a system; matter that is identical in chemical composition and physical state and separated from other material by the phase boundary"
+            ]
+          },
+          {
+            "synset": "08255384-n",
+            "definition": [
+              "a body of students who are taught together"
+            ]
+          },
+          {
+            "synset": "05207938-n",
+            "definition": [
+              "an ability to perform well"
+            ]
+          },
+          {
+            "synset": "03723460-n",
+            "definition": [
+              "a life-size dummy used to display clothes"
+            ]
+          },
+          {
+            "synset": "03389381-n",
+            "definition": [
+              "a mold for setting concrete"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "record",
+        "territory": "Bureaucracy and institutions",
+        "sense_count": 8,
+        "selected": [
+          "anything (such as a document or a phonograph record or a photograph) providing permanent evidence of or information about past events"
+        ],
+        "alternatives": [
+          {
+            "synset": "03930191-n",
+            "definition": [
+              "sound recording consisting of a disk with a continuous groove; used to reproduce music by rotating while a phonograph needle tracks in the groove"
+            ]
+          },
+          {
+            "synset": "13618229-n",
+            "definition": [
+              "the number of wins versus losses and ties a team has had"
+            ]
+          },
+          {
+            "synset": "00048486-n",
+            "definition": [
+              "the sum of recognized accomplishments"
+            ]
+          },
+          {
+            "synset": "06649049-n",
+            "definition": [
+              "a compilation of the known facts regarding something or someone"
+            ]
+          },
+          {
+            "synset": "00063834-n",
+            "definition": [
+              "an extreme attainment; the best (or worst) performance ever attested (as in a sport)"
+            ]
+          },
+          {
+            "synset": "13424816-n",
+            "definition": [
+              "a document that can serve as legal evidence of a transaction"
+            ]
+          },
+          {
+            "synset": "06502164-n",
+            "definition": [
+              "a list of crimes for which an accused person has been previously convicted"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "seal",
+        "territory": "Bureaucracy and institutions",
+        "sense_count": 9,
+        "selected": [
+          "a stamp affixed to a document (as to attest to its authenticity or to seal it)"
+        ],
+        "alternatives": [
+          {
+            "synset": "10368257-n",
+            "definition": [
+              "a member of a Naval Special Warfare unit who is trained for unconventional warfare"
+            ]
+          },
+          {
+            "synset": "04167097-n",
+            "definition": [
+              "fastener consisting of a resinous composition that is plastic when warm; used for sealing documents and parcels and letters"
+            ]
+          },
+          {
+            "synset": "04166119-n",
+            "definition": [
+              "a device incised to make an impression; used to secure a closing or to authenticate documents"
+            ]
+          },
+          {
+            "synset": "14790219-n",
+            "definition": [
+              "the pelt or fur (especially the underfur) of a seal"
+            ]
+          },
+          {
+            "synset": "06718747-n",
+            "definition": [
+              "an indication of approved or superior status"
+            ]
+          },
+          {
+            "synset": "04166606-n",
+            "definition": [
+              "a finishing coat applied to exclude moisture"
+            ]
+          },
+          {
+            "synset": "04166415-n",
+            "definition": [
+              "fastener that provides a tight and perfect closure"
+            ]
+          },
+          {
+            "synset": "02078848-n",
+            "definition": [
+              "any of numerous marine mammals that come on shore to breed; chiefly of cold regions"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "stamp",
+        "territory": "Bureaucracy and institutions",
+        "sense_count": 9,
+        "selected": [
+          "a symbol that is the result of printing or engraving"
+        ],
+        "alternatives": [
+          {
+            "synset": "13936581-n",
+            "definition": [
+              "the distinctive form in which a thing is made"
+            ]
+          },
+          {
+            "synset": "08015015-n",
+            "definition": [
+              "a type or class"
+            ]
+          },
+          {
+            "synset": "06808977-n",
+            "definition": [
+              "a small adhesive token stuck on a letter or package to indicate that postal fees have been paid"
+            ]
+          },
+          {
+            "synset": "13395181-n",
+            "definition": [
+              "something that can be used as an official medium of payment"
+            ]
+          },
+          {
+            "synset": "06868867-n",
+            "definition": [
+              "a small piece of adhesive paper that is put on an object to show that a government tax has been paid"
+            ]
+          },
+          {
+            "synset": "04307218-n",
+            "definition": [
+              "machine consisting of a heavy bar that moves vertically for pounding or crushing ores"
+            ]
+          },
+          {
+            "synset": "04307101-n",
+            "definition": [
+              "a block or die used to imprint a mark or design"
+            ]
+          },
+          {
+            "synset": "04166119-n",
+            "definition": [
+              "a device incised to make an impression; used to secure a closing or to authenticate documents"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "game",
+        "territory": "Childhood and education",
+        "sense_count": 11,
+        "selected": [
+          "the game equipment needed in order to play a particular game"
+        ],
+        "alternatives": [
+          {
+            "synset": "00456623-n",
+            "definition": [
+              "a contest with rules to determine a winner"
+            ]
+          },
+          {
+            "synset": "00457223-n",
+            "definition": [
+              "a single play of a sport or other contest"
+            ]
+          },
+          {
+            "synset": "00431591-n",
+            "definition": [
+              "an amusement or pastime"
+            ]
+          },
+          {
+            "synset": "02155643-n",
+            "definition": [
+              "animal hunted for food or sport"
+            ]
+          },
+          {
+            "synset": "15281378-n",
+            "definition": [
+              "(tennis) a division of play during which one player serves"
+            ]
+          },
+          {
+            "synset": "13617478-n",
+            "definition": [
+              "(games) the score at a particular point or the score needed to win"
+            ]
+          },
+          {
+            "synset": "07666058-n",
+            "definition": [
+              "the flesh of wild animals that is used for food"
+            ]
+          },
+          {
+            "synset": "05916276-n",
+            "definition": [
+              "a secret scheme to do something (especially something underhand or illegal)"
+            ]
+          },
+          {
+            "synset": "00584126-n",
+            "definition": [
+              "your occupation or line of work"
+            ]
+          },
+          {
+            "synset": "00514100-n",
+            "definition": [
+              "frivolous or trifling behavior"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "swing",
+        "territory": "Childhood and education",
+        "sense_count": 9,
+        "selected": [
+          "mechanical device used as a plaything to support someone swinging back and forth"
+        ],
+        "alternatives": [
+          {
+            "synset": "14033417-n",
+            "definition": [
+              "a state of steady vigorous action that is characteristic of an activity"
+            ]
+          },
+          {
+            "synset": "01176150-n",
+            "definition": [
+              "a sweeping blow or stroke"
+            ]
+          },
+          {
+            "synset": "00328650-n",
+            "definition": [
+              "changing location by moving back and forth"
+            ]
+          },
+          {
+            "synset": "07080082-n",
+            "definition": [
+              "a style of jazz played by big bands popular in the 1930s; flowing rhythms but less complex than later styles of jazz"
+            ]
+          },
+          {
+            "synset": "04999186-n",
+            "definition": [
+              "a jaunty rhythm in music"
+            ]
+          },
+          {
+            "synset": "00572646-n",
+            "definition": [
+              "the act of swinging a golf club at a golf ball and (usually) hitting it"
+            ]
+          },
+          {
+            "synset": "00572481-n",
+            "definition": [
+              "in baseball; a batter's attempt to hit a pitched ball"
+            ]
+          },
+          {
+            "synset": "00542215-n",
+            "definition": [
+              "a square dance figure; a pair of dancers join hands and dance around a point between them"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "pin",
+        "territory": "Clothing and possessions",
+        "sense_count": 11,
+        "selected": [
+          "a piece of jewelry that is pinned onto the wearer's garment"
+        ],
+        "alternatives": [
+          {
+            "synset": "06900491-n",
+            "definition": [
+              "a number you choose and use to gain access to various accounts"
+            ]
+          },
+          {
+            "synset": "07486511-n",
+            "definition": [
+              "when a wrestler's shoulders are forced to the mat"
+            ]
+          },
+          {
+            "synset": "07286496-n",
+            "definition": [
+              "small markers inserted into a surface to mark scores or define locations etc."
+            ]
+          },
+          {
+            "synset": "05569340-n",
+            "definition": [
+              "informal terms for the leg"
+            ]
+          },
+          {
+            "synset": "03958247-n",
+            "definition": [
+              "axis consisting of a short shaft that supports something that turns"
+            ]
+          },
+          {
+            "synset": "03947289-n",
+            "definition": [
+              "cylindrical tumblers consisting of two parts that are held in place by springs; when they are aligned with a key the bolt can be thrown"
+            ]
+          },
+          {
+            "synset": "03947170-n",
+            "definition": [
+              "flagpole used to mark the position of the hole on a golf green"
+            ]
+          },
+          {
+            "synset": "03946532-n",
+            "definition": [
+              "a small slender (often pointed) piece of wood or metal used to support or fasten or attach things"
+            ]
+          },
+          {
+            "synset": "03911849-n",
+            "definition": [
+              "a holder attached to the gunwale of a boat that holds the oar in place and acts as a fulcrum for rowing"
+            ]
+          },
+          {
+            "synset": "02885888-n",
+            "definition": [
+              "a club-shaped wooden object used in bowling; set up in triangular groups of ten as the target"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "pocket",
+        "territory": "Clothing and possessions",
+        "sense_count": 9,
+        "selected": [
+          "a small pouch inside a garment for carrying small articles"
+        ],
+        "alternatives": [
+          {
+            "synset": "13937488-n",
+            "definition": [
+              "an enclosed space"
+            ]
+          },
+          {
+            "synset": "13377947-n",
+            "definition": [
+              "a supply of money"
+            ]
+          },
+          {
+            "synset": "13934675-n",
+            "definition": [
+              "(bowling) the space between the headpin and the pins behind it on the right or left"
+            ]
+          },
+          {
+            "synset": "13916999-n",
+            "definition": [
+              "a hollow concave shape made by removing something"
+            ]
+          },
+          {
+            "synset": "11443142-n",
+            "definition": [
+              "a local region of low pressure or descending air that causes a plane to lose height suddenly"
+            ]
+          },
+          {
+            "synset": "07966676-n",
+            "definition": [
+              "a small isolated group of people"
+            ]
+          },
+          {
+            "synset": "05524499-n",
+            "definition": [
+              "(anatomy) saclike structure in any of various animals (as a marsupial or gopher or pelican)"
+            ]
+          },
+          {
+            "synset": "03979157-n",
+            "definition": [
+              "an opening at the corner or on the side of a billiard table into which billiard balls are struck"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "ring",
+        "territory": "Clothing and possessions",
+        "sense_count": 9,
+        "selected": [
+          "a rigid circular band of metal or wood or other material used for holding or fastening or hanging or pulling"
+        ],
+        "alternatives": [
+          {
+            "synset": "04988907-n",
+            "definition": [
+              "a characteristic sound"
+            ]
+          },
+          {
+            "synset": "13898031-n",
+            "definition": [
+              "a toroidal shape"
+            ]
+          },
+          {
+            "synset": "09269789-n",
+            "definition": [
+              "(chemistry) a chain of atoms in a molecule that forms a closed loop"
+            ]
+          },
+          {
+            "synset": "08260983-n",
+            "definition": [
+              "an association of criminals"
+            ]
+          },
+          {
+            "synset": "07406463-n",
+            "definition": [
+              "the sound of a bell ringing"
+            ]
+          },
+          {
+            "synset": "04100053-n",
+            "definition": [
+              "a platform usually marked off by ropes in which contestants box or wrestle"
+            ]
+          },
+          {
+            "synset": "04099721-n",
+            "definition": [
+              "jewelry consisting of a circlet of precious metal (often set with jewels) worn on the finger"
+            ]
+          },
+          {
+            "synset": "02788214-n",
+            "definition": [
+              "a strip of material attached to the leg of a bird to identify it (as in studies of bird migration)"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "counter",
+        "territory": "Commerce and employment",
+        "sense_count": 9,
+        "selected": [
+          "table consisting of a horizontal surface over which business is transacted"
+        ],
+        "alternatives": [
+          {
+            "synset": "03121850-n",
+            "definition": [
+              "game equipment (as a piece of wood, plastic, or ivory) used for keeping a count or reserving a space in various card or board games"
+            ]
+          },
+          {
+            "synset": "03121418-n",
+            "definition": [
+              "a calculator that keeps a record of the number of times something happens"
+            ]
+          },
+          {
+            "synset": "02915411-n",
+            "definition": [
+              "a piece of furniture that stands at the side of a dining room; has shelves and drawers"
+            ]
+          },
+          {
+            "synset": "09989021-n",
+            "definition": [
+              "a person who counts things"
+            ]
+          },
+          {
+            "synset": "07214582-n",
+            "definition": [
+              "a quick reply to a question or remark (especially a witty or critical one)"
+            ]
+          },
+          {
+            "synset": "03122071-n",
+            "definition": [
+              "(computer science) a register whose contents go through a regular series of states (usually states indicating consecutive integers)"
+            ]
+          },
+          {
+            "synset": "03121593-n",
+            "definition": [
+              "a piece of leather forming the back of a shoe or boot"
+            ]
+          },
+          {
+            "synset": "00136324-n",
+            "definition": [
+              "a return punch (especially by a boxer)"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "bowl",
+        "territory": "Domestic life",
+        "sense_count": 9,
+        "selected": [
+          "a small round container that is open at the top for holding tobacco"
+        ],
+        "alternatives": [
+          {
+            "synset": "02884435-n",
+            "definition": [
+              "a round vessel that is open at the top; used chiefly for holding grains or liquids"
+            ]
+          },
+          {
+            "synset": "13916387-n",
+            "definition": [
+              "a concave shape with an open top"
+            ]
+          },
+          {
+            "synset": "02884182-n",
+            "definition": [
+              "a dish that is round and open at the top for serving foods"
+            ]
+          },
+          {
+            "synset": "13787671-n",
+            "definition": [
+              "the quantity contained in a bowl"
+            ]
+          },
+          {
+            "synset": "04303019-n",
+            "definition": [
+              "a large structure for open-air sports or entertainments"
+            ]
+          },
+          {
+            "synset": "02885542-n",
+            "definition": [
+              "a large ball with finger holes used in the sport of bowling"
+            ]
+          },
+          {
+            "synset": "02884787-n",
+            "definition": [
+              "a wooden ball (with flattened sides so that it rolls on a curved course) used in the game of lawn bowling"
+            ]
+          },
+          {
+            "synset": "00105229-n",
+            "definition": [
+              "the act of rolling something (as the ball in bowling)"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "bill",
+        "territory": "Food and hospitality",
+        "sense_count": 10,
+        "selected": [
+          "a cutting tool with a sharp edge"
+        ],
+        "alternatives": [
+          {
+            "synset": "06548844-n",
+            "definition": [
+              "a statute in draft before it becomes law"
+            ]
+          },
+          {
+            "synset": "06528946-n",
+            "definition": [
+              "an itemized statement of money owed for goods shipped or services rendered"
+            ]
+          },
+          {
+            "synset": "13414935-n",
+            "definition": [
+              "a piece of paper money (especially one issued by a central bank)"
+            ]
+          },
+          {
+            "synset": "00552444-n",
+            "definition": [
+              "the entertainment offered at a public presentation"
+            ]
+          },
+          {
+            "synset": "07265007-n",
+            "definition": [
+              "an advertisement (usually printed on a page or in a leaflet) intended for wide distribution"
+            ]
+          },
+          {
+            "synset": "06806283-n",
+            "definition": [
+              "a sign posted in a public place as an advertisement"
+            ]
+          },
+          {
+            "synset": "06498711-n",
+            "definition": [
+              "a list of particulars (as a playbill or bill of fare)"
+            ]
+          },
+          {
+            "synset": "02841963-n",
+            "definition": [
+              "a brim that projects to the front to shade the eyes"
+            ]
+          },
+          {
+            "synset": "01760949-n",
+            "definition": [
+              "horny projecting mouth of a bird"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Host",
+        "territory": "Food and hospitality",
+        "sense_count": 10,
+        "selected": [
+          "a technical name for the bread used in the service of Mass or Holy Communion"
+        ],
+        "alternatives": [
+          {
+            "synset": "10206749-n",
+            "definition": [
+              "a person who invites guests to a social event (such as a party in his or her own home) and who is responsible for them while they are there"
+            ]
+          },
+          {
+            "synset": "08199880-n",
+            "definition": [
+              "a vast multitude"
+            ]
+          },
+          {
+            "synset": "01388168-n",
+            "definition": [
+              "an animal or plant that nourishes and supports a parasite; it does not benefit and is often harmed by the association"
+            ]
+          },
+          {
+            "synset": "10318917-n",
+            "definition": [
+              "a person who acts as host at formal occasions (makes an introductory speech and introduces other speakers)"
+            ]
+          },
+          {
+            "synset": "08200720-n",
+            "definition": [
+              "archaic terms for army"
+            ]
+          },
+          {
+            "synset": "08498195-n",
+            "definition": [
+              "any organization that provides resources and facilities for a function or event"
+            ]
+          },
+          {
+            "synset": "10206975-n",
+            "definition": [
+              "(medicine) recipient of transplanted tissue or organ from a donor"
+            ]
+          },
+          {
+            "synset": "10206393-n",
+            "definition": [
+              "the owner or manager of an inn"
+            ]
+          },
+          {
+            "synset": "04182208-n",
+            "definition": [
+              "(computer science) a computer that provides client stations with access to files and printers as shared resources to a computer network"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "bit",
+        "territory": "Miscellaneous human artifacts",
+        "sense_count": 11,
+        "selected": [
+          "piece of metal held in horse's mouth by reins and used to control the horse while riding"
+        ],
+        "alternatives": [
+          {
+            "synset": "13783547-n",
+            "definition": [
+              "a small piece or quantity of something"
+            ]
+          },
+          {
+            "synset": "09244958-n",
+            "definition": [
+              "a small fragment of something broken off from the whole"
+            ]
+          },
+          {
+            "synset": "15271664-n",
+            "definition": [
+              "an indefinitely short time"
+            ]
+          },
+          {
+            "synset": "07324075-n",
+            "definition": [
+              "an instance of some kind"
+            ]
+          },
+          {
+            "synset": "13646708-n",
+            "definition": [
+              "a unit of measurement of information (from binary + digit); the amount of information in a system having two equiprobable states"
+            ]
+          },
+          {
+            "synset": "07594641-n",
+            "definition": [
+              "a small amount of solid food; a mouthful"
+            ]
+          },
+          {
+            "synset": "07022158-n",
+            "definition": [
+              "a small fragment"
+            ]
+          },
+          {
+            "synset": "06905066-n",
+            "definition": [
+              "a short performance that is part of a longer program"
+            ]
+          },
+          {
+            "synset": "02848240-n",
+            "definition": [
+              "the part of a key that enters a lock and lifts the tumblers"
+            ]
+          },
+          {
+            "synset": "02847545-n",
+            "definition": [
+              "the cutting part of a drill; usually pointed and threaded and is replaceable in a brace or bitstock or drill press"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "brace",
+        "territory": "Miscellaneous human artifacts",
+        "sense_count": 9,
+        "selected": [
+          "a support that steadies or strengthens something else"
+        ],
+        "alternatives": [
+          {
+            "synset": "13765745-n",
+            "definition": [
+              "two items of the same kind"
+            ]
+          },
+          {
+            "synset": "08001665-n",
+            "definition": [
+              "a set of two similar things considered as a unit"
+            ]
+          },
+          {
+            "synset": "06855215-n",
+            "definition": [
+              "either of two punctuation marks (‘{’ or ‘}’) used to enclose textual material"
+            ]
+          },
+          {
+            "synset": "02890924-n",
+            "definition": [
+              "a rope on a square-rigged ship that is used to swing a yard about and secure it"
+            ]
+          },
+          {
+            "synset": "02890730-n",
+            "definition": [
+              "elastic straps that hold trousers up"
+            ]
+          },
+          {
+            "synset": "02890320-n",
+            "definition": [
+              "an appliance that corrects dental irregularities"
+            ]
+          },
+          {
+            "synset": "02890148-n",
+            "definition": [
+              "a carpenter's tool having a crank handle for turning and a socket to hold a bit for boring"
+            ]
+          },
+          {
+            "synset": "02889840-n",
+            "definition": [
+              "a structural member used to stiffen a framework"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "jack",
+        "territory": "Miscellaneous human artifacts",
+        "sense_count": 12,
+        "selected": [
+          "a small ball at which players aim in lawn bowling"
+        ],
+        "alternatives": [
+          {
+            "synset": "10314263-n",
+            "definition": [
+              "a man who serves as a sailor"
+            ]
+          },
+          {
+            "synset": "13795187-n",
+            "definition": [
+              "a small worthless amount"
+            ]
+          },
+          {
+            "synset": "10260997-n",
+            "definition": [
+              "someone who works with their hands; someone engaged in manual labor"
+            ]
+          },
+          {
+            "synset": "07770660-n",
+            "definition": [
+              "immense East Indian fruit resembling breadfruit; it contains an edible pulp and nutritious seeds that are commonly roasted"
+            ]
+          },
+          {
+            "synset": "03594700-n",
+            "definition": [
+              "an electrical device consisting of a connector socket designed for the insertion of a plug"
+            ]
+          },
+          {
+            "synset": "03594500-n",
+            "definition": [
+              "game equipment consisting of one of several small six-pointed metal pieces that are picked up while bouncing a ball in the game of jacks"
+            ]
+          },
+          {
+            "synset": "03594407-n",
+            "definition": [
+              "small flag indicating a ship's nationality"
+            ]
+          },
+          {
+            "synset": "03594280-n",
+            "definition": [
+              "one of four face cards in a deck bearing a picture of a young prince"
+            ]
+          },
+          {
+            "synset": "03594138-n",
+            "definition": [
+              "tool for exerting pressure or lifting"
+            ]
+          },
+          {
+            "synset": "02579206-n",
+            "definition": [
+              "any of several fast-swimming predacious fishes of tropical to warm temperate seas"
+            ]
+          },
+          {
+            "synset": "02392595-n",
+            "definition": [
+              "male donkey"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "spike",
+        "territory": "Miscellaneous human artifacts",
+        "sense_count": 11,
+        "selected": [
+          "a long, thin sharp-pointed implement (wood or metal)"
+        ],
+        "alternatives": [
+          {
+            "synset": "07323068-n",
+            "definition": [
+              "a transient variation in voltage or current"
+            ]
+          },
+          {
+            "synset": "04282780-n",
+            "definition": [
+              "sports equipment consisting of a sharp point on the sole of a shoe worn by athletes"
+            ]
+          },
+          {
+            "synset": "13154372-n",
+            "definition": [
+              "fruiting spike of a cereal plant especially corn"
+            ]
+          },
+          {
+            "synset": "13154197-n",
+            "definition": [
+              "(botany) an indeterminate inflorescence bearing sessile flowers on an unbranched axis"
+            ]
+          },
+          {
+            "synset": "07494506-n",
+            "definition": [
+              "a sharp rise followed by a sharp decline"
+            ]
+          },
+          {
+            "synset": "04283927-n",
+            "definition": [
+              "a very high narrow heel on women's shoes"
+            ]
+          },
+          {
+            "synset": "04283650-n",
+            "definition": [
+              "each of the sharp points on the soles of athletic shoes to prevent slipping (or the shoes themselves)"
+            ]
+          },
+          {
+            "synset": "04283523-n",
+            "definition": [
+              "a sharp-pointed projection along the top of a fence or wall (or a dinosaur)"
+            ]
+          },
+          {
+            "synset": "04283169-n",
+            "definition": [
+              "any holding device consisting of a rigid, sharp-pointed object"
+            ]
+          },
+          {
+            "synset": "04283023-n",
+            "definition": [
+              "a large stout nail"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "score",
+        "territory": "Recreation and culture",
+        "sense_count": 11,
+        "selected": [
+          "a written form of a musical composition; parts for different instruments appear on separate staves on large pages"
+        ],
+        "alternatives": [
+          {
+            "synset": "05745098-n",
+            "definition": [
+              "a number or letter indicating quality (especially of a student's performance)"
+            ]
+          },
+          {
+            "synset": "13615828-n",
+            "definition": [
+              "a number that expresses the accomplishment of a team or an individual in a game or contest"
+            ]
+          },
+          {
+            "synset": "08289573-n",
+            "definition": [
+              "a set of twenty members"
+            ]
+          },
+          {
+            "synset": "09202279-n",
+            "definition": [
+              "grounds"
+            ]
+          },
+          {
+            "synset": "05827482-n",
+            "definition": [
+              "the facts about an actual situation"
+            ]
+          },
+          {
+            "synset": "14514618-n",
+            "definition": [
+              "an amount due (as at a restaurant or bar)"
+            ]
+          },
+          {
+            "synset": "13928411-n",
+            "definition": [
+              "a slight surface cut (especially a notch that is made to keep a tally)"
+            ]
+          },
+          {
+            "synset": "07565002-n",
+            "definition": [
+              "a resentment strong enough to justify retaliation"
+            ]
+          },
+          {
+            "synset": "00187483-n",
+            "definition": [
+              "the act of scoring in a game or sport"
+            ]
+          },
+          {
+            "synset": "00161508-n",
+            "definition": [
+              "a seduction culminating in sexual intercourse"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "screen",
+        "territory": "Recreation and culture",
+        "sense_count": 8,
+        "selected": [
+          "a protective covering that keeps things out or hinders sight"
+        ],
+        "alternatives": [
+          {
+            "synset": "04159912-n",
+            "definition": [
+              "a white or silvered surface where pictures can be projected for viewing"
+            ]
+          },
+          {
+            "synset": "04159676-n",
+            "definition": [
+              "the display that is electronically created on the surface of the large end of a cathode-ray tube"
+            ]
+          },
+          {
+            "synset": "04159023-n",
+            "definition": [
+              "a covering that serves to conceal or shelter something"
+            ]
+          },
+          {
+            "synset": "04158646-n",
+            "definition": [
+              "a protective covering consisting of netting; can be mounted in a frame"
+            ]
+          },
+          {
+            "synset": "08085293-n",
+            "definition": [
+              "the personnel of the film industry"
+            ]
+          },
+          {
+            "synset": "04223701-n",
+            "definition": [
+              "a strainer for separating lumps from powdered material or grading particles"
+            ]
+          },
+          {
+            "synset": "04159470-n",
+            "definition": [
+              "partition consisting of a decorative frame or panel that serves to divide a space"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "stage",
+        "territory": "Recreation and culture",
+        "sense_count": 8,
+        "selected": [
+          "a large platform on which people can stand and can be seen by an audience"
+        ],
+        "alternatives": [
+          {
+            "synset": "15315573-n",
+            "definition": [
+              "any distinct time period in a sequence of events"
+            ]
+          },
+          {
+            "synset": "13962925-n",
+            "definition": [
+              "a specific identifiable position in a continuum or series or especially in a process"
+            ]
+          },
+          {
+            "synset": "07019828-n",
+            "definition": [
+              "the theater as a profession (usually ‘the stage’)"
+            ]
+          },
+          {
+            "synset": "04304236-n",
+            "definition": [
+              "a large coach-and-four formerly used to carry passengers and mail on regular routes between towns"
+            ]
+          },
+          {
+            "synset": "00307726-n",
+            "definition": [
+              "a section or portion of a journey or course"
+            ]
+          },
+          {
+            "synset": "08664141-n",
+            "definition": [
+              "any scene regarded as a setting for exhibiting or doing something"
+            ]
+          },
+          {
+            "synset": "04304087-n",
+            "definition": [
+              "a small platform on a microscope where the specimen is mounted for examination"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "opening",
+        "territory": "Time change and life events",
+        "sense_count": 13,
+        "selected": [
+          "a ceremony accompanying the start of some enterprise"
+        ],
+        "alternatives": [
+          {
+            "synset": "09402023-n",
+            "definition": [
+              "an open or empty space in or between things"
+            ]
+          },
+          {
+            "synset": "00384198-n",
+            "definition": [
+              "becoming open or being made open"
+            ]
+          },
+          {
+            "synset": "07343963-n",
+            "definition": [
+              "the first performance (as of a theatrical production)"
+            ]
+          },
+          {
+            "synset": "00339467-n",
+            "definition": [
+              "the act of opening something"
+            ]
+          },
+          {
+            "synset": "14508833-n",
+            "definition": [
+              "opportunity especially for employment or promotion"
+            ]
+          },
+          {
+            "synset": "06409119-n",
+            "definition": [
+              "the initial part of the introduction"
+            ]
+          },
+          {
+            "synset": "05800018-n",
+            "definition": [
+              "a possible alternative"
+            ]
+          },
+          {
+            "synset": "05257118-n",
+            "definition": [
+              "an aperture or hole that opens into a bodily cavity"
+            ]
+          },
+          {
+            "synset": "03854249-n",
+            "definition": [
+              "a vacant or unobstructed space that is man-made"
+            ]
+          },
+          {
+            "synset": "03504286-n",
+            "definition": [
+              "an entrance equipped with a hatch; especially a passageway between decks of a ship"
+            ]
+          },
+          {
+            "synset": "00458914-n",
+            "definition": [
+              "a recognized sequence of moves at the beginning of a game of chess"
+            ]
+          },
+          {
+            "synset": "00240097-n",
+            "definition": [
+              "the first of a series of actions"
+            ]
+          }
+        ]
+      },
+      {
+        "text": "return",
+        "territory": "Time change and life events",
+        "sense_count": 13,
+        "selected": [
+          "the occurrence of a change in direction back in the opposite direction"
+        ],
+        "alternatives": [
+          {
+            "synset": "06560662-n",
+            "definition": [
+              "document giving the tax collector information about the taxpayer's tax liability"
+            ]
+          },
+          {
+            "synset": "00052012-n",
+            "definition": [
+              "a coming to or returning home"
+            ]
+          },
+          {
+            "synset": "00090171-n",
+            "definition": [
+              "getting something back again"
+            ]
+          },
+          {
+            "synset": "00328841-n",
+            "definition": [
+              "the act of going back to a prior location"
+            ]
+          },
+          {
+            "synset": "13281089-n",
+            "definition": [
+              "the income or profit arising from such transactions as the sale of land or other property"
+            ]
+          },
+          {
+            "synset": "07357963-n",
+            "definition": [
+              "happening again (especially at regular intervals)"
+            ]
+          },
+          {
+            "synset": "07214582-n",
+            "definition": [
+              "a quick reply to a question or remark (especially a witty or critical one)"
+            ]
+          },
+          {
+            "synset": "04091629-n",
+            "definition": [
+              "the key on electric typewriters or computer keyboards that causes a carriage return and a line feed"
+            ]
+          },
+          {
+            "synset": "01237294-n",
+            "definition": [
+              "a reciprocal group action"
+            ]
+          },
+          {
+            "synset": "00567335-n",
+            "definition": [
+              "a tennis stroke that sends the ball back to the other player"
+            ]
+          },
+          {
+            "synset": "00560761-n",
+            "definition": [
+              "(American football) the act of running back the ball after a kickoff or punt or interception or fumble"
+            ]
+          },
+          {
+            "synset": "00051707-n",
+            "definition": [
+              "the act of someone appearing again"
+            ]
+          }
+        ]
+      }
+    ],
+    "graph_failures": []
+  },
+  "sample": [
+    {
+      "entry": "thermos",
+      "class": "noun",
+      "territory": "Domestic life"
+    },
+    {
+      "entry": "turnstile",
+      "class": "noun",
+      "territory": "Public life"
+    },
+    {
+      "entry": "accordion",
+      "class": "noun",
+      "territory": "Recreation and culture"
+    },
+    {
+      "entry": "affidavit",
+      "class": "noun",
+      "territory": "Bureaucracy and institutions"
+    },
+    {
+      "entry": "vestibule",
+      "class": "noun",
+      "territory": "Architecture and inhabited environments"
+    },
+    {
+      "entry": "custodian",
+      "class": "noun",
+      "territory": "Public life"
+    },
+    {
+      "entry": "colander",
+      "class": "noun",
+      "territory": "Domestic life"
+    },
+    {
+      "entry": "banister",
+      "class": "noun",
+      "territory": "Domestic life"
+    },
+    {
+      "entry": "envelope",
+      "class": "noun",
+      "territory": "Bureaucracy and institutions"
+    },
+    {
+      "entry": "radiator",
+      "class": "noun",
+      "territory": "Domestic life"
+    },
+    {
+      "entry": "washbasin",
+      "class": "noun",
+      "territory": "Domestic life"
+    },
+    {
+      "entry": "highboy",
+      "class": "noun",
+      "territory": "Domestic life"
+    },
+    {
+      "entry": "featherbed",
+      "class": "noun",
+      "territory": "Domestic life"
+    },
+    {
+      "entry": "kaleidoscope",
+      "class": "noun",
+      "territory": "Childhood and education"
+    },
+    {
+      "entry": "schoolhouse",
+      "class": "noun",
+      "territory": "Childhood and education"
+    },
+    {
+      "entry": "slingshot",
+      "class": "noun",
+      "territory": "Childhood and education"
+    },
+    {
+      "entry": "kiosk",
+      "class": "noun",
+      "territory": "Public life"
+    },
+    {
+      "entry": "motorcade",
+      "class": "noun",
+      "territory": "Public life"
+    },
+    {
+      "entry": "haberdashery",
+      "class": "noun",
+      "territory": "Commerce and employment"
+    },
+    {
+      "entry": "bodega",
+      "class": "noun",
+      "territory": "Commerce and employment"
+    },
+    {
+      "entry": "brickyard",
+      "class": "noun",
+      "territory": "Commerce and employment"
+    },
+    {
+      "entry": "indenture",
+      "class": "noun",
+      "territory": "Bureaucracy and institutions"
+    },
+    {
+      "entry": "loophole",
+      "class": "noun",
+      "territory": "Bureaucracy and institutions"
+    },
+    {
+      "entry": "portmanteau",
+      "class": "noun",
+      "territory": "Clothing and possessions"
+    },
+    {
+      "entry": "mantilla",
+      "class": "noun",
+      "territory": "Clothing and possessions"
+    },
+    {
+      "entry": "tiffin",
+      "class": "noun",
+      "territory": "Food and hospitality"
+    },
+    {
+      "entry": "percolator",
+      "class": "noun",
+      "territory": "Food and hospitality"
+    },
+    {
+      "entry": "smorgasbord",
+      "class": "noun",
+      "territory": "Food and hospitality"
+    },
+    {
+      "entry": "skycap",
+      "class": "noun",
+      "territory": "Travel and transportation"
+    },
+    {
+      "entry": "drawbridge",
+      "class": "noun",
+      "territory": "Travel and transportation"
+    },
+    {
+      "entry": "wherry",
+      "class": "noun",
+      "territory": "Travel and transportation"
+    },
+    {
+      "entry": "loge",
+      "class": "noun",
+      "territory": "Recreation and culture"
+    },
+    {
+      "entry": "nickelodeon",
+      "class": "noun",
+      "territory": "Recreation and culture"
+    },
+    {
+      "entry": "handloom",
+      "class": "noun",
+      "territory": "Recreation and culture"
+    },
+    {
+      "entry": "lanai",
+      "class": "noun",
+      "territory": "Architecture and inhabited environments"
+    },
+    {
+      "entry": "quoin",
+      "class": "noun",
+      "territory": "Architecture and inhabited environments"
+    },
+    {
+      "entry": "woodshed",
+      "class": "noun",
+      "territory": "Architecture and inhabited environments"
+    },
+    {
+      "entry": "thundershower",
+      "class": "noun",
+      "territory": "Nature and living things"
+    },
+    {
+      "entry": "quill",
+      "class": "noun",
+      "territory": "Nature and living things"
+    },
+    {
+      "entry": "hectograph",
+      "class": "noun",
+      "territory": "Communication and technology"
+    },
+    {
+      "entry": "loupe",
+      "class": "noun",
+      "territory": "Communication and technology"
+    },
+    {
+      "entry": "readout",
+      "class": "noun",
+      "territory": "Communication and technology"
+    },
+    {
+      "entry": "schoolmate",
+      "class": "noun",
+      "territory": "Human relationships and social circumstances"
+    },
+    {
+      "entry": "potlatch",
+      "class": "noun",
+      "territory": "Time change and life events"
+    },
+    {
+      "entry": "rite",
+      "class": "noun",
+      "territory": "Time change and life events"
+    },
+    {
+      "entry": "tinderbox",
+      "class": "noun",
+      "territory": "Miscellaneous human artifacts"
+    },
+    {
+      "entry": "shoehorn",
+      "class": "noun",
+      "territory": "Miscellaneous human artifacts"
+    },
+    {
+      "entry": "latticework",
+      "class": "noun",
+      "territory": "Architecture and inhabited environments"
+    },
+    {
+      "entry": "monastery",
+      "class": "noun",
+      "territory": "Architecture and inhabited environments"
+    },
+    {
+      "entry": "niche",
+      "class": "noun",
+      "territory": "Architecture and inhabited environments"
+    }
+  ],
+  "repeated_selected_synsets": {},
+  "shared_senses_including_unselected": {
+    "13923115-n": [
+      "column",
+      "pillar",
+      "tower"
+    ],
+    "03078384-n": [
+      "column",
+      "pillar"
+    ],
+    "03077981-n": [
+      "column",
+      "pillar"
+    ],
+    "08431764-n": [
+      "panel",
+      "jury"
+    ],
+    "03102791-n": [
+      "panel",
+      "board"
+    ],
+    "03685038-n": [
+      "parlor",
+      "sitting room"
+    ],
+    "01129177-n": [
+      "passage",
+      "enactment"
+    ],
+    "05255524-n": [
+      "passage",
+      "passageway"
+    ],
+    "04350424-n": [
+      "stud",
+      "rivet"
+    ],
+    "07233130-n": [
+      "study",
+      "report"
+    ],
+    "08446124-n": [
+      "suite",
+      "retinue",
+      "cortege"
+    ],
+    "04503138-n": [
+      "tower",
+      "tugboat"
+    ],
+    "03332786-n": [
+      "wing",
+      "fender"
+    ],
+    "08354251-n": [
+      "agency",
+      "office"
+    ],
+    "06700103-n": [
+      "endorsement",
+      "warrant"
+    ],
+    "03342085-n": [
+      "file",
+      "filing cabinet"
+    ],
+    "03930191-n": [
+      "record",
+      "platter"
+    ],
+    "10536467-n": [
+      "registrar",
+      "recorder"
+    ],
+    "07234960-n": [
+      "report",
+      "report card"
+    ],
+    "10541521-n": [
+      "repository",
+      "secretary"
+    ],
+    "04083825-n": [
+      "repository",
+      "monument"
+    ],
+    "07382856-n": [
+      "reprieve",
+      "suspension"
+    ],
+    "04166119-n": [
+      "seal",
+      "stamp"
+    ],
+    "06532420-n": [
+      "stub",
+      "ticket stub"
+    ],
+    "10008583-n": [
+      "doll",
+      "skirt"
+    ],
+    "03911849-n": [
+      "pin",
+      "oarlock"
+    ],
+    "02890730-n": [
+      "suspender",
+      "brace"
+    ],
+    "02915411-n": [
+      "counter",
+      "buffet"
+    ],
+    "07214582-n": [
+      "counter",
+      "return"
+    ],
+    "02877081-n": [
+      "cubicle",
+      "kiosk"
+    ],
+    "06528946-n": [
+      "invoice",
+      "bill"
+    ],
+    "04610439-n": [
+      "shop",
+      "workshop"
+    ],
+    "09651094-n": [
+      "receiver",
+      "recipient"
+    ],
+    "10783051-n": [
+      "server",
+      "waiter"
+    ],
+    "04182208-n": [
+      "server",
+      "Host"
+    ],
+    "06507939-n": [
+      "slate",
+      "ticket"
+    ],
+    "04303019-n": [
+      "bowl",
+      "stadium"
+    ],
+    "03504286-n": [
+      "scuttle",
+      "opening"
+    ],
+    "04561970-n": [
+      "washing machine",
+      "washer"
+    ],
+    "00724235-n": [
+      "pitcher",
+      "mound"
+    ],
+    "02769539-n": [
+      "stroller",
+      "carriage"
+    ],
+    "13766184-n": [
+      "trio",
+      "triplet"
+    ],
+    "08002640-n": [
+      "trio",
+      "triplet"
+    ],
+    "13765745-n": [
+      "brace",
+      "yoke"
+    ],
+    "00896250-n": [
+      "drill",
+      "recitation"
+    ],
+    "00267650-n": [
+      "fixture",
+      "reparation"
+    ],
+    "04222469-n": [
+      "pavement",
+      "sidewalk"
+    ],
+    "04420036-n": [
+      "terminus",
+      "depot"
+    ],
+    "06273220-n": [
+      "cinema",
+      "film"
+    ],
+    "07019235-n": [
+      "dramaturgy",
+      "theater"
+    ],
+    "15297015-n": [
+      "delay",
+      "postponement"
+    ],
+    "15162842-n": [
+      "holiday",
+      "vacation"
+    ],
+    "00052012-n": [
+      "homecoming",
+      "return"
+    ],
+    "07367675-n": [
+      "shipwreck",
+      "wreck"
+    ],
+    "03417130-n": [
+      "caboose",
+      "galley"
+    ]
+  },
+  "archive_sha256": "8104ab649447a058d8b71369b58636b5c8a6b4260c11b52eae8adac8a0e2f22d",
+  "prompt_sha256": "623be52bc58385735e20ed94196269336ac6317332576def2dc2e3b96634e220",
+  "wordnet_sha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+  "cmudict_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+}

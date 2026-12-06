@@ -1,0 +1,8286 @@
+{
+  "abrasive material": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "acrid": {
+    "chromatic_buckets": [
+      "lime:classic",
+      "lime:muted",
+      "yellow:classic",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-sensory bitter/acrid association"
+    ]
+  },
+  "acrylic": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "violet:bright",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue"
+    ]
+  },
+  "adhesive": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "aerosol can": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "anorak": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "anteroom": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "antiseptic": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "asbestos": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "ash": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "ashen": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "ashtray": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "asphalt": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep",
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association",
+      "characteristic neutral black association"
+    ]
+  },
+  "asphaltic": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "barroom": {
+    "chromatic_buckets": [
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "wood/amber/low-light environment association"
+    ]
+  },
+  "baseboard": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "domestic manufactured surface with common neutral association"
+    ]
+  },
+  "basement": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "bearing": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "bedraggled": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "bedspread": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "beer can": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "beer hall": {
+    "chromatic_buckets": [
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "wood/amber/low-light environment association"
+    ]
+  },
+  "begrimed": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue dark surface/process cue"
+    ]
+  },
+  "billiard room": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green"
+    ]
+  },
+  "bitter": {
+    "chromatic_buckets": [
+      "lime:classic",
+      "lime:muted",
+      "yellow:classic",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-sensory bitter/acrid association"
+    ]
+  },
+  "bland": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all restrained/uniform material cue"
+    ]
+  },
+  "blanket": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "bleach": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "bleached": {
+    "chromatic_buckets": [
+      "blue:pale",
+      "coral:pale",
+      "green:pale",
+      "lime:pale",
+      "magenta:pale",
+      "orange:pale",
+      "red:pale",
+      "teal:pale",
+      "violet:pale",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "cross-hue pale surface/process cue",
+      "characteristic neutral white association"
+    ]
+  },
+  "bloodshot": {
+    "chromatic_buckets": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "red:bright",
+      "red:classic",
+      "red:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with red",
+      "characteristic association with magenta"
+    ]
+  },
+  "blotchy": {
+    "chromatic_buckets": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral material/texture cue; family-level fallback",
+      "characteristic association with magenta"
+    ]
+  },
+  "blotter": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "boarding house": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "boiler": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "brassy": {
+    "chromatic_buckets": [
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with orange",
+      "characteristic association with yellow"
+    ]
+  },
+  "brittle": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues"
+    ]
+  },
+  "brooch": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "buckle": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "bumpy": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "burlap": {
+    "chromatic_buckets": [
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic association with coral",
+      "characteristic association with orange",
+      "characteristic association with yellow",
+      "characteristic neutral pale association"
+    ]
+  },
+  "butcher shop": {
+    "chromatic_buckets": [
+      "red:bright",
+      "red:classic",
+      "red:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with red"
+    ]
+  },
+  "calico": {
+    "chromatic_buckets": [
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic association with coral",
+      "characteristic association with yellow",
+      "characteristic neutral pale association"
+    ]
+  },
+  "callus": {
+    "chromatic_buckets": [
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with yellow"
+    ]
+  },
+  "canteen": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "commercial interior/object with common neutral association"
+    ]
+  },
+  "canvas": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families",
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "carbon paper": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep",
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association",
+      "characteristic neutral black association"
+    ]
+  },
+  "carpet slipper": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "carpeted": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues"
+    ]
+  },
+  "cassette tape": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral black association"
+    ]
+  },
+  "cast iron": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "cathode-ray tube": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "caulk": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association",
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "caustic": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "celluloid": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue",
+      "characteristic association with violet",
+      "characteristic association with magenta",
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "cesspool": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "chain": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "chalk": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "chalkboard": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "chalky": {
+    "chromatic_buckets": [
+      "blue:pale",
+      "coral:pale",
+      "green:pale",
+      "lime:pale",
+      "magenta:pale",
+      "orange:pale",
+      "red:pale",
+      "teal:pale",
+      "violet:pale",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "cross-hue pale surface/process cue",
+      "characteristic neutral white association"
+    ]
+  },
+  "chapped": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues"
+    ]
+  },
+  "checkered": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue"
+    ]
+  },
+  "cigarette butt": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "domestic manufactured surface with common neutral association"
+    ]
+  },
+  "cigarette case": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "cinder": {
+    "chromatic_buckets": [
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic association with orange",
+      "characteristic neutral deep association"
+    ]
+  },
+  "cinder block": {
+    "chromatic_buckets": [
+      "coral:classic",
+      "coral:deep",
+      "coral:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic association with coral",
+      "characteristic neutral mid association"
+    ]
+  },
+  "cistern": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "blue:pale",
+      "teal:muted",
+      "teal:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white",
+      "mid"
+    ],
+    "assignment_rationale": [
+      "porcelain/enamel fixture association",
+      "metal/concrete tank association",
+      "water/porcelain association",
+      "water/enamel association"
+    ]
+  },
+  "clammy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "clinker": {
+    "chromatic_buckets": [
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic association with orange",
+      "characteristic neutral deep association"
+    ]
+  },
+  "clothespin": {
+    "chromatic_buckets": [
+      "orange:classic",
+      "orange:muted",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "unfinished or aged wood association",
+      "unfinished wood association"
+    ]
+  },
+  "cobwebby": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "contaminated": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "copper": {
+    "chromatic_buckets": [
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with coral",
+      "characteristic association with orange",
+      "characteristic association with green",
+      "characteristic association with teal"
+    ]
+  },
+  "corduroy": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "corn": {
+    "chromatic_buckets": [
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with yellow"
+    ]
+  },
+  "corrugated": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue"
+    ]
+  },
+  "corrugated iron": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "crack": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "surface damage applicable across hue families"
+    ]
+  },
+  "crawl space": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "creaky": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "crinkly": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue"
+    ]
+  },
+  "cruddy": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "crumbly": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "crumpled": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "crushed rock": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "crusty": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "cuff": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "curb": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "curtain": {
+    "chromatic_buckets": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "dampness": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "wetness/darkening applicable across hue families"
+    ]
+  },
+  "dandruff": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "dank": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue deep surface/process cue"
+    ]
+  },
+  "daub": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "deadbolt": {
+    "chromatic_buckets": [
+      "yellow:classic",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "metal hardware association",
+      "brass hardware association"
+    ]
+  },
+  "decrepit": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "delicatessen": {
+    "chromatic_buckets": [
+      "teal:bright",
+      "teal:classic",
+      "teal:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "institutional/enamel/tile environment association"
+    ]
+  },
+  "denim": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with blue"
+    ]
+  },
+  "dent": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "surface damage applicable across hue families"
+    ]
+  },
+  "derelict": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "detritus": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "dilapidated": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "diner": {
+    "chromatic_buckets": [
+      "teal:bright",
+      "teal:classic",
+      "teal:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "institutional/enamel/tile environment association"
+    ]
+  },
+  "dingy": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "blue:muted",
+      "coral:dark",
+      "coral:muted",
+      "green:dark",
+      "green:muted",
+      "lime:dark",
+      "lime:muted",
+      "magenta:dark",
+      "magenta:muted",
+      "orange:dark",
+      "orange:muted",
+      "red:dark",
+      "red:muted",
+      "teal:dark",
+      "teal:muted",
+      "violet:dark",
+      "violet:muted",
+      "yellow:dark",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue",
+      "cross-hue dark surface/process cue",
+      "characteristic neutral deep association"
+    ]
+  },
+  "dirt": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "disheveled": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "dishwater": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with blue"
+    ]
+  },
+  "disused": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "dog-eared": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "doormat": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "dowdy": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "downy": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "drab": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "draggled": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "drainboard": {
+    "chromatic_buckets": [
+      "teal:classic",
+      "teal:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white",
+      "mid"
+    ],
+    "assignment_rationale": [
+      "enamel/porcelain-like kitchen fixture association",
+      "stainless or galvanized kitchen fixture association",
+      "enamel/tile kitchen surface association"
+    ]
+  },
+  "drape": {
+    "chromatic_buckets": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "drawbridge": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "dried": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues"
+    ]
+  },
+  "drip pan": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "drippy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "dry rot": {
+    "chromatic_buckets": [
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with orange"
+    ]
+  },
+  "duct": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "duffel bag": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "domestic manufactured surface with common neutral association"
+    ]
+  },
+  "dumpster": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green"
+    ]
+  },
+  "dust coat": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "dusty": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "earthen": {
+    "chromatic_buckets": [
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with coral",
+      "characteristic association with orange"
+    ]
+  },
+  "earwax": {
+    "chromatic_buckets": [
+      "orange:deep",
+      "orange:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with yellow",
+      "characteristic association with orange"
+    ]
+  },
+  "effluent": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "municipal infrastructure/material with common gray/neutral surface"
+    ]
+  },
+  "embossed": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue"
+    ]
+  },
+  "envelope": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral pale association"
+    ]
+  },
+  "eraser": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral pale association"
+    ]
+  },
+  "exhaust": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral black association"
+    ]
+  },
+  "exhaust pipe": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "faded": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale",
+      "coral:pale",
+      "green:pale",
+      "lime:pale",
+      "magenta:pale",
+      "orange:pale",
+      "red:pale",
+      "teal:pale",
+      "violet:pale",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "cross-hue pale surface/process cue",
+      "characteristic association with blue",
+      "characteristic neutral pale association"
+    ]
+  },
+  "fatigues": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green"
+    ]
+  },
+  "fedora": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "fetid": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "fibrous": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue"
+    ]
+  },
+  "filing cabinet": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "film projector": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "fire door": {
+    "chromatic_buckets": [
+      "red:bright",
+      "red:classic",
+      "red:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with red"
+    ]
+  },
+  "fire escape": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "flashing": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "flat tire": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral black association"
+    ]
+  },
+  "flea market": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "flea-bitten": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "flickering": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "violet:bright",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all flickering illumination cue"
+    ]
+  },
+  "flimsy": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "floppy disk": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "fluorescent": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted",
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue",
+      "characteristic association with lime",
+      "characteristic association with blue",
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "fluorescent lamp": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "flyblown": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "flypaper": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "foam rubber": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association",
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "foundry": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "fountain pen": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "frayed": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "frozen": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with blue"
+    ]
+  },
+  "frying pan": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "funnel": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "galosh": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "galvanized iron": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic association with teal",
+      "characteristic association with blue",
+      "characteristic neutral mid association"
+    ]
+  },
+  "garbage heap": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "gauntlet": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "gauze": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "gin mill": {
+    "chromatic_buckets": [
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "wood/amber/low-light environment association"
+    ]
+  },
+  "girdle": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "glove": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "gooey": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "gramophone": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "gravelly": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues"
+    ]
+  },
+  "grease": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "greasy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue deep surface/process cue"
+    ]
+  },
+  "greasy spoon": {
+    "chromatic_buckets": [
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "wood/amber/low-light environment association"
+    ]
+  },
+  "grime": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "grimy": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "blue:deep",
+      "coral:dark",
+      "coral:deep",
+      "green:dark",
+      "green:deep",
+      "lime:dark",
+      "lime:deep",
+      "magenta:dark",
+      "magenta:deep",
+      "orange:dark",
+      "orange:deep",
+      "red:dark",
+      "red:deep",
+      "teal:dark",
+      "teal:deep",
+      "violet:dark",
+      "violet:deep",
+      "yellow:dark",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue deep surface/process cue",
+      "cross-hue dark surface/process cue"
+    ]
+  },
+  "grit": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "grocery store": {
+    "chromatic_buckets": [
+      "teal:bright",
+      "teal:classic",
+      "teal:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "institutional/enamel/tile environment association"
+    ]
+  },
+  "grubby": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "gummy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "gunk": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "municipal infrastructure/material with common gray/neutral surface"
+    ]
+  },
+  "gutter": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "hair curler": {
+    "chromatic_buckets": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with magenta"
+    ]
+  },
+  "hair grease": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "hair tonic": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "hairnet": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "handkerchief": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "hard hat": {
+    "chromatic_buckets": [
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with yellow"
+    ]
+  },
+  "hardboard": {
+    "chromatic_buckets": [
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic association with yellow",
+      "characteristic neutral pale association"
+    ]
+  },
+  "haversack": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "heating pad": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "hinge": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "homespun": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all restrained/uniform material cue"
+    ]
+  },
+  "hot plate": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "housecoat": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "icebox": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "imitation": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all restrained/uniform material cue"
+    ]
+  },
+  "imitation leather": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "incandescent lamp": {
+    "chromatic_buckets": [
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with orange"
+    ]
+  },
+  "incinerator": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "innersole": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "insole": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "institutional": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with lime",
+      "characteristic association with green"
+    ]
+  },
+  "ironing board": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "irregular": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "jagged": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "jaundiced": {
+    "chromatic_buckets": [
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with yellow",
+      "characteristic association with lime"
+    ]
+  },
+  "junk heap": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "junk shop": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "junkyard": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "kerosene lamp": {
+    "chromatic_buckets": [
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with orange"
+    ]
+  },
+  "knobby": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "knotted": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "lampshade": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "landfill": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "lapel": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "laundry": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale",
+      "teal:bright",
+      "teal:classic",
+      "teal:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with blue",
+      "institutional/enamel/tile environment association"
+    ]
+  },
+  "leatherette": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "leathery": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "ledger": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "lime": {
+    "chromatic_buckets": [
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with lime"
+    ]
+  },
+  "linoleum": {
+    "chromatic_buckets": [
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with teal",
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "lint": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral pale association"
+    ]
+  },
+  "livid": {
+    "chromatic_buckets": [
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with violet"
+    ]
+  },
+  "loading dock": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "loam": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "locker room": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "lukewarm": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "lumpy": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "lunchroom": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "lye": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "machine shop": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "magnetic tape": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "mailbox": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with blue"
+    ]
+  },
+  "manhole": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "manhole cover": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "manure": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "yellow:deep",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green",
+      "characteristic association with yellow"
+    ]
+  },
+  "marshy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues",
+      "characteristic association with green"
+    ]
+  },
+  "mass-produced": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all restrained/uniform material cue"
+    ]
+  },
+  "matchbook": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "matte": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "matted": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue"
+    ]
+  },
+  "mattress": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "mealy": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues"
+    ]
+  },
+  "microfiche": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "mildew": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue dark surface/process cue",
+      "characteristic association with lime",
+      "characteristic association with green"
+    ]
+  },
+  "misshapen": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues"
+    ]
+  },
+  "mold": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue dark surface/process cue",
+      "characteristic association with lime",
+      "characteristic association with green"
+    ]
+  },
+  "moth-eaten": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "mothball": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral pale association"
+    ]
+  },
+  "motor oil": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep",
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association",
+      "characteristic neutral black association"
+    ]
+  },
+  "mottled": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue",
+      "characteristic association with violet"
+    ]
+  },
+  "mucus": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green",
+      "characteristic association with yellow"
+    ]
+  },
+  "muffler": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "muggy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "murky": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "cross-hue deep surface/process cue",
+      "characteristic neutral deep association"
+    ]
+  },
+  "musty": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "neckband": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "garment/textile capable of carrying multiple dye colors"
+    ]
+  },
+  "negative": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "nickel": {
+    "chromatic_buckets": [
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic association with teal",
+      "characteristic neutral mid association"
+    ]
+  },
+  "nightshirt": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "nondescript": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all restrained/uniform material cue"
+    ]
+  },
+  "notched": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "notice board": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "nozzle": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "nubby": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "oilcan": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "oilcloth": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "ooze": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "opaque": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues"
+    ]
+  },
+  "overshoe": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "oxidation": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green",
+      "characteristic association with teal"
+    ]
+  },
+  "packing case": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "pail": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "pantry": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "pantyhose": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "paper cup": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "paper towel": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "parched": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues",
+      "characteristic association with orange",
+      "characteristic association with yellow"
+    ]
+  },
+  "parking meter": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "particle board": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "pasty": {
+    "chromatic_buckets": [
+      "blue:pale",
+      "coral:pale",
+      "green:pale",
+      "lime:pale",
+      "magenta:pale",
+      "orange:pale",
+      "red:pale",
+      "teal:pale",
+      "violet:pale",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "cross-hue pale surface/process cue",
+      "characteristic neutral pale association"
+    ]
+  },
+  "patent leather": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted",
+      "violet:bright",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue",
+      "characteristic association with teal",
+      "characteristic neutral black association"
+    ]
+  },
+  "pavement": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "pawnshop": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "pea jacket": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "pegboard": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "pencil sharpener": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "perforated": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "perspiration": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "wetness/darkening applicable across hue families"
+    ]
+  },
+  "petticoat": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "phlegm": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green",
+      "characteristic association with yellow"
+    ]
+  },
+  "phonograph": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "phonograph record": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral black association"
+    ]
+  },
+  "picture tube": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "pillbox": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "pillow": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral pale association"
+    ]
+  },
+  "pillowcase": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral pale association"
+    ]
+  },
+  "pipe": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "pitted": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "plastered": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "characteristic association with coral"
+    ]
+  },
+  "plastic": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "violet:bright",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue",
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "pleat": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "plywood": {
+    "chromatic_buckets": [
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic association with orange",
+      "characteristic association with yellow",
+      "characteristic neutral pale association"
+    ]
+  },
+  "pocket watch": {
+    "chromatic_buckets": [
+      "yellow:classic",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid",
+      "deep"
+    ],
+    "assignment_rationale": [
+      "metal case association",
+      "aged metal/case association",
+      "brass/gold watch-case association"
+    ]
+  },
+  "pockmarked": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "polished": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "violet:bright",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue"
+    ]
+  },
+  "pothole": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "municipal infrastructure/material with common gray/neutral surface"
+    ]
+  },
+  "power line": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "pub": {
+    "chromatic_buckets": [
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "wood/amber/low-light environment association"
+    ]
+  },
+  "pulley": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "putrefaction": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green"
+    ]
+  },
+  "putrid": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "putty": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association",
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "quilted": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue"
+    ]
+  },
+  "raddled": {
+    "chromatic_buckets": [
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "red:bright",
+      "red:classic",
+      "red:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with red",
+      "characteristic association with coral",
+      "characteristic association with magenta"
+    ]
+  },
+  "radiator cap": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "ragged": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "railroad tie": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "municipal infrastructure/material with common gray/neutral surface"
+    ]
+  },
+  "rancid": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "ratty": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "rayon": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "reclaimed": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "record sleeve": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured material/surface available across multiple hues",
+      "common manufactured-object/material association"
+    ]
+  },
+  "reel": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "reflective": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue",
+      "characteristic association with teal",
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "refuse": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "municipal infrastructure/material with common gray/neutral surface"
+    ]
+  },
+  "residue": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "resin": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association",
+      "manufactured material/surface available across multiple hues"
+    ]
+  },
+  "rhinestone": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue",
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "ribbed": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue"
+    ]
+  },
+  "rip": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "surface damage applicable across hue families"
+    ]
+  },
+  "rocky": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "rot": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green",
+      "characteristic association with orange"
+    ]
+  },
+  "rubber band": {
+    "chromatic_buckets": [
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with lime"
+    ]
+  },
+  "rubbery": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "rubbish": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "municipal infrastructure/material with common gray/neutral surface"
+    ]
+  },
+  "rubbish heap": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "rubble": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "ruffle": {
+    "chromatic_buckets": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "rug": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "rumpled": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "run-down": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "runny": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "safety razor": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "sallow": {
+    "chromatic_buckets": [
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with yellow"
+    ]
+  },
+  "salt": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "sand": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "saucepan": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "sawdust": {
+    "chromatic_buckets": [
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with orange",
+      "characteristic association with yellow"
+    ]
+  },
+  "scale": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "scarf": {
+    "chromatic_buckets": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "scrap": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "scratch": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "surface damage applicable across hue families"
+    ]
+  },
+  "scratchy": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "scruffy": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "scuff": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "surface damage applicable across hue families"
+    ]
+  },
+  "scum": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with green"
+    ]
+  },
+  "secondhand": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "seedy": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "septic": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues",
+      "characteristic association with lime",
+      "characteristic association with green"
+    ]
+  },
+  "septic tank": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "sequin": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "coral:bright",
+      "green:bright",
+      "lime:bright",
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "orange:bright",
+      "red:bright",
+      "teal:bright",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale",
+      "yellow:bright"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue bright surface/process cue",
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "sewage": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic association with green",
+      "characteristic association with teal",
+      "characteristic neutral deep association"
+    ]
+  },
+  "shabby": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "shack": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "shaving brush": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "manufactured/paper artifact with common neutral surface"
+    ]
+  },
+  "shaving cream": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "sheet": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "sheet metal": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic association with teal",
+      "characteristic association with blue",
+      "characteristic neutral mid association"
+    ]
+  },
+  "shoddy": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "shoe polish": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral black association"
+    ]
+  },
+  "shoebox": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "domestic manufactured surface with common neutral association"
+    ]
+  },
+  "shop window": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "shopping bag": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "shopworn": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "short circuit": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral black association"
+    ]
+  },
+  "shorts": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "shoulder pad": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "show window": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "shower curtain": {
+    "chromatic_buckets": [
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with teal"
+    ]
+  },
+  "shredded": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "shriveled": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "sickly": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "signpost": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "skillet": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "slag": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "sleet": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with blue"
+    ]
+  },
+  "slicker": {
+    "chromatic_buckets": [
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with lime"
+    ]
+  },
+  "slimy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "slipper": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "sludge": {
+    "chromatic_buckets": [
+      "green:classic",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic association with lime",
+      "characteristic association with green",
+      "characteristic neutral deep association"
+    ]
+  },
+  "slush": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with blue"
+    ]
+  },
+  "slushy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "smock": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "smog": {
+    "chromatic_buckets": [
+      "yellow:deep",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic association with yellow",
+      "characteristic neutral mid association"
+    ]
+  },
+  "smoky": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "coral:dark",
+      "coral:deep",
+      "coral:muted",
+      "green:dark",
+      "green:deep",
+      "green:muted",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "orange:dark",
+      "orange:deep",
+      "orange:muted",
+      "red:dark",
+      "red:deep",
+      "red:muted",
+      "teal:dark",
+      "teal:deep",
+      "teal:muted",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "yellow:dark",
+      "yellow:deep",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue",
+      "cross-hue deep surface/process cue",
+      "cross-hue dark surface/process cue"
+    ]
+  },
+  "snowplow": {
+    "chromatic_buckets": [
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with orange"
+    ]
+  },
+  "snuffbox": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "soap dish": {
+    "chromatic_buckets": [
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with teal"
+    ]
+  },
+  "soap powder": {
+    "chromatic_buckets": [
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic association with yellow",
+      "characteristic neutral white association"
+    ]
+  },
+  "sock": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "sodden": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue deep surface/process cue"
+    ]
+  },
+  "sofa": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "domestic manufactured surface with common neutral association"
+    ]
+  },
+  "soggy": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "soiled": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "blue:deep",
+      "coral:dark",
+      "coral:deep",
+      "green:dark",
+      "green:deep",
+      "lime:dark",
+      "lime:deep",
+      "magenta:dark",
+      "magenta:deep",
+      "orange:dark",
+      "orange:deep",
+      "red:dark",
+      "red:deep",
+      "teal:dark",
+      "teal:deep",
+      "violet:dark",
+      "violet:deep",
+      "yellow:dark",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue deep surface/process cue",
+      "cross-hue dark surface/process cue"
+    ]
+  },
+  "solder": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "soot": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral black association"
+    ]
+  },
+  "sooty": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "cross-hue dark surface/process cue",
+      "characteristic neutral black association"
+    ]
+  },
+  "soup kitchen": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "sour": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:classic",
+      "lime:dark",
+      "lime:muted",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:classic",
+      "yellow:dark",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues",
+      "cross-sensory bitter/acrid association"
+    ]
+  },
+  "space heater": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "splintery": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "sponge": {
+    "chromatic_buckets": [
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with yellow"
+    ]
+  },
+  "spongy": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "squalid": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "stagnant": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "stale": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "steel": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "stinking": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "stockroom": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "stop sign": {
+    "chromatic_buckets": [
+      "red:bright",
+      "red:classic",
+      "red:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with red"
+    ]
+  },
+  "stopcock": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "storefront": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "storm drain": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "streak": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "industrial material/object with common gray/neutral surface"
+    ]
+  },
+  "streaked": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue classic surface/process cue",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "string": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "stringy": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "subway": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "sun-dried": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "sunbaked": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:bright",
+      "orange:classic",
+      "orange:deep",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all dry/rough surface cues",
+      "characteristic association with coral",
+      "characteristic association with orange"
+    ]
+  },
+  "sweater": {
+    "chromatic_buckets": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "characteristic association with violet",
+      "characteristic association with magenta"
+    ]
+  },
+  "sweatpants": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "sweatshirt": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "garment/textile capable of carrying multiple dye colors"
+    ]
+  },
+  "tablecloth": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "tainted": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "tangled": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "tape recorder": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "taproom": {
+    "chromatic_buckets": [
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "wood/amber/low-light environment association"
+    ]
+  },
+  "tar paper": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep",
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association",
+      "characteristic neutral black association"
+    ]
+  },
+  "tarmac": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "tattered": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "tatty": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "tavern": {
+    "chromatic_buckets": [
+      "orange:dark",
+      "orange:deep",
+      "orange:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association",
+      "wood/amber/low-light environment association"
+    ]
+  },
+  "telephone pole": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "tenement": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "tennis shoe": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "garment/textile capable of carrying multiple dye colors"
+    ]
+  },
+  "tepid": {
+    "chromatic_buckets": [
+      "blue:deep",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all wet/dense surface cues"
+    ]
+  },
+  "threadbare": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "timeworn": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "tin can": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "tinny": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "toaster": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid",
+      "deep"
+    ],
+    "assignment_rationale": [
+      "chrome/stainless appliance association",
+      "aged appliance association"
+    ]
+  },
+  "toilet paper": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "white"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral white association"
+    ]
+  },
+  "torn": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "trailer park": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "trash": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "municipal infrastructure/material with common gray/neutral surface"
+    ]
+  },
+  "trash can": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "trench coat": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "tumble-down": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "tunnel": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "typewriter": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "deep"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral deep association"
+    ]
+  },
+  "typewriter ribbon": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "black"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral black association"
+    ]
+  },
+  "unbleached": {
+    "chromatic_buckets": [
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "characteristic association with coral",
+      "characteristic association with yellow",
+      "characteristic neutral pale association"
+    ]
+  },
+  "unclean": {
+    "chromatic_buckets": [
+      "blue:dark",
+      "coral:dark",
+      "green:dark",
+      "lime:dark",
+      "magenta:dark",
+      "orange:dark",
+      "red:dark",
+      "teal:dark",
+      "violet:dark",
+      "yellow:dark"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all contamination/decay cues"
+    ]
+  },
+  "uncombed": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "underpass": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "characteristic neutral mid association"
+    ]
+  },
+  "undershirt": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "unpainted": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "unpaved": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "unpressed": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "unsealed": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "untrimmed": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral sensory/material condition; conservative family fallback"
+    ]
+  },
+  "unwashed": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "urinal": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "municipal infrastructure/material with common gray/neutral surface"
+    ]
+  },
+  "used": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "vestibule": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "built-environment/material palette association"
+    ]
+  },
+  "wan": {
+    "chromatic_buckets": [
+      "blue:pale",
+      "coral:pale",
+      "green:pale",
+      "lime:pale",
+      "magenta:pale",
+      "orange:pale",
+      "red:pale",
+      "teal:pale",
+      "violet:pale",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "cross-hue pale surface/process cue",
+      "characteristic neutral pale association"
+    ]
+  },
+  "warped": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "washboard": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "washcloth": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "domestic manufactured surface with common neutral association"
+    ]
+  },
+  "washed-out": {
+    "chromatic_buckets": [
+      "blue:pale",
+      "coral:pale",
+      "green:pale",
+      "lime:pale",
+      "magenta:pale",
+      "orange:pale",
+      "red:pale",
+      "teal:pale",
+      "violet:pale",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "cross-hue pale surface/process cue",
+      "characteristic neutral pale association"
+    ]
+  },
+  "washrag": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "domestic manufactured surface with common neutral association"
+    ]
+  },
+  "waste pipe": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "watchband": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "leather/textile watchband available across hue families",
+      "metal/leather watchband association"
+    ]
+  },
+  "water tower": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "mid"
+    ],
+    "assignment_rationale": [
+      "common manufactured-object/material association"
+    ]
+  },
+  "waterlogged": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale",
+      "coral:deep",
+      "green:deep",
+      "lime:deep",
+      "magenta:deep",
+      "orange:deep",
+      "red:deep",
+      "teal:deep",
+      "violet:deep",
+      "yellow:deep"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue deep surface/process cue",
+      "characteristic association with blue"
+    ]
+  },
+  "watery": {
+    "chromatic_buckets": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale",
+      "coral:pale",
+      "green:pale",
+      "lime:pale",
+      "magenta:pale",
+      "orange:pale",
+      "red:pale",
+      "teal:pale",
+      "violet:pale",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue pale surface/process cue",
+      "characteristic association with blue"
+    ]
+  },
+  "waxen": {
+    "chromatic_buckets": [
+      "blue:pale",
+      "coral:pale",
+      "green:pale",
+      "lime:pale",
+      "magenta:pale",
+      "orange:pale",
+      "red:pale",
+      "teal:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale",
+      "yellow:pale"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [
+      "pale"
+    ],
+    "assignment_rationale": [
+      "cross-hue pale surface/process cue",
+      "characteristic association with violet",
+      "characteristic neutral pale association"
+    ]
+  },
+  "waxy": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "wear and tear": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "surface damage applicable across hue families"
+    ]
+  },
+  "weather-beaten": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:classic",
+      "coral:deep",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue",
+      "characteristic association with coral"
+    ]
+  },
+  "weathered": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "cross-hue muted surface/process cue"
+    ]
+  },
+  "webbing": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "window screen": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  },
+  "windswept": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "wiry": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "withered": {
+    "chromatic_buckets": [
+      "blue:muted",
+      "coral:muted",
+      "green:muted",
+      "lime:muted",
+      "magenta:muted",
+      "orange:muted",
+      "red:muted",
+      "teal:muted",
+      "violet:muted",
+      "yellow:muted"
+    ],
+    "family_fallbacks": [],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all aging/wear cues"
+    ]
+  },
+  "woolly": {
+    "chromatic_buckets": [
+      "blue:classic",
+      "coral:classic",
+      "green:classic",
+      "lime:classic",
+      "magenta:classic",
+      "orange:classic",
+      "red:classic",
+      "teal:classic",
+      "violet:classic",
+      "yellow:classic"
+    ],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "all texture/structure cues",
+      "hue-neutral material/texture cue; family-level fallback"
+    ]
+  },
+  "yarn": {
+    "chromatic_buckets": [],
+    "family_fallbacks": [
+      "blue",
+      "coral",
+      "green",
+      "lime",
+      "magenta",
+      "orange",
+      "red",
+      "teal",
+      "violet",
+      "yellow"
+    ],
+    "neutral_buckets": [],
+    "assignment_rationale": [
+      "dyed/woven material or garment; credible across hue families"
+    ]
+  }
+}

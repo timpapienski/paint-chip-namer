@@ -1,0 +1,10 @@
+Open English WordNet 2025 — license notice
+
+This resource is derived from Princeton WordNet under the WordNet License and further developed under the Creative Commons Attribution 4.0 International License. Attribution should be given to both Princeton WordNet and the Open English WordNet team.
+
+Open English WordNet Team copyright: 2019-present.
+License: Creative Commons Attribution 4.0 International.
+License URL: https://creativecommons.org/licenses/by/4.0/
+Upstream license file: https://github.com/globalwordnet/english-wordnet/blob/2025-edition/LICENSE.md
+
+Changes represented by this Paint Fiction package: lexical selection, editorial perceptual classification, grouping, development interchange formatting and CMUdict phonetic enrichment.

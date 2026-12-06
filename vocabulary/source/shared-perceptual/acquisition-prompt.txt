@@ -1,0 +1,389 @@
+# Paint Fiction — Shared Perceptual Vocabulary Acquisition
+
+## Objective
+
+Research, extract, curate and perceptually classify 500 unique lexical entries for the shared perceptual vocabulary of Paint Fiction, a deterministic procedural color-naming application.
+
+Unlike the independent creative dimensions, this vocabulary provides a direct sensory relationship between the selected color and the generated name.
+
+The vocabulary will be shared by Grunge, Goth, Oxytocin and Steam Punk.
+
+Traditional remains an independent control and does not consume this vocabulary.
+
+## Sources
+
+Primary lexical repository: Open English WordNet.
+
+- https://en-word.net/
+- https://github.com/globalwordnet/english-wordnet
+
+Secondary phonetic repository: Carnegie Mellon Pronouncing Dictionary (CMUdict).
+
+- https://github.com/cmusphinx/cmudict
+
+Use the supplied Open English WordNet 2025 Edition source archive.
+
+Retrieve lexical entries and pronunciation records from the actual source datasets.
+
+Do not fabricate lexical provenance, synset identifiers, sense keys or pronunciation records.
+
+Use the same pinned dataset versions and acquisition methodology established for the other Paint Fiction vocabulary banks wherever available.
+
+Record dataset versions, source URLs, licensing requirements, source fingerprints and extraction methodology.
+
+## Creative philosophy
+
+Paint Fiction explores the relationship between color, language, memory and human imagination through constrained serendipity.
+
+- Evocation over description.
+- Specificity over abstraction.
+- Resonance over agreement.
+- Serendipity over predictability.
+- Musicality without predictability.
+
+Nonsense is permissible. Banality is undesirable.
+
+The prompts cultivate possibility. The algorithm orchestrates serendipity. The human discovers meaning.
+
+## Role in the naming architecture
+
+The approved experimental naming algorithm requests three semantic pairing modes:
+
+- 35% shared perceptual modifier + dimensional noun.
+- 45% dimensional modifier + dimensional noun.
+- 20% dimensional modifier + shared associative noun.
+
+This acquisition supplies the first pairing mode.
+
+Every acquired lexical entry must be grammatically suitable for use as a pre-nominal modifier.
+
+Adjectives, adjectival participles and established nouns suitable for use as noun adjuncts are acceptable.
+
+Do not generate complete paint names.
+
+## Creative intent
+
+Acquire vocabulary with recognizable associations to physical appearance, material properties, sensory experience and the circumstances through which objects acquire their colors.
+
+Favor words that carry additional imaginative potential beyond their immediate perceptual characteristics.
+
+For example:
+
+- Favor galvanized over gray.
+- Favor porcelain over white.
+- Favor patinated over green.
+- Favor parched over yellow.
+- Favor carbonized over black.
+- Favor unbleached over beige.
+
+These examples illustrate editorial intent and must not be treated as verified source records.
+
+The vocabulary should provide perceptual grounding without prescribing a complete interpretation of the color.
+
+## Semantic territories
+
+Explore the following territories without restricting acquisition exclusively to them.
+
+### Materials
+
+- Metals and alloys
+- Minerals and gemstones
+- Ceramics and porcelain
+- Glass and optical materials
+- Woods and natural fibers
+- Textiles and leather
+- Paper and parchment
+- Architectural materials
+- Industrial materials
+- Organic materials
+
+### Surface characteristics
+
+- Gloss and reflectivity
+- Transparency and translucency
+- Opacity
+- Texture
+- Grain
+- Polish
+- Surface irregularity
+- Coatings and finishes
+- Pigmentation
+- Weathering
+
+### Material transformation
+
+- Oxidation
+- Tarnishing
+- Patination
+- Bleaching
+- Fading
+- Scorching
+- Carbonization
+- Corrosion
+- Drying
+- Staining
+- Fermentation
+- Cooking
+- Mineral deposition
+- Exposure to sunlight
+- Aging and wear
+
+### Natural phenomena
+
+- Atmospheric conditions
+- Geological formations
+- Water and ice
+- Botanical materials
+- Seasonal transformations
+- Soil and sediment
+- Light and shadow
+- Celestial phenomena
+- Natural pigments
+
+### Human environments
+
+- Domestic materials
+- Institutional surfaces
+- Industrial finishes
+- Architectural coatings
+- Manufactured objects
+- Consumer materials
+- Historical artifacts
+- Occupational materials
+- Decorative finishes
+
+### Sensory cross-associations
+
+Explore words associated with temperature, moisture, texture, weight, density and other sensory qualities when they possess a credible relationship to visual appearance.
+
+Permit indirect associations, but avoid entirely arbitrary perceptual classifications.
+
+## Perceptual classification
+
+Use the existing Paint Fiction color classification architecture.
+
+### Chromatic hue families
+
+- red
+- coral
+- orange
+- yellow
+- lime
+- green
+- teal
+- blue
+- violet
+- magenta
+
+### Chromatic mood buckets
+
+- pale
+- muted
+- classic
+- bright
+- deep
+- dark
+
+### Neutral colors
+
+The existing application uses five neutral lightness buckets.
+
+Obtain the exact neutral bucket identifiers and classifier boundaries from the supplied Traditional vocabulary or application source when available.
+
+Do not invent runtime bucket identifiers.
+
+### Classification requirements
+
+Assign each lexical entry to one or more appropriate perceptual buckets.
+
+The approved runtime lookup supports:
+
+- family:mood
+- family
+
+For example:
+
+- green:muted
+- red:deep
+- teal:pale
+- neutral:mid
+- blue
+
+These examples are illustrative.
+
+An entry may legitimately belong to multiple perceptual buckets.
+
+For example, frosted may have credible associations with several pale hue families. Tarnished may apply to multiple muted or dark metallic associations.
+
+Do not force entries into mutually exclusive categories.
+
+Where a word has a general hue association but no meaningful mood specificity, assign it to the appropriate family-level fallback rather than inventing precision.
+
+Perceptual assignments are editorial judgments. Clearly distinguish these judgments from lexical facts supplied by WordNet.
+
+## Coverage requirements
+
+Acquire 500 unique lexical entries, counted independently of their perceptual bucket assignments.
+
+Ensure broad coverage of the entire color spectrum, including:
+
+- All ten chromatic hue families.
+- All six chromatic mood categories.
+- All five neutral lightness categories.
+- Difficult desaturated and intermediate colors.
+- Whites, blacks, grays and near-neutral colors.
+
+Aim for at least eight eligible modifiers per supported family:mood bucket, allowing justified overlap and family-level fallback.
+
+Report any underrepresented or unsupported buckets explicitly.
+
+Do not fabricate associations merely to satisfy numerical coverage targets.
+
+## Editorial direction
+
+Favor material specificity over conventional color adjectives.
+
+Favor circumstances that transform appearance over static color description.
+
+Favor recognizable physical experiences over decorative abstraction.
+
+Explore the relationship between color and:
+
+- What an object is made from.
+- How an object has been manufactured.
+- How an object has aged.
+- What an object has been exposed to.
+- How an object feels.
+- How an object reflects or transmits light.
+
+Include ordinary, unfashionable and unexpected materials alongside traditionally attractive ones.
+
+Do not restrict acquisition to vocabulary suitable for an aspirational paint catalog.
+
+The perceptual bank must remain sufficiently dimension-neutral to participate in Grunge, Goth, Oxytocin and Steam Punk without overwhelming their independent linguistic identities.
+
+## Editorial exclusions
+
+Avoid:
+
+- Excessive reliance on literal color names.
+- Generic commercial paint naming clichés.
+- Decorative adjectives without meaningful perceptual associations.
+- Subjective aesthetic judgments such as beautiful, luxurious or exquisite.
+- Unsupported material or chemical claims.
+- Proprietary product names and branded color names.
+- Excessively obscure scientific terminology.
+- Gratuitously offensive vocabulary.
+
+Literal color terms are not prohibited, but should represent a minority of the acquired vocabulary.
+
+Do not invent lexical entries to complete a perceptual category.
+
+## Phonetic enrichment
+
+Using CMUdict, programmatically enrich eligible lexical entries with:
+
+- ARPABET pronunciation.
+- Initial phonetic sound.
+- Rhyme key derived from the final stressed vowel and subsequent phonemes.
+- Syllable count.
+- Alternative pronunciations where available.
+
+Preserve entries that lack pronunciation records.
+
+Do not invent pronunciations or bias vocabulary acquisition toward rhyming or alliterative words.
+
+Maintain compatibility with the shared phonetic enrichment methodology established for the other Paint Fiction vocabulary banks.
+
+## Editorial quality control
+
+Evaluate acquired vocabulary according to the following principles.
+
+### Perceptual fidelity
+
+Does the lexical entry have a credible association with the assigned color characteristics?
+
+### Sensory richness
+
+Does the word communicate material, texture, temperature, atmosphere or physical circumstance beyond literal color?
+
+### Grammatical compatibility
+
+Can the entry function naturally as a pre-nominal modifier?
+
+### Associative potential
+
+Can the word participate in unexpected combinations without imposing a predetermined interpretation?
+
+### Dimensional neutrality
+
+Can the vocabulary support different creative dimensions without dominating their independent identities?
+
+### Coverage
+
+Does the vocabulary adequately represent chromatic and achromatic colors, including less obvious color categories?
+
+Remove duplicates, unnecessary inflections and unsuitable entries.
+
+Preserve opportunities for semantic dissonance.
+
+Clearly distinguish WordNet-derived lexical information, CMUdict-derived phonetic information and editorially assigned perceptual classifications.
+
+## Runtime compatibility
+
+The approved runtime schema uses perceptual modifier entries containing:
+
+- text
+- optional initial phonetic key array
+- optional rhyme key array
+
+Entries are organized under perceptual bucket identifiers.
+
+The final runtime vocabulary will be converted by Codex into the perceptualModifiers section of shared.json.
+
+Retain complete source provenance, lexical classifications, pronunciations and perceptual assignment rationales in the development interchange artifacts.
+
+Do not modify the runtime schema or application.
+
+## Deliverables
+
+Provide a downloadable ZIP archive containing:
+
+1. perceptual_vocabulary.json
+2. perceptual_vocabulary.csv
+3. editorial_sample_50.csv
+4. perceptual_coverage.csv
+5. counts.json
+6. README.md documenting provenance and methodology.
+7. Reproducible acquisition and enrichment scripts.
+8. Editorial search seeds.
+9. Applicable source citations and license notices.
+
+Maintain compatibility with the vocabulary interchange methodology established by the other Paint Fiction acquisitions, extending it only as necessary to document perceptual assignments.
+
+Report:
+
+- Actual unique lexical entry count.
+- Grammatical classifications.
+- Phonetic coverage.
+- Source fingerprints.
+- Lexical graph exploration statistics.
+- Total perceptual bucket assignments.
+- Unique entries available to each perceptual bucket.
+- Family-level fallback coverage.
+- Underrepresented perceptual categories.
+- Outstanding editorial or classification concerns.
+
+If the actual source dataset cannot be accessed, report the limitation rather than fabricating source validation.
+
+Do not modify the Paint Fiction application.
+
+## Final creative instruction
+
+Do not simply describe the color.
+
+Find the materials, textures, processes and circumstances that might have brought that color into existence.
+
+Give the algorithm a sensory foothold.
+
+Leave the rest to the imagination.

@@ -1,0 +1,331 @@
+# Paint Fiction — Oxytocin Vocabulary Acquisition
+
+## Objective
+
+Research, extract and curate 1,000 unique lexical entries for the Oxytocin dimension of Paint Fiction, a deterministic procedural color-naming application.
+
+## Sources
+
+Primary lexical repository: Open English WordNet.
+
+- https://en-word.net/
+- https://github.com/globalwordnet/english-wordnet
+
+Secondary phonetic repository: Carnegie Mellon Pronouncing Dictionary (CMUdict).
+
+- https://github.com/cmusphinx/cmudict
+
+Retrieve vocabulary and pronunciation data from the actual source datasets. Do not fabricate lexical provenance or phonetic records.
+
+Use the same pinned dataset versions and acquisition methodology established for the Grunge and Goth dimensions wherever available.
+
+Record dataset versions, source URLs, licensing requirements, source fingerprints and extraction methodology.
+
+## Creative philosophy
+
+Paint Fiction explores the relationship between color, language, memory and human imagination.
+
+The objective is to create conditions for unexpected emotional associations, including involuntary autobiographical memory, through constrained serendipity.
+
+- Evocation over description.
+- Specificity over abstraction.
+- Resonance over agreement.
+- Serendipity over predictability.
+- Musicality without predictability.
+
+Nonsense is permissible. Banality is undesirable.
+
+The prompts cultivate possibility. The algorithm orchestrates serendipity. The human discovers meaning.
+
+## Creative dimension: Oxytocin
+
+Explore the ordinary circumstances, objects, relationships and experiences through which human beings experience affection, attachment, belonging, familiarity, trust, companionship and shared happiness.
+
+Oxytocin is used here as a metaphorical creative dimension, not as a scientific claim concerning hormonal responses.
+
+The objective is not to describe happiness. It is to evoke the circumstances in which happiness, affection and emotional connection are experienced.
+
+Draw vocabulary from the following semantic territories without restricting exploration exclusively to them:
+
+### Childhood and discovery
+
+- Childhood games and pastimes
+- School routines and furnishings
+- Playgrounds and recreational facilities
+- Toys and amusements
+- Summer vacations
+- School carnivals and county fairs
+- Sleepovers and birthday parties
+- Innocent mischief
+- Childhood collections and treasured possessions
+- First experiences and discoveries
+
+### Family and domestic life
+
+- Family meals and kitchen rituals
+- Grandparents and extended family
+- Household furnishings
+- Domestic textiles
+- Familiar household appliances
+- Family vehicles
+- Sunday routines
+- Hand-me-down possessions
+- Family photographs
+- Homemade gifts
+- Domestic sounds and smells
+
+### Belonging and community
+
+- Neighborhood institutions
+- Public transportation
+- Community celebrations
+- Local shops and restaurants
+- Civic gatherings
+- School events
+- Sporting traditions
+- Religious and cultural celebrations
+- Shared public spaces
+- Familiar occupations
+- Acts of kindness and hospitality
+
+### Affection and companionship
+
+- Friendship
+- Courtship and innocent romance
+- Shared rituals
+- Greetings and reunions
+- Expressions of care
+- Companion animals
+- Gifts and keepsakes
+- Comforting garments and objects
+- Familiar gestures
+- Mutual trust
+- Quiet companionship
+
+### Nostalgia and cultural memory
+
+- Obsolete consumer products
+- Analog technologies
+- Historical household materials
+- Unfashionable garments
+- Forgotten occupations
+- Period furnishings
+- Traditional crafts
+- Childhood entertainment
+- Travel souvenirs
+- Everyday objects associated with previous generations
+
+### Sensory experience
+
+- Familiar textures
+- Cooking aromas
+- Seasonal foods
+- Warmth and comfort
+- Water and summer recreation
+- Fresh laundry
+- Familiar sounds
+- Domestic materials
+- Outdoor recreation
+- Weather and seasonal rituals
+
+Follow unexpected conceptual relationships within WordNet. Actively explore beyond the initial editorial search seeds.
+
+## Editorial direction
+
+Favor the ordinary artifacts of affection over the abstract vocabulary of affection.
+
+Favor a lunchbox over a declaration of love.
+
+Favor a station wagon over a generic reference to family.
+
+Favor a dunk tank over a generic expression of happiness.
+
+Favor corduroy over a generic description of comfort.
+
+The mundane is often more emotionally evocative than the poetic.
+
+Include objects that may acquire emotional significance through repeated exposure, human relationships, familiarity, personal history or cultural association.
+
+Do not require the vocabulary itself to possess an explicitly positive emotional meaning. An otherwise neutral word may become deeply evocative when combined with another word and presented alongside a color.
+
+Permit tenderness, humor, nostalgia, wistfulness and bittersweet remembrance.
+
+Do not assume that every viewer shares the same childhood, family structure, cultural background or life experience.
+
+The application should invite personal interpretation rather than prescribe a particular model of happiness.
+
+## Creative benchmarks
+
+Dunk Tank evokes an atmosphere of summer recreation, communal anticipation, laughter and shared enjoyment without explicitly describing any of those emotions.
+
+Municipal Corduroy demonstrates how two seemingly unrelated words and a color can unexpectedly evoke a deeply personal autobiographical memory.
+
+These benchmarks illustrate the intended creative mechanism.
+
+Do not reproduce them as predefined names or deliberately reconstruct their associations.
+
+Supply the linguistic ingredients from which equally surprising experiences might emerge.
+
+## Emotional spectrum
+
+The vocabulary should collectively support:
+
+- Quiet contentment
+- Affection
+- Playfulness
+- Belonging
+- Familiarity
+- Tenderness
+- Reassurance
+- Shared laughter
+- Gentle embarrassment
+- Nostalgia
+- Anticipation
+- Discovery
+- Bittersweet remembrance
+- Comfort
+- Companionship
+
+Do not restrict Oxytocin to cheerful or pastel associations.
+
+The entire color spectrum should be capable of participating in this dimension.
+
+A dark brown may evoke a familiar piece of furniture. A saturated red may evoke a childhood toy. A neutral gray may evoke a forgotten family vehicle.
+
+## Editorial exclusions
+
+Avoid:
+
+- Generic inspirational language.
+- Motivational slogans.
+- Greeting-card sentimentality.
+- Excessively romanticized descriptions of childhood.
+- Simplistic assumptions about family life.
+- Infantilizing or patronizing language.
+- Culturally or socially degrading stereotypes.
+- Gratuitous profanity or obscenity.
+- Graphic violence, exploitation or abuse.
+- Gratuitously distressing imagery.
+
+Avoid excessive reliance on predictable emotional descriptors such as:
+
+- happy
+- lovely
+- blissful
+- precious
+- magical
+- cherished
+- dreamy
+- delightful
+- perfect
+- sweet
+
+These words are not necessarily prohibited, but they should not dominate the vocabulary.
+
+Do not eliminate neutral, unfashionable, mildly awkward or seemingly incongruous vocabulary merely because it does not immediately communicate happiness.
+
+A word bank consisting entirely of pleasant words will not necessarily produce meaningful experiences.
+
+## Acquisition requirements
+
+Extract 1,000 unique lexical entries:
+
+- Approximately 700 nouns and noun compounds.
+- Approximately 300 adjectives and grammatically suitable modifiers.
+
+Favor concrete, specific and recognizable vocabulary over abstract or decorative language.
+
+Established multiword lexical entries are acceptable.
+
+Preserve nouns that may also function grammatically as noun adjuncts.
+
+Do not require every entry to possess an intrinsic color association.
+
+Do not require every entry to possess an intrinsic emotional association.
+
+Do not generate finished paint names.
+
+Preserve opportunities for semantic dissonance, affectionate humor, unexpected juxtaposition and autobiographical resonance.
+
+## Phonetic enrichment
+
+Using CMUdict, programmatically enrich eligible lexical entries with:
+
+- ARPABET pronunciation.
+- Initial phonetic sound.
+- Rhyme key derived from the final stressed vowel and subsequent phonemes.
+- Syllable count.
+- Alternative pronunciations where available.
+
+Preserve entries that lack pronunciation records.
+
+Do not invent pronunciations or bias vocabulary acquisition toward rhyming or alliterative words.
+
+Maintain compatibility with the shared phonetic enrichment methodology established for the other Paint Fiction dimensions.
+
+## Editorial quality control
+
+Evaluate the acquired vocabulary according to the following principles.
+
+### Specificity
+
+Does the vocabulary evoke tangible objects, circumstances or experiences rather than merely describe an emotion?
+
+### Associative potential
+
+Can otherwise ordinary words acquire unexpected significance through juxtaposition?
+
+### Emotional authenticity
+
+Does the vocabulary reflect recognizable human experience without excessive idealization?
+
+### Personal interpretation
+
+Does the vocabulary allow different viewers to supply different memories and meanings?
+
+### Cultural breadth
+
+Does the vocabulary accommodate different generations, cultures, households and personal backgrounds?
+
+### Temporal breadth
+
+Does the vocabulary encompass contemporary experiences alongside historical and obsolete artifacts?
+
+### Emotional breadth
+
+Does the vocabulary support humor, tenderness, nostalgia and bittersweet remembrance rather than a uniform register of happiness?
+
+Remove duplicates, unnecessary inflections, excessively obscure terminology and gratuitously offensive vocabulary.
+
+Avoid overrepresentation of any single semantic territory, generation or cultural experience.
+
+Do not excessively curate away semantic dissonance.
+
+Clearly distinguish externally sourced vocabulary from any AI-generated additions.
+
+## Deliverables
+
+Provide a downloadable ZIP archive containing:
+
+1. oxytocin_vocabulary.json
+2. oxytocin_vocabulary.csv
+3. editorial_sample_50.csv
+4. counts.json
+5. README.md documenting provenance and methodology.
+6. Reproducible acquisition and enrichment scripts.
+7. Editorial search seeds.
+8. Applicable source citations and license notices.
+
+Maintain compatibility with the vocabulary interchange structure established by the Paint Fiction Grunge acquisition.
+
+Report actual measured counts, phonetic coverage and the proportion of entries discovered through lexical graph exploration versus direct editorial seed matching.
+
+If a source dataset cannot be accessed, report the limitation rather than fabricating results.
+
+Do not modify the Paint Fiction application.
+
+## Final creative instruction
+
+Do not tell the viewer what happiness looks like.
+
+Give them the opportunity to remember what it looked like to them.

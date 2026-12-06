@@ -1,0 +1,115 @@
+territory,candidate,origin,reason
+Domestic life,comforter,graph_discovery,redundant selected synset
+Domestic life,closet,graph_discovery,redundant selected synset
+Childhood and education,headmaster,graph_discovery,redundant selected synset
+Childhood and education,excursion,graph_discovery,redundant selected synset
+Childhood and education,catapult,graph_discovery,redundant selected synset
+Public life,headstone,graph_discovery,redundant selected synset
+Public life,booth,graph_discovery,redundant selected synset
+Public life,arena,graph_discovery,redundant selected synset
+Food and hospitality,pub,graph_discovery,redundant selected synset
+Food and hospitality,luncheon,graph_discovery,redundant selected synset
+Architecture and inhabited environments,staircase,graph_selection,not in verified graph pool
+Architecture and inhabited environments,rooftop,graph_selection,not in verified graph pool
+Architecture and inhabited environments,lobby,graph_discovery,redundant selected synset
+Nature and living things,morass,graph_discovery,redundant selected synset
+Human relationships and social circumstances,rendezvous,graph_discovery,redundant selected synset
+Human relationships and social circumstances,partner,graph_discovery,redundant selected synset
+Time change and life events,rift,graph_discovery,redundant selected synset
+Time change and life events,reprieve,graph_discovery,normalized duplicate
+Miscellaneous human artifacts,taper,graph_discovery,redundant selected synset
+Domestic life,thermos,direct_seed,normalized duplicate
+Childhood and education,school,direct_seed,redundant selected synset
+Public life,turnstile,direct_seed,normalized duplicate
+Bureaucracy and institutions,affidavit,direct_seed,normalized duplicate
+Clothing and possessions,garment,direct_seed,generic graph anchor
+Food and hospitality,food,direct_seed,generic graph anchor
+Travel and transportation,vehicle,direct_seed,generic graph anchor
+Recreation and culture,accordion,direct_seed,normalized duplicate
+Architecture and inhabited environments,vestibule,direct_seed,normalized duplicate
+Nature and living things,plant,direct_seed,generic graph anchor
+Human relationships and social circumstances,family,direct_seed,generic graph anchor
+Time change and life events,transition,direct_seed,generic graph anchor
+Miscellaneous human artifacts,artifact,direct_seed,generic graph anchor
+Domestic life,colander,direct_seed,normalized duplicate
+Public life,custodian,direct_seed,normalized duplicate
+Bureaucracy and institutions,document,direct_seed,generic graph anchor
+Clothing and possessions,footwear,direct_seed,generic graph anchor
+Food and hospitality,cooking utensil,direct_seed,generic graph anchor
+Travel and transportation,passenger vehicle,direct_seed,generic graph anchor
+Nature and living things,animal,direct_seed,generic graph anchor
+Human relationships and social circumstances,relative,direct_seed,generic graph anchor
+Miscellaneous human artifacts,object,direct_seed,generic graph anchor
+Domestic life,banister,direct_seed,normalized duplicate
+Commerce and employment,cash register,direct_seed,redundant selected synset
+Bureaucracy and institutions,legal document,direct_seed,generic graph anchor
+Clothing and possessions,clothing,direct_seed,generic graph anchor
+Nature and living things,natural object,direct_seed,generic graph anchor
+Communication and technology,electrical device,direct_seed,generic graph anchor
+Miscellaneous human artifacts,implement,direct_seed,generic graph anchor
+Domestic life,radiator,direct_seed,normalized duplicate
+Travel and transportation,terminal,direct_seed,redundant selected synset
+Nature and living things,weather,direct_seed,generic graph anchor
+Communication and technology,instrument,direct_seed,generic graph anchor
+Miscellaneous human artifacts,tool,direct_seed,generic graph anchor
+Childhood and education,classroom,direct_seed,redundant selected synset
+Clothing and possessions,accessory,direct_seed,generic graph anchor
+Nature and living things,habitat,direct_seed,generic graph anchor
+Time change and life events,interruption,direct_seed,generic graph anchor
+Miscellaneous human artifacts,equipment,direct_seed,generic graph anchor
+Bureaucracy and institutions,license,direct_seed,redundant selected synset
+Food and hospitality,serving dish,direct_seed,generic graph anchor
+Human relationships and social circumstances,classmate,direct_seed,redundant selected synset
+Domestic life,furniture,direct_seed,generic graph anchor
+Recreation and culture,game,direct_seed,normalized duplicate
+Time change and life events,discovery,direct_seed,generic graph anchor
+Miscellaneous human artifacts,apparatus,direct_seed,generic graph anchor
+Miscellaneous human artifacts,contraption,direct_seed,redundant selected synset
+Childhood and education,blackboard,direct_seed,redundant selected synset
+Travel and transportation,trolley,direct_seed,spelling or close lexical variant
+Time change and life events,accomplishment,direct_seed,generic graph anchor
+Miscellaneous human artifacts,gadget,direct_seed,redundant selected synset
+Travel and transportation,streetcar,direct_seed,spelling or close lexical variant
+Architecture and inhabited environments,cellar,direct_seed,redundant selected synset
+Human relationships and social circumstances,boarder,direct_seed,redundant selected synset
+Miscellaneous human artifacts,device,direct_seed,generic graph anchor
+Nature and living things,brook,direct_seed,redundant selected synset
+Time change and life events,graduation,direct_seed,redundant selected synset
+Miscellaneous human artifacts,rigging,direct_seed,redundant selected synset
+Nature and living things,rivulet,direct_seed,redundant selected synset
+Clothing and possessions,vest,direct_seed,redundant selected synset
+Food and hospitality,inn,direct_seed,redundant selected synset
+Time change and life events,relocation,direct_seed,redundant selected synset
+Travel and transportation,coach,direct_seed,redundant selected synset
+Nature and living things,fen,direct_seed,redundant selected synset
+Travel and transportation,taxicab,direct_seed,redundant selected synset
+Communication and technology,radio,direct_seed,redundant selected synset
+Human relationships and social circumstances,half brother,direct_seed,redundant selected synset
+Human relationships and social circumstances,half sister,direct_seed,redundant selected synset
+Clothing and possessions,shorts,direct_seed,redundant selected synset
+Domestic life,pantry,direct_seed,normalized duplicate
+Childhood and education,cafeteria,direct_seed,normalized duplicate
+Commerce and employment,accountant,direct_seed,redundant selected synset
+Nature and living things,copse,direct_seed,redundant selected synset
+Communication and technology,aerial,direct_seed,redundant selected synset
+Architecture and inhabited environments,bannister,direct_seed,redundant selected synset
+Nature and living things,grove,direct_seed,redundant selected synset
+Architecture and inhabited environments,balustrade,direct_seed,redundant selected synset
+Commerce and employment,courier,direct_seed,redundant selected synset
+Architecture and inhabited environments,handrail,direct_seed,redundant selected synset
+Miscellaneous human artifacts,file,direct_seed,normalized duplicate
+Bureaucracy and institutions,envelope,direct_seed,normalized duplicate
+Domestic life,faucet,direct_seed,redundant selected synset
+Commerce and employment,machinist,direct_seed,redundant selected synset
+Recreation and culture,phonograph,direct_seed,redundant selected synset
+Bureaucracy and institutions,clerk,direct_seed,normalized duplicate
+Travel and transportation,dinghy,direct_seed,redundant selected synset
+Recreation and culture,jukebox,direct_seed,redundant selected synset
+Communication and technology,floppy disk,direct_seed,redundant selected synset
+Miscellaneous human artifacts,tap,direct_seed,redundant selected synset
+Recreation and culture,curtain,direct_seed,normalized duplicate
+Recreation and culture,movie theater,direct_seed,redundant selected synset
+Human relationships and social circumstances,pupil,direct_seed,normalized duplicate
+Commerce and employment,factory,direct_seed,redundant selected synset
+Childhood and education,recess,direct_seed,redundant selected synset
+Travel and transportation,ticket office,direct_seed,redundant selected synset

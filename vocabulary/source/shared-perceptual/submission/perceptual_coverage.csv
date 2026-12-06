@@ -1,0 +1,76 @@
+bucket_type,bucket_id,family,mood,unique_entries,target_minimum,underrepresented,notes
+family:mood,red:pale,red,pale,8,8,no,editorial assignment
+family:mood,red:muted,red,muted,56,8,no,editorial assignment
+family:mood,red:classic,red,classic,41,8,no,editorial assignment
+family:mood,red:bright,red,bright,15,8,no,editorial assignment
+family:mood,red:deep,red,deep,27,8,no,editorial assignment
+family:mood,red:dark,red,dark,21,8,no,editorial assignment
+family:mood,coral:pale,coral,pale,8,8,no,editorial assignment
+family:mood,coral:muted,coral,muted,64,8,no,editorial assignment
+family:mood,coral:classic,coral,classic,45,8,no,editorial assignment
+family:mood,coral:bright,coral,bright,10,8,no,editorial assignment
+family:mood,coral:deep,coral,deep,32,8,no,editorial assignment
+family:mood,coral:dark,coral,dark,21,8,no,editorial assignment
+family:mood,orange:pale,orange,pale,8,8,no,editorial assignment
+family:mood,orange:muted,orange,muted,78,8,no,editorial assignment
+family:mood,orange:classic,orange,classic,50,8,no,editorial assignment
+family:mood,orange:bright,orange,bright,23,8,no,editorial assignment
+family:mood,orange:deep,orange,deep,45,8,no,editorial assignment
+family:mood,orange:dark,orange,dark,30,8,no,editorial assignment
+family:mood,yellow:pale,yellow,pale,27,8,no,editorial assignment
+family:mood,yellow:muted,yellow,muted,79,8,no,editorial assignment
+family:mood,yellow:classic,yellow,classic,55,8,no,editorial assignment
+family:mood,yellow:bright,yellow,bright,24,8,no,editorial assignment
+family:mood,yellow:deep,yellow,deep,42,8,no,editorial assignment
+family:mood,yellow:dark,yellow,dark,21,8,no,editorial assignment
+family:mood,lime:pale,lime,pale,8,8,no,editorial assignment
+family:mood,lime:muted,lime,muted,69,8,no,editorial assignment
+family:mood,lime:classic,lime,classic,49,8,no,editorial assignment
+family:mood,lime:bright,lime,bright,19,8,no,editorial assignment
+family:mood,lime:deep,lime,deep,32,8,no,editorial assignment
+family:mood,lime:dark,lime,dark,28,8,no,editorial assignment
+family:mood,green:pale,green,pale,8,8,no,editorial assignment
+family:mood,green:muted,green,muted,74,8,no,editorial assignment
+family:mood,green:classic,green,classic,54,8,no,editorial assignment
+family:mood,green:bright,green,bright,10,8,no,editorial assignment
+family:mood,green:deep,green,deep,39,8,no,editorial assignment
+family:mood,green:dark,green,dark,36,8,no,editorial assignment
+family:mood,teal:pale,teal,pale,14,8,no,editorial assignment
+family:mood,teal:muted,teal,muted,68,8,no,editorial assignment
+family:mood,teal:classic,teal,classic,52,8,no,editorial assignment
+family:mood,teal:bright,teal,bright,23,8,no,editorial assignment
+family:mood,teal:deep,teal,deep,33,8,no,editorial assignment
+family:mood,teal:dark,teal,dark,21,8,no,editorial assignment
+family:mood,blue:pale,blue,pale,20,8,no,editorial assignment
+family:mood,blue:muted,blue,muted,70,8,no,editorial assignment
+family:mood,blue:classic,blue,classic,49,8,no,editorial assignment
+family:mood,blue:bright,blue,bright,22,8,no,editorial assignment
+family:mood,blue:deep,blue,deep,34,8,no,editorial assignment
+family:mood,blue:dark,blue,dark,34,8,no,editorial assignment
+family:mood,violet:pale,violet,pale,20,8,no,editorial assignment
+family:mood,violet:muted,violet,muted,69,8,no,editorial assignment
+family:mood,violet:classic,violet,classic,48,8,no,editorial assignment
+family:mood,violet:bright,violet,bright,18,8,no,editorial assignment
+family:mood,violet:deep,violet,deep,35,8,no,editorial assignment
+family:mood,violet:dark,violet,dark,34,8,no,editorial assignment
+family:mood,magenta:pale,magenta,pale,22,8,no,editorial assignment
+family:mood,magenta:muted,magenta,muted,70,8,no,editorial assignment
+family:mood,magenta:classic,magenta,classic,50,8,no,editorial assignment
+family:mood,magenta:bright,magenta,bright,19,8,no,editorial assignment
+family:mood,magenta:deep,magenta,deep,36,8,no,editorial assignment
+family:mood,magenta:dark,magenta,dark,35,8,no,editorial assignment
+family_fallback,red,red,,116,,no,general hue-family association without invented mood precision
+family_fallback,coral,coral,,116,,no,general hue-family association without invented mood precision
+family_fallback,orange,orange,,116,,no,general hue-family association without invented mood precision
+family_fallback,yellow,yellow,,116,,no,general hue-family association without invented mood precision
+family_fallback,lime,lime,,116,,no,general hue-family association without invented mood precision
+family_fallback,green,green,,116,,no,general hue-family association without invented mood precision
+family_fallback,teal,teal,,116,,no,general hue-family association without invented mood precision
+family_fallback,blue,blue,,116,,no,general hue-family association without invented mood precision
+family_fallback,violet,violet,,116,,no,general hue-family association without invented mood precision
+family_fallback,magenta,magenta,,116,,no,general hue-family association without invented mood precision
+neutral,neutral:white,neutral,white,14,,no,exact Traditional runtime identifier
+neutral,neutral:pale,neutral,pale,16,,no,exact Traditional runtime identifier
+neutral,neutral:mid,neutral,mid,130,,no,exact Traditional runtime identifier
+neutral,neutral:deep,neutral,deep,63,,no,exact Traditional runtime identifier
+neutral,neutral:black,neutral,black,14,,no,exact Traditional runtime identifier

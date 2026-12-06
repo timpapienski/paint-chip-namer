@@ -32,3 +32,7 @@ The release order is Traditional, Grunge, Goth, Oxytocin, and Steam Punk. Creati
 ## Steam Punk acquisition
 
 Steam Punk is source-validated, editorially accepted, and staged locally as the immutable [steam-punk-1 runtime bank](runtime/steam-punk-1/steam-punk.json). See the [acceptance and reproducibility records](source/steam-punk/README.md) and [reusable local acquisition tools](../tools/acquisition/README.md).
+
+## Acquisition submissions pending editorial acceptance
+
+The [technical review](review/v1.1-acquisition-review/README.md) and [four editorial samples](../docs/vocabulary-editorial-samples.md) cover Goth, Oxytocin, Shared Perceptual, and Shared Associative.

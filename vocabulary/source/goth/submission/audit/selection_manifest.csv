@@ -1,0 +1,1001 @@
+word,normalized,pos,territory,discovery_method,seed,relationship,primary_synset,lexfile,definition,editorial_forced
+dowager,dowager,noun,mourning_customs,graph,widow,hyponym,10048014-n,noun.person,a widow holding property received from her deceased husband,True
+queen dowager,queen dowager,noun,mourning_customs,graph,widow,hyponym,10520091-n,noun.person,the widow of a king,True
+notice,notice,noun,mourning_customs,graph,obituary,hypernym,06760383-n,noun.communication,an announcement containing information about an event,True
+mastaba,mastaba,noun,funerary_objects_occupations,graph,tomb,hyponym,03732558-n,noun.artifact,an ancient Egyptian mud-brick tomb with a rectangular base and sloping sides and flat roof,True
+caretaker,caretaker,noun,funerary_objects_occupations,graph,sexton,hypernym,09915153-n,noun.person,a custodian who is hired to take care of something (property or a person),True
+chamber,chamber,noun,funerary_objects_occupations,graph,sepulcher,hypernym,03007334-n,noun.artifact,a natural or artificial enclosed space,True
+griever,griever,noun,funerary_objects_occupations,graph,pallbearer,hypernym,10354959-n,noun.person,a person who is feeling grief (as grieving over someone who has died),True
+tunnel,tunnel,noun,funerary_objects_occupations,graph,catacomb,hypernym,04505257-n,noun.artifact,"a passageway through or under something, usually underground (especially one for trains or cars)",True
+pinnacle,pinnacle,noun,ecclesiastical_architecture,graph,steeple,hyponym,03949542-n,noun.artifact,(architecture) a slender upright spire at the top of a buttress or tower,True
+cell,cell,noun,ecclesiastical_architecture,graph,monastery,mero_part,02995010-n,noun.artifact,small room in which a monk or nun lives,True
+niche,niche,noun,ecclesiastical_architecture,graph,apse,hypernym,04069081-n,noun.artifact,an enclosure that is set back or indented,True
+platform,platform,noun,ecclesiastical_architecture,graph,pulpit,hypernym,03968233-n,noun.artifact,a raised horizontal surface,True
+pontifical,pontifical,noun,ritual_devotion,graph,vestment,hyponym,03987698-n,noun.artifact,the vestments and other insignia of a pontiff (especially a bishop),True
+religious ceremony,religious ceremony,noun,ritual_devotion,graph,sacrament,hypernym,01030024-n,noun.act,a ceremony having religious meaning,True
+robe,robe,noun,ritual_devotion,graph,vestment,hypernym,03455460-n,noun.artifact,outerwear consisting of a long flowing garment used for official or ceremonial occasions,True
+songbook,songbook,noun,ritual_devotion,graph,hymnal,hypernym,06429789-n,noun.communication,a book containing a collection of songs,True
+string of beads,string of beads,noun,ritual_devotion,graph,rosary,hypernym,02818735-n,noun.artifact,several beads threaded together on a string,True
+horoscopy,horoscopy,noun,superstition_folklore_occult,graph,astrology,hyponym,05786643-n,noun.cognition,the drawing up and interpretation of horoscopes,True
+folk tale,folk tale,noun,superstition_folklore_occult,graph,folklore,mero_part,07236710-n,noun.communication,a tale circulated by word of mouth among the common folk,True
+pseudoscience,pseudoscience,noun,superstition_folklore_occult,graph,astrology,hypernym,05786951-n,noun.cognition,an activity resembling science but based on fallacious assumptions,True
+traditional knowledge,traditional knowledge,noun,superstition_folklore_occult,graph,folklore,hypernym,05994266-n,noun.cognition,knowledge gained through tradition or anecdote,True
+falchion,falchion,noun,medieval_artifacts_conflict,graph,sword,hyponym,03323810-n,noun.artifact,a short broad slightly convex medieval sword with a sharp point,True
+rapier,rapier,noun,medieval_artifacts_conflict,graph,sword,hyponym,04061473-n,noun.artifact,a straight sword with a narrow blade and two edges,True
+saber,saber,noun,medieval_artifacts_conflict,graph,sword,hyponym,02990947-n,noun.artifact,a stout sword with a curved blade and thick back,True
+battle-ax,battle-ax,noun,medieval_artifacts_conflict,graph,halberd,mero_part,02814603-n,noun.artifact,a broadax used as a weapon,True
+foible,foible,noun,medieval_artifacts_conflict,graph,sword,mero_part,03380289-n,noun.artifact,the weaker part of a sword's blade from the forte to the tip,True
+forte,forte,noun,medieval_artifacts_conflict,graph,sword,mero_part,03390266-n,noun.artifact,the stronger part of a sword blade between the hilt and the foible,True
+fortress,fortress,noun,medieval_artifacts_conflict,graph,battlement,holo_part,03390857-n,noun.artifact,a fortified defensive structure,True
+helve,helve,noun,medieval_artifacts_conflict,graph,sword,mero_part,03480019-n,noun.artifact,the handle of a weapon or tool,True
+bulwark,bulwark,noun,medieval_artifacts_conflict,graph,battlement,hypernym,04058937-n,noun.artifact,an embankment built around a space for defensive purposes,True
+sheath,sheath,noun,medieval_artifacts_conflict,graph,scabbard,hypernym,04194104-n,noun.artifact,a protective covering (as for a knife or sword),True
+cremains,cremains,noun,anatomy_antiquated_medicine,graph,cadaver,hyponym,05225807-n,noun.body,the remains of a dead body after cremation,True
+air cell,air cell,noun,anatomy_antiquated_medicine,graph,lung,mero_part,05536028-n,noun.body,a tiny sac for holding air in the lungs; formed by the terminal dilation of tiny air passageways,True
+calvaria,calvaria,noun,anatomy_antiquated_medicine,graph,cranium,mero_part,05548040-n,noun.body,the dome of the skull,True
+cranial orbit,cranial orbit,noun,anatomy_antiquated_medicine,graph,skull,mero_part,05292774-n,noun.body,the bony cavity in the skull containing the eyeball,True
+endocranium,endocranium,noun,anatomy_antiquated_medicine,graph,skull,mero_part,05326578-n,noun.body,membrane lining the inside of the skull,True
+jaw,jaw,noun,anatomy_antiquated_medicine,graph,skull,mero_part,05553673-n,noun.body,the part of the skull of a vertebrate that frames the mouth and holds the teeth,True
+manubrium,manubrium,noun,anatomy_antiquated_medicine,graph,sternum,mero_part,05289083-n,noun.body,the upper part of the breastbone,True
+vomer,vomer,noun,anatomy_antiquated_medicine,graph,skull,mero_part,05618489-n,noun.body,thin trapezoidal bone of the skull forming the posterior and inferior parts of the nasal septum,True
+bitter aloes,bitter aloes,noun,apothecary_remedies,graph,physic,hyponym,02701225-n,noun.artifact,a purgative made from the leaves of aloe,True
+castor oil,castor oil,noun,apothecary_remedies,graph,physic,hyponym,02984300-n,noun.artifact,a purgative extracted from the seed of the castor-oil plant; used in paint and varnish as well as medically,True
+fairy bell,fairy bell,noun,apothecary_remedies,graph,foxglove,hyponym,12903705-n,noun.plant,tall leafy European biennial or perennial having spectacular clusters of large tubular pink-purple flowers; leaves yield drug digitalis and are poisonous to livestock,True
+milk of magnesia,milk of magnesia,noun,apothecary_remedies,graph,physic,hyponym,03770804-n,noun.artifact,purgative consisting of a milky white liquid suspension of magnesium hydroxide; used as a laxative and (in smaller doses) as an antacid,True
+mugwort,mugwort,noun,apothecary_remedies,graph,wormwood,hyponym,11949327-n,noun.plant,any of several weedy composite plants of the genus Artemisia,True
+old man,old man,noun,apothecary_remedies,graph,wormwood,hyponym,11949946-n,noun.plant,aromatic herb of temperate Eurasia and North Africa having a bitter taste used in making the liqueur absinthe,True
+prairie sagewort,prairie sagewort,noun,apothecary_remedies,graph,wormwood,hyponym,11951040-n,noun.plant,silky-leaved aromatic perennial of dry northern parts of the Northern Hemisphere; has tawny florets,True
+apothecary's shop,apothecary's shop,noun,apothecary_remedies,graph,pharmacopoeia,holo_part,03254045-n,noun.artifact,a retail shop where medicine and other articles are sold,True
+gum resin,gum resin,noun,apothecary_remedies,graph,myrrh,hypernym,14921902-n,noun.substance,a mixture of resin and gum,True
+opiate,opiate,noun,apothecary_remedies,graph,laudanum,hypernym,03856266-n,noun.artifact,a narcotic drug that contains opium or an opium derivative,True
+sphagnum,sphagnum,noun,cemetery_landscape,graph,moss,hyponym,11562588-n,noun.plant,any of various pale or ashy mosses of the genus Sphagnum whose decomposed remains form peat,True
+condensate,condensate,noun,cemetery_landscape,graph,dew,hypernym,11466338-n,noun.phenomenon,atmospheric moisture that has condensed because of cold,True
+stone,stone,noun,cemetery_landscape,graph,gravestone,hypernym,04333222-n,noun.artifact,building material consisting of a piece of rock hewn in a definite shape for a special purpose,True
+vine,vine,noun,cemetery_landscape,graph,ivy,hypernym,13121436-n,noun.plant,"a plant with a weak stem that derives support from climbing, twining, or creeping along a surface",True
+flight of stairs,flight of stairs,noun,decaying_grandeur_estates,graph,staircase,hyponym,03367905-n,noun.artifact,a stairway (set of steps) between one floor or landing and the next,True
+baluster,baluster,noun,decaying_grandeur_estates,graph,balustrade,mero_part,02787017-n,noun.artifact,one of a number of closely spaced supports for a railing,True
+railing,railing,noun,decaying_grandeur_estates,graph,balustrade,mero_part,04054513-n,noun.artifact,a barrier consisting of a horizontal bar and supports,True
+stair,stair,noun,decaying_grandeur_estates,graph,staircase,mero_part,04322052-n,noun.artifact,support consisting of a place to rest the foot while ascending or descending a stairway,True
+lighting fixture,lighting fixture,noun,decaying_grandeur_estates,graph,chandelier,hypernym,03672706-n,noun.artifact,a fixture providing artificial light,True
+sleeping room,sleeping room,noun,decaying_grandeur_estates,graph,boudoir,hypernym,02824762-n,noun.artifact,a room used primarily for sleeping,True
+choral ode,choral ode,noun,dark_romantic_literature,graph,ode,hyponym,06395808-n,noun.communication,ode sung by the chorus in classical Greek drama,True
+epithalamium,epithalamium,noun,dark_romantic_literature,graph,ode,hyponym,06395462-n,noun.communication,an ode honoring a bride and bridegroom,True
+desire,desire,noun,dark_romantic_literature,graph,longing,hypernym,07499405-n,noun.feeling,the feeling that accompanies an unsatisfied state,True
+gossip,gossip,noun,dark_romantic_literature,graph,rumor,hypernym,07237830-n,noun.communication,a report (often malicious) about the behavior of other people,True
+lyric poem,lyric poem,noun,dark_romantic_literature,graph,ode,hypernym,06392349-n,noun.communication,a short poem of songlike quality,True
+coma,coma,noun,celestial_nocturnal,graph,comet,mero_part,09273908-n,noun.object,(astronomy) the luminous cloud of particles surrounding the frozen nucleus of a comet; forms as the comet approaches the sun and is warmed,True
+eventide,eventide,noun,celestial_nocturnal,graph,dusk,holo_part,15191509-n,noun.time,the latter part of the day (the period of decreasing daylight from late afternoon until nightfall),True
+nadir,nadir,noun,celestial_nocturnal,graph,firmament,mero_part,08618316-n,noun.location,the point below the observer that is directly opposite the zenith on the imaginary sphere against which celestial bodies appear to be projected,True
+nucleus,nucleus,noun,celestial_nocturnal,graph,comet,mero_part,09398135-n,noun.object,(astronomy) the center of the head of a comet; consists of small solid particles of ice and frozen gas that vaporizes on approaching the sun to form the coma and tail,True
+solar apex,solar apex,noun,celestial_nocturnal,graph,firmament,mero_part,08511997-n,noun.location,the point on the celestial sphere toward which the sun and solar system appear to be moving relative to the fixed stars,True
+zenith,zenith,noun,celestial_nocturnal,graph,firmament,mero_part,08702507-n,noun.location,the point above the observer that is directly opposite the nadir on the imaginary sphere against which celestial bodies appear to be projected,True
+barn owl,barn owl,noun,nocturnal_creatures,graph,owl,hyponym,01628203-n,noun.animal,mottled buff and white owl often inhabiting barns and other structures; important in rodent control,True
+barred owl,barred owl,noun,nocturnal_creatures,graph,owl,hyponym,01625751-n,noun.animal,large owl of eastern North America having its breast and abdomen streaked with brown,True
+chuck-will's-widow,chuck-will's-widow,noun,nocturnal_creatures,graph,nightjar,hyponym,01838559-n,noun.animal,large whippoorwill-like bird of the southern United States,True
+hawkmoth,hawkmoth,noun,nocturnal_creatures,graph,moth,hyponym,02301193-n,noun.animal,any of various moths with long narrow forewings capable of powerful flight and hovering over flowers to feed,True
+horned owl,horned owl,noun,nocturnal_creatures,graph,owl,hyponym,01624993-n,noun.animal,large owls having prominent ear tufts,True
+laughing owl,laughing owl,noun,nocturnal_creatures,graph,owl,hyponym,01627762-n,noun.animal,almost extinct owl of New Zealand,True
+noctuid,noctuid,noun,nocturnal_creatures,graph,moth,hyponym,02297716-n,noun.animal,usually dull-colored medium-sized nocturnal moth; the usually smooth-bodied larvae are destructive agricultural pests,True
+scops owl,scops owl,noun,nocturnal_creatures,graph,owl,hyponym,01626347-n,noun.animal,any of several small owls having ear tufts and a whistling call,True
+screech owl,screech owl,noun,nocturnal_creatures,graph,owl,hyponym,01626066-n,noun.animal,small North American owl having hornlike tufts of feathers whose call sounds like a quavering whistle,True
+tawny owl,tawny owl,noun,nocturnal_creatures,graph,owl,hyponym,01625600-n,noun.animal,reddish-brown European owl having a round head with black eyes,True
+adder's tongue,adder's tongue,noun,botanical_decay,graph,fern,hyponym,12981138-n,noun.plant,ferns with fertile spikes shaped like a snake's tongue,True
+clearweed,clearweed,noun,botanical_decay,graph,nettle,hyponym,12415585-n,noun.plant,a plants of the genus Pilea having drooping green flower clusters and smooth translucent stems and leaves,True
+curly grass,curly grass,noun,botanical_decay,graph,fern,hyponym,12976174-n,noun.plant,rare small fern of northeastern North America having numerous slender spiraling fronds and forming dense tufts,True
+hart's-tongue,hart's-tongue,noun,botanical_decay,graph,fern,hyponym,13203954-n,noun.plant,Eurasian fern with simple lanceolate fronds,True
+rock brake,rock brake,noun,botanical_decay,graph,fern,hyponym,13231103-n,noun.plant,dwarf deciduous lithophytic ferns,True
+silvery spleenwort,silvery spleenwort,noun,botanical_decay,graph,fern,hyponym,13215816-n,noun.plant,North American fern with narrow fronds on yellowish leafstalks,True
+snake polypody,snake polypody,noun,botanical_decay,graph,fern,hyponym,13197261-n,noun.plant,epiphytic ferns with long rhizomes; tropical America,True
+sweet sultan,sweet sultan,noun,botanical_decay,graph,thistle,hyponym,11976001-n,noun.plant,annual of Mediterranean to Portugal having hairy stems and minutely spiny-toothed leaves and large heads of yellow flowers,True
+sarape,sarape,noun,antique_textiles_garments,graph,shawl,hyponym,04180968-n,noun.artifact,a long brightly colored shawl; worn mainly by Mexican men,True
+adornment,adornment,noun,antique_textiles_garments,graph,tassel,hypernym,02684372-n,noun.artifact,a decoration of color or interest that is added to relieve plainness,True
+anaglyph,anaglyph,noun,relics_mementos,graph,stereoscopic photograph,hyponym,02710203-n,noun.artifact,moving or still pictures in contrasting colors that appear three-dimensional when superimposed,True
+bromoil,bromoil,noun,relics_mementos,graph,photograph,hyponym,92459942-n,noun.artifact,"a print made by the bromoil process having soft, paint-like qualities.",True
+mosaic,mosaic,noun,relics_mementos,graph,photograph,hyponym,03793437-n,noun.artifact,arrangement of aerial photographs forming a composite picture,True
+wedding picture,wedding picture,noun,relics_mementos,graph,photograph,hyponym,04576491-n,noun.artifact,photographs of bride and groom and their friends taken at their wedding,True
+album,album,noun,relics_mementos,graph,scrapbook,hypernym,02697938-n,noun.artifact,a book of blank pages with pockets or envelopes; for organizing photographs or stamp collections etc,True
+pin,pin,noun,relics_mementos,graph,brooch,hypernym,03946989-n,noun.artifact,a piece of jewelry that is pinned onto the wearer's garment,True
+snivel,snivel,noun,grief_longing_remembrance,graph,weeping,hyponym,00870201-n,noun.act,whining in a tearful manner,True
+pledge,pledge,noun,grief_longing_remembrance,graph,vow,hypernym,07242432-n,noun.communication,a binding commitment to do or give or refrain from something,True
+unhappiness,unhappiness,noun,grief_longing_remembrance,graph,regret,hypernym,07547828-n,noun.feeling,emotions experienced when not in a state of well-being,True
+autumn years,autumn years,noun,time_age_decay,graph,old age,hyponym,92426913-n,noun.time,"(literary) the later years of one's life, especially after one has finished their career.",True
+chronometer,chronometer,noun,time_age_decay,graph,clock,hyponym,03030684-n,noun.artifact,an accurate clock (especially used in navigation),True
+clepsydra,clepsydra,noun,time_age_decay,graph,clock,hyponym,04565633-n,noun.artifact,clock that measures time by the escape of water,True
+eighties,eighties,noun,time_age_decay,graph,old age,mero_part,15175830-n,noun.time,the time of life between 80 and 90,True
+movement,movement,noun,time_age_decay,graph,clock,mero_part,03801280-n,noun.artifact,the driving and regulating parts of a mechanism (as of a watch or clock),True
+horologe,horologe,noun,time_age_decay,graph,clock,hypernym,04445087-n,noun.artifact,a measuring instrument or device for keeping time,True
+sandglass,sandglass,noun,time_age_decay,graph,hourglass,hypernym,04141715-n,noun.artifact,timepiece in which the passage of time is indicated by the flow of sand from one transparent container to another through a narrow passage,True
+foundling,foundling,noun,tenderness_vulnerability,graph,infant,hyponym,10127652-n,noun.person,a child who has been abandoned and whose parents are unknown,True
+neonate,neonate,noun,tenderness_vulnerability,graph,infant,hyponym,10372747-n,noun.person,a baby from birth to four weeks,True
+war baby,war baby,noun,tenderness_vulnerability,graph,infant,hyponym,10786077-n,noun.person,conceived or born during war,True
+beeswax,beeswax,noun,materials_light_weather,graph,wax,hyponym,15119391-n,noun.substance,a yellow to brown wax secreted by honeybees to build honeycombs,True
+candelilla wax,candelilla wax,noun,materials_light_weather,graph,wax,hyponym,14815462-n,noun.substance,a hard brown wax that occurs as a coating on candelilla shrubs,True
+ceresin,ceresin,noun,materials_light_weather,graph,wax,hyponym,14829492-n,noun.substance,a white wax extracted from ozokerite,True
+fig wax,fig wax,noun,materials_light_weather,graph,wax,hyponym,14914124-n,noun.substance,a hard cream-colored wax obtained from a Javanese fig tree,True
+paraffin wax,paraffin wax,noun,materials_light_weather,graph,wax,hyponym,15119804-n,noun.substance,from crude petroleum; used for candles and for preservative or waterproof coatings,True
+spermaceti,spermaceti,noun,materials_light_weather,graph,wax,hyponym,15119956-n,noun.substance,a white waxy substance from oil of the sperm whale,True
+sunlight,sunlight,noun,materials_light_weather,graph,sunbeam,holo_part,11505767-n,noun.phenomenon,the rays of the sun,True
+gold foil,gold foil,noun,materials_light_weather,graph,gold leaf,hypernym,03449661-n,noun.artifact,foil made of gold,True
+agnosticism,agnosticism,noun,spiritual_uncertainty,graph,unbelief,hyponym,05988918-n,noun.cognition,the disbelief in any claims of ultimate knowledge,True
+resurgence,resurgence,noun,spiritual_uncertainty,graph,resurrection,hypernym,01049262-n,noun.act,bringing again into activity and prominence,True
+hopeless,hopeless,adjective,mourning_customs,graph,forlorn,similar,01231893-a,adj.all,without hope because there seems to be no possibility of comfort or success,True
+joyless,joyless,adjective,mourning_customs,graph,funereal,similar,01371108-a,adj.all,not experiencing or inspiring joy,True
+sad,sad,adjective,mourning_customs,graph,wistful,similar,01364779-a,adj.all,experiencing or showing sorrow or unhappiness,True
+belowground,belowground,adjective,funerary_objects_occupations,graph,buried,similar,00293616-s,adj.all,underneath the ground,True
+rounded,rounded,adjective,ecclesiastical_architecture,graph,vaulted,similar,02051318-a,adj.all,curving and somewhat round in shape rather than jagged,True
+unworldly,unworldly,adjective,ecclesiastical_architecture,graph,monastic,similar,02588673-a,adj.all,not concerned with the temporal world or swayed by mundane considerations,True
+contrite,contrite,adjective,ritual_devotion,graph,penitent,similar,01747755-s,adj.all,feeling or expressing pain or sorrow for sins or offenses,True
+penitential,penitential,adjective,ritual_devotion,graph,penitent,similar,01747953-s,adj.all,showing or constituting penance,True
+pious,pious,adjective,ritual_devotion,graph,devotional,similar,01786023-a,adj.all,having or showing or expressing reverence for a deity,True
+ashamed,ashamed,adjective,ritual_devotion,graph,penitent,also,00155165-a,adj.all,feeling shame or guilt or embarrassment or remorse,True
+regretful,regretful,adjective,ritual_devotion,graph,penitent,also,01153978-a,adj.all,feeling or expressing regret or sorrow or a sense of loss over something done or undone,True
+abstruse,abstruse,adjective,superstition_folklore_occult,graph,esoteric,similar,00902519-s,adj.all,difficult to penetrate; incomprehensible to one of ordinary understanding or knowledge,True
+cabalistic,cabalistic,adjective,superstition_folklore_occult,graph,esoteric,similar,00903031-s,adj.all,having a secret or hidden meaning,True
+irrational,irrational,adjective,superstition_folklore_occult,graph,superstitious,similar,01932775-a,adj.all,not consistent with or using reason,True
+supernatural,supernatural,adjective,superstition_folklore_occult,graph,ghostly,similar,01578839-a,adj.all,not existing in nature or subject to explanation according to natural laws; not physical or material,True
+enclosed,enclosed,adjective,medieval_artifacts_conflict,graph,besieged,similar,01661054-a,adj.all,closed in or surrounded or included within,True
+injured,injured,adjective,medieval_artifacts_conflict,graph,battle-scarred,similar,01320916-a,adj.all,harmed,True
+depressant,depressant,adjective,apothecary_remedies,graph,sedative,similar,02315894-a,adj.all,capable of depressing physiological or psychological activity or response by a chemical agent,True
+healthful,healthful,adjective,apothecary_remedies,graph,medicinal,similar,01168307-a,adj.all,conducive to good health of body or mind,True
+harmful,harmful,adjective,apothecary_remedies,graph,toxic,also,01163575-a,adj.all,causing or capable of causing harm,True
+noxious,noxious,adjective,apothecary_remedies,graph,toxic,also,01615595-a,adj.all,injurious to physical or mental health,True
+hollow,hollow,adjective,cemetery_landscape,graph,sunken,similar,02271738-a,adj.all,not solid; having a space or gap or cavity,True
+opaque,opaque,adjective,cemetery_landscape,graph,frosted,similar,00434829-a,adj.all,not transmitting or reflecting light or radiant energy; impenetrable to sight,True
+fancy,fancy,adjective,decaying_grandeur_estates,graph,rococo,similar,01798849-a,adj.all,not plain; decorative or ornamented,True
+unreal,unreal,adjective,dark_romantic_literature,graph,dreamlike,similar,01945276-a,adj.all,not actually such; being or seeming fanciful or imaginary,True
+comet-like,comet-like,adjective,celestial_nocturnal,graph,starry,similar,02307354-s,adj.all,resembling a comet,True
+sparkling,sparkling,adjective,celestial_nocturnal,graph,starry,similar,02307429-s,adj.all,shining with brilliant points of light like stars,True
+starlike,starlike,adjective,celestial_nocturnal,graph,starry,similar,02307570-s,adj.all,resembling a star,True
+starlit,starlit,adjective,celestial_nocturnal,graph,starry,similar,02307683-s,adj.all,lighted only by stars,True
+haired,haired,adjective,nocturnal_creatures,graph,furred,similar,00213765-a,adj.all,having or covered with hair,True
+aphyllous,aphyllous,adjective,botanical_decay,graph,leafless,similar,01708072-s,adj.all,devoid of leaves,True
+defoliate,defoliate,adjective,botanical_decay,graph,leafless,similar,01708163-s,adj.all,deprived of leaves,True
+dry,dry,adjective,botanical_decay,graph,sere,similar,02562150-a,adj.all,free from liquid or moisture; lacking natural or normal moisture or depleted of water; or no longer wet,True
+adorned,adorned,adjective,antique_textiles_garments,graph,brocaded,similar,00056242-a,adj.all,provided with something intended to increase its beauty or distinction,True
+covered,covered,adjective,antique_textiles_garments,graph,beaded,similar,01698676-a,adj.all,overlaid or spread or topped with or enclosed within something; sometimes used as a combining form,True
+loved,loved,adjective,relics_mementos,graph,cherished,similar,01464744-a,adj.all,held dear,True
+unnoticed,unnoticed,adjective,relics_mementos,graph,forgotten,similar,01612846-a,adj.all,not noticed,True
+anguished,anguished,adjective,grief_longing_remembrance,graph,sorrowful,similar,01367501-s,adj.all,experiencing intense pain especially mental pain,True
+brokenhearted,brokenhearted,adjective,grief_longing_remembrance,graph,sorrowful,similar,01368019-s,adj.all,full of sorrow,True
+grievous,grievous,adjective,grief_longing_remembrance,graph,sorrowful,similar,01368460-s,adj.all,causing or marked by grief or anguish,True
+lamenting,lamenting,adjective,grief_longing_remembrance,graph,sorrowful,similar,01368701-s,adj.all,vocally expressing grief or sorrow or resembling such expression,True
+woeful,woeful,adjective,grief_longing_remembrance,graph,sorrowful,similar,01369441-s,adj.all,affected by or full of grief or woe,True
+impermanent,impermanent,adjective,time_age_decay,graph,ephemeral,similar,01760139-a,adj.all,not permanent; not lasting,True
+attached,attached,adjective,tenderness_vulnerability,graph,loving,similar,01468358-s,adj.all,fond and affectionate,True
+tenderhearted,tenderhearted,adjective,tenderness_vulnerability,graph,loving,similar,01469122-s,adj.all,easily moved to love,True
+lovable,lovable,adjective,tenderness_vulnerability,graph,loving,also,01462344-a,adj.all,having characteristics that attract love or affection,True
+warmhearted,warmhearted,adjective,tenderness_vulnerability,graph,loving,also,02543785-a,adj.all,marked by warmth of feeling like kindness and sympathy and generosity,True
+achromatic,achromatic,adjective,materials_light_weather,graph,pearly,similar,00387453-a,adj.all,having no hue,True
+patterned,patterned,adjective,materials_light_weather,graph,marbled,similar,01790642-a,adj.all,having patterns (especially colorful patterns),True
+wet,wet,adjective,materials_light_weather,graph,dewy,similar,02558087-a,adj.all,covered or soaked with a liquid such as water,True
+earthbound,earthbound,adjective,spiritual_uncertainty,graph,earthly,similar,01184795-s,adj.all,confined to the earth,True
+mundane,mundane,adjective,spiritual_uncertainty,graph,earthly,similar,01184990-s,adj.all,belonging to this earth or world; not ideal or heavenly,True
+sublunar,sublunar,adjective,spiritual_uncertainty,graph,earthly,similar,01185205-s,adj.all,of this earth,True
+mourning ring,mourning ring,noun,mourning_customs,seed,mourning ring,exact_lemma,03798920-n,noun.artifact,a ring worn as a memorial to a dead person,True
+sexton,sexton,noun,funerary_objects_occupations,seed,sexton,exact_lemma,10604669-n,noun.person,an officer of the church who is in charge of sacred objects,True
+rood screen,rood screen,noun,ecclesiastical_architecture,seed,rood screen,exact_lemma,04112019-n,noun.artifact,a screen in a church; separates the nave from the choir or chancel,True
+reliquary,reliquary,noun,ecclesiastical_architecture,seed,reliquary,exact_lemma,04081297-n,noun.artifact,a container where religious relics are stored or displayed (especially relics of saints),True
+thurible,thurible,noun,ritual_devotion,seed,thurible,exact_lemma,02996823-n,noun.artifact,a container for burning incense (especially one that is swung on a chain in a religious ritual),True
+vellum,vellum,noun,medieval_artifacts_conflict,seed,vellum,exact_lemma,15111951-n,noun.substance,a heavy creamy-colored paper resembling parchment,True
+palimpsest,palimpsest,noun,medieval_artifacts_conflict,seed,palimpsest,exact_lemma,06419157-n,noun.communication,a manuscript (usually written on papyrus or parchment) on which more than one text has been written with the earlier writing incompletely erased and still visible,True
+laudanum,laudanum,noun,apothecary_remedies,seed,laudanum,exact_lemma,03652422-n,noun.artifact,narcotic consisting of an alcohol solution of opium or any preparation in which opium is the main ingredient,True
+cenotaph,cenotaph,noun,cemetery_landscape,seed,cenotaph,exact_lemma,02996649-n,noun.artifact,a monument built to honor people whose remains are interred elsewhere or whose remains cannot be recovered,True
+ossuary,ossuary,noun,cemetery_landscape,seed,ossuary,exact_lemma,03863605-n,noun.artifact,any receptacle for the burial of human bones,True
+potter's field,potter's field,noun,cemetery_landscape,seed,potter's field,exact_lemma,08644420-n,noun.location,a cemetery for unknown or indigent people,True
+candelabrum,candelabrum,noun,decaying_grandeur_estates,seed,candelabrum,exact_lemma,02951254-n,noun.artifact,branched candlestick; ornamental; has several lights,True
+gauze,gauze,noun,antique_textiles_garments,seed,gauze,exact_lemma,03435001-n,noun.artifact,(medicine) bleached cotton cloth of plain weave used for bandages and dressings,True
+daguerreotype,daguerreotype,noun,relics_mementos,seed,daguerreotype,exact_lemma,03163997-n,noun.artifact,a photograph made by an early photographic process; the image was produced on a silver plate sensitized to iodine and developed in mercury vapor,True
+mother-of-pearl,mother of-pearl,noun,materials_light_weather,seed,mother-of-pearl,exact_lemma,14782885-n,noun.substance,the iridescent internal layer of a mollusk shell,True
+funereal,funereal,adjective,mourning_customs,seed,funereal,exact_lemma,01371380-s,adj.all,suited to or suggestive of a grave or burial,True
+elegiac,elegiac,adjective,mourning_customs,seed,elegiac,exact_lemma,02729980-a,adj.pert,resembling or characteristic of or appropriate to an elegy,True
+wistful,wistful,adjective,mourning_customs,seed,wistful,exact_lemma,01365866-s,adj.all,showing pensive sadness,True
+sepulchral,sepulchral,adjective,funerary_objects_occupations,seed,sepulchral,exact_lemma,02807677-a,adj.pert,of or relating to a sepulchre,True
+votive,votive,adjective,ritual_devotion,seed,votive,exact_lemma,00575952-s,adj.all,dedicated in fulfillment of a vow,True
+uncanny,uncanny,adjective,superstition_folklore_occult,seed,uncanny,exact_lemma,01682392-s,adj.all,surpassing the ordinary or normal,True
+heraldic,heraldic,adjective,medieval_artifacts_conflict,seed,heraldic,exact_lemma,03005099-a,adj.pert,of or relating to heraldry,True
+pallid,pallid,adjective,anatomy_antiquated_medicine,seed,pallid,exact_lemma,02333753-s,adj.all,(of light) lacking in intensity or brightness; dim or feeble,True
+bitter,bitter,adjective,apothecary_remedies,seed,bitter,exact_lemma,02444782-s,adj.all,very difficult to accept or bear,True
+mossy,mossy,adjective,cemetery_landscape,seed,mossy,exact_lemma,01701085-s,adj.all,overgrown with moss,True
+weathered,weathered,adjective,cemetery_landscape,seed,weathered,exact_lemma,02594897-s,adj.all,worn by exposure to the weather,True
+derelict,derelict,adjective,decaying_grandeur_estates,seed,derelict,exact_lemma,01315959-s,adj.all,forsaken by owner or inhabitants,True
+nocturnal,nocturnal,adjective,celestial_nocturnal,seed,nocturnal,exact_lemma,02943139-a,adj.pert,of or relating to or occurring in the night,True
+crepuscular,crepuscular,adjective,celestial_nocturnal,seed,crepuscular,exact_lemma,00275417-s,adj.all,like twilight; dim,True
+withered,withered,adjective,botanical_decay,seed,withered,exact_lemma,02564004-s,adj.all,(used especially of vegetation) having lost all moisture,True
+gauzy,gauzy,adjective,antique_textiles_garments,seed,gauzy,exact_lemma,02422186-s,adj.all,so thin as to transmit light,True
+threadbare,threadbare,adjective,antique_textiles_garments,seed,threadbare,exact_lemma,02594336-s,adj.all,having the nap worn away so that the threads show through,True
+ephemeral,ephemeral,adjective,time_age_decay,seed,ephemeral,exact_lemma,01760804-s,adj.all,lasting a very short time,True
+fragile,fragile,adjective,tenderness_vulnerability,seed,fragile,exact_lemma,00710132-s,adj.all,vulnerably delicate,True
+ashen,ashen,adjective,materials_light_weather,seed,ashen,exact_lemma,02586091-s,adj.all,made of wood of the ash tree,True
+funeral chapel,funeral chapel,noun,mourning_customs,seed,funeral chapel,exact_lemma,03407856-n,noun.artifact,a mortuary where those who knew the deceased can come to pay their last respects,False
+mourning band,mourning band,noun,mourning_customs,seed,mourning band,exact_lemma,04577966-n,noun.artifact,a black band worn by a man (on the arm or hat) as a sign of mourning,False
+widow's weeds,widow's weeds,noun,mourning_customs,seed,widow's weeds,exact_lemma,04577818-n,noun.artifact,a black garment (dress) worn by a widow as a sign of mourning,False
+funeral home,funeral home,noun,mourning_customs,seed,funeral home,exact_lemma,03407856-n,noun.artifact,a mortuary where those who knew the deceased can come to pay their last respects,False
+vigil candle,vigil candle,noun,mourning_customs,seed,vigil candle,exact_lemma,04542190-n,noun.artifact,a candle lighted by a worshiper in a church,False
+vigil light,vigil light,noun,mourning_customs,seed,vigil light,exact_lemma,04542190-n,noun.artifact,a candle lighted by a worshiper in a church,False
+death mask,death mask,noun,mourning_customs,seed,death mask,exact_lemma,03171719-n,noun.artifact,a cast taken from the face of a dead person,False
+war widow,war widow,noun,mourning_customs,seed,war widow,exact_lemma,10788478-n,noun.person,a woman whose husband has died in war,False
+funeral march,funeral march,noun,mourning_customs,seed,funeral march,exact_lemma,07073068-n,noun.communication,a slow march to be played for funeral processions,False
+keepsake,keepsake,noun,mourning_customs,seed,keepsake,exact_lemma,03615483-n,noun.artifact,something of sentimental value,False
+widower,widower,noun,mourning_customs,seed,widower,exact_lemma,10800182-n,noun.person,a man whose wife is dead especially one who has not remarried,False
+mourner,mourner,noun,mourning_customs,seed,mourner,exact_lemma,10354959-n,noun.person,a person who is feeling grief (as grieving over someone who has died),False
+widow,widow,noun,mourning_customs,seed,widow,exact_lemma,10799960-n,noun.person,a woman whose husband is dead especially one who has not remarried,False
+commemoration,commemoration,noun,mourning_customs,seed,commemoration,exact_lemma,06701267-n,noun.communication,a recognition of meritorious service,False
+commiseration,commiseration,noun,mourning_customs,seed,commiseration,exact_lemma,06646199-n,noun.communication,an expression of sympathy with another's grief,False
+bereavement,bereavement,noun,mourning_customs,seed,bereavement,exact_lemma,14012765-n,noun.state,state of sorrow over the death or departure of a loved one,False
+lamentation,lamentation,noun,mourning_customs,seed,lamentation,exact_lemma,01074160-n,noun.act,the passionate and demonstrative activity of expressing grief,False
+condolence,condolence,noun,mourning_customs,seed,condolence,exact_lemma,06646199-n,noun.communication,an expression of sympathy with another's grief,False
+necrology,necrology,noun,mourning_customs,seed,necrology,exact_lemma,06760847-n,noun.communication,a notice of someone's death; usually includes a short biography,False
+widowhood,widowhood,noun,mourning_customs,seed,widowhood,exact_lemma,13991417-n,noun.state,the state of being a widow who has not remarried,False
+mourning,mourning,noun,mourning_customs,seed,mourning,exact_lemma,01074160-n,noun.act,the passionate and demonstrative activity of expressing grief,False
+memorial,memorial,noun,mourning_customs,seed,memorial,exact_lemma,06701267-n,noun.communication,a recognition of meritorious service,False
+obituary,obituary,noun,mourning_customs,seed,obituary,exact_lemma,06760847-n,noun.communication,a notice of someone's death; usually includes a short biography,False
+coronach,coronach,noun,mourning_customs,seed,coronach,exact_lemma,07064659-n,noun.communication,a song or hymn of mourning composed or performed as a memorial to a dead person,False
+threnody,threnody,noun,mourning_customs,seed,threnody,exact_lemma,07064659-n,noun.communication,a song or hymn of mourning composed or performed as a memorial to a dead person,False
+funeral,funeral,noun,mourning_customs,seed,funeral,exact_lemma,07466063-n,noun.event,a ceremony at which a dead person is buried or cremated,False
+requiem,requiem,noun,mourning_customs,seed,requiem,exact_lemma,07064659-n,noun.communication,a song or hymn of mourning composed or performed as a memorial to a dead person,False
+viewing,viewing,noun,mourning_customs,seed,viewing,exact_lemma,01031915-n,noun.act,a vigil held over a corpse the night before burial,False
+lament,lament,noun,mourning_customs,seed,lament,exact_lemma,07064659-n,noun.communication,a song or hymn of mourning composed or performed as a memorial to a dead person,False
+plaint,plaint,noun,mourning_customs,seed,plaint,exact_lemma,07251419-n,noun.communication,(United Kingdom) a written statement of the grounds of complaint made to court of law asking for the grievance to be redressed,False
+funeral director,funeral director,noun,funerary_objects_occupations,seed,funeral director,exact_lemma,10351554-n,noun.person,one whose business is the management of funerals,False
+medical examiner,medical examiner,noun,funerary_objects_occupations,seed,medical examiner,exact_lemma,09985515-n,noun.person,a public official who investigates by inquest any death not due to natural causes,False
+burial chamber,burial chamber,noun,funerary_objects_occupations,seed,burial chamber,exact_lemma,02925268-n,noun.artifact,a chamber that is used as a grave,False
+portal tomb,portal tomb,noun,funerary_objects_occupations,seed,portal tomb,exact_lemma,03224940-n,noun.artifact,a prehistoric megalithic tomb typically having two large upright stones and a capstone,False
+dead room,dead room,noun,funerary_objects_occupations,seed,dead room,exact_lemma,03791032-n,noun.artifact,a building (or room) where dead bodies are kept before burial or cremation,False
+winding-clothes,winding-clothes,noun,funerary_objects_occupations,seed,winding-clothes,exact_lemma,03884813-n,noun.artifact,burial garment in which a corpse is wrapped,False
+winding-sheet,winding-sheet,noun,funerary_objects_occupations,seed,winding-sheet,exact_lemma,03884813-n,noun.artifact,burial garment in which a corpse is wrapped,False
+sarcophagus,sarcophagus,noun,funerary_objects_occupations,seed,sarcophagus,exact_lemma,04143128-n,noun.artifact,a stone coffin (usually bearing sculpture or inscriptions),False
+gravedigger,gravedigger,noun,funerary_objects_occupations,seed,gravedigger,exact_lemma,10163988-n,noun.person,a person who earns a living by digging graves,False
+undertaker,undertaker,noun,funerary_objects_occupations,seed,undertaker,exact_lemma,10351554-n,noun.person,one whose business is the management of funerals,False
+pallbearer,pallbearer,noun,funerary_objects_occupations,seed,pallbearer,exact_lemma,10414772-n,noun.person,one of the mourners carrying the coffin at a funeral,False
+mausoleum,mausoleum,noun,funerary_objects_occupations,seed,mausoleum,exact_lemma,03737605-n,noun.artifact,"a large burial chamber, usually above ground",False
+sepulcher,sepulcher,noun,funerary_objects_occupations,seed,sepulcher,exact_lemma,02925268-n,noun.artifact,a chamber that is used as a grave,False
+sepulchre,sepulchre,noun,funerary_objects_occupations,seed,sepulchre,exact_lemma,02925268-n,noun.artifact,a chamber that is used as a grave,False
+mortician,mortician,noun,funerary_objects_occupations,seed,mortician,exact_lemma,10351554-n,noun.person,one whose business is the management of funerals,False
+sacristan,sacristan,noun,funerary_objects_occupations,seed,sacristan,exact_lemma,10604669-n,noun.person,an officer of the church who is in charge of sacred objects,False
+sepulture,sepulture,noun,funerary_objects_occupations,seed,sepulture,exact_lemma,02925268-n,noun.artifact,a chamber that is used as a grave,False
+catacomb,catacomb,noun,funerary_objects_occupations,seed,catacomb,exact_lemma,02984483-n,noun.artifact,an underground tunnel with recesses where bodies were buried (as in ancient Rome),False
+embalmer,embalmer,noun,funerary_objects_occupations,seed,embalmer,exact_lemma,10071023-n,noun.person,a mortician who treats corpses with preservatives,False
+mortuary,mortuary,noun,funerary_objects_occupations,seed,mortuary,exact_lemma,03791032-n,noun.artifact,a building (or room) where dead bodies are kept before burial or cremation,False
+cerement,cerement,noun,funerary_objects_occupations,seed,cerement,exact_lemma,03884813-n,noun.artifact,burial garment in which a corpse is wrapped,False
+coroner,coroner,noun,funerary_objects_occupations,seed,coroner,exact_lemma,09985515-n,noun.person,a public official who investigates by inquest any death not due to natural causes,False
+coffin,coffin,noun,funerary_objects_occupations,seed,coffin,exact_lemma,03068762-n,noun.artifact,box in which a corpse is buried or cremated,False
+casket,casket,noun,funerary_objects_occupations,seed,casket,exact_lemma,03068762-n,noun.artifact,box in which a corpse is buried or cremated,False
+hearse,hearse,noun,funerary_objects_occupations,seed,hearse,exact_lemma,03512024-n,noun.artifact,a vehicle for carrying a coffin to a church or a cemetery; formerly drawn by horses but now usually a motor vehicle,False
+shroud,shroud,noun,funerary_objects_occupations,seed,shroud,exact_lemma,03884813-n,noun.artifact,burial garment in which a corpse is wrapped,False
+morgue,morgue,noun,funerary_objects_occupations,seed,morgue,exact_lemma,03791032-n,noun.artifact,a building (or room) where dead bodies are kept before burial or cremation,False
+crypt,crypt,noun,funerary_objects_occupations,seed,crypt,exact_lemma,03147082-n,noun.artifact,a cellar or vault or underground burial chamber (especially beneath a church),False
+stained glass,stained glass,noun,ecclesiastical_architecture,seed,stained glass,exact_lemma,14906944-n,noun.substance,glass that has been colored in some way; used for church windows,False
+rose window,rose window,noun,ecclesiastical_architecture,seed,rose window,exact_lemma,04117272-n,noun.artifact,circular window filled with tracery,False
+bell tower,bell tower,noun,ecclesiastical_architecture,seed,bell tower,exact_lemma,02830070-n,noun.artifact,a tower that supports or shelters a bell,False
+Tabernacle,tabernacle,noun,ecclesiastical_architecture,seed,tabernacle,exact_lemma,04385738-n,noun.artifact,(Judaism) a portable sanctuary in which the Jews carried the Ark of the Covenant on their exodus,False
+cathedral,cathedral,noun,ecclesiastical_architecture,seed,cathedral,exact_lemma,02987658-n,noun.artifact,the principal Christian church building of a bishop's diocese,False
+monastery,monastery,noun,ecclesiastical_architecture,seed,monastery,exact_lemma,03786777-n,noun.artifact,the residence of a religious community,False
+cloister,cloister,noun,ecclesiastical_architecture,seed,cloister,exact_lemma,04081060-n,noun.artifact,residence that is a place of religious seclusion (such as a monastery),False
+transept,transept,noun,ecclesiastical_architecture,seed,transept,exact_lemma,04478383-n,noun.artifact,structure forming the transverse part of a cruciform church; crosses the nave at right angles,False
+sacristy,sacristy,noun,ecclesiastical_architecture,seed,sacristy,exact_lemma,04539799-n,noun.artifact,a room in a church where sacred vessels and vestments are kept or meetings are held,False
+gargoyle,gargoyle,noun,ecclesiastical_architecture,seed,gargoyle,exact_lemma,03423528-n,noun.artifact,a spout that terminates in a grotesquely carved figure of a person or animal,False
+convent,convent,noun,ecclesiastical_architecture,seed,convent,exact_lemma,03104105-n,noun.artifact,a religious residence especially for nuns,False
+chancel,chancel,noun,ecclesiastical_architecture,seed,chancel,exact_lemma,03008428-n,noun.artifact,area around the altar of a church for the clergy and choir; often enclosed by a lattice or railing,False
+steeple,steeple,noun,ecclesiastical_architecture,seed,steeple,exact_lemma,04319570-n,noun.artifact,a tall tower that forms the superstructure of a building (usually a church or temple) and that tapers to a point at the top,False
+reredos,reredos,noun,ecclesiastical_architecture,seed,reredos,exact_lemma,02702629-n,noun.artifact,a painted or carved screen placed above and behind an altar or communion table,False
+lectern,lectern,noun,ecclesiastical_architecture,seed,lectern,exact_lemma,03658909-n,noun.artifact,desk or stand with a slanted top used to hold a text at the proper height for a lecturer,False
+chapel,chapel,noun,ecclesiastical_architecture,seed,chapel,exact_lemma,03010734-n,noun.artifact,a place of worship that has its own altar,False
+church,church,noun,ecclesiastical_architecture,seed,church,exact_lemma,03031762-n,noun.artifact,a place for public (especially Christian) worship,False
+vestry,vestry,noun,ecclesiastical_architecture,seed,vestry,exact_lemma,04539799-n,noun.artifact,a room in a church where sacred vessels and vestments are kept or meetings are held,False
+belfry,belfry,noun,ecclesiastical_architecture,seed,belfry,exact_lemma,02949582-n,noun.artifact,a bell tower; usually stands alone unattached to a building,False
+pulpit,pulpit,noun,ecclesiastical_architecture,seed,pulpit,exact_lemma,03164306-n,noun.artifact,a platform raised above the surrounding level to give prominence to the person on it,False
+abbey,abbey,noun,ecclesiastical_architecture,seed,abbey,exact_lemma,02670206-n,noun.artifact,a church associated with a monastery or convent,False
+choir,choir,noun,ecclesiastical_architecture,seed,choir,exact_lemma,03027747-n,noun.artifact,the area occupied by singers; the part of the chancel between sanctuary and nave,False
+spire,spire,noun,ecclesiastical_architecture,seed,spire,exact_lemma,04319570-n,noun.artifact,a tall tower that forms the superstructure of a building (usually a church or temple) and that tapers to a point at the top,False
+altar,altar,noun,ecclesiastical_architecture,seed,altar,exact_lemma,02702488-n,noun.artifact,the table in Christian churches where communion is given,False
+nave,nave,noun,ecclesiastical_architecture,seed,nave,exact_lemma,03818618-n,noun.artifact,the central area of a church,False
+apse,apse,noun,ecclesiastical_architecture,seed,apse,exact_lemma,02734403-n,noun.artifact,a domed or vaulted recess or projection on a building especially the east end of a church; usually contains the altar,False
+font,font,noun,ecclesiastical_architecture,seed,font,exact_lemma,02791595-n,noun.artifact,bowl for baptismal water,False
+pew,pew,noun,ecclesiastical_architecture,seed,pew,exact_lemma,03926989-n,noun.artifact,long bench with backs; used in church by the congregation,False
+candle holder,candle holder,noun,ritual_devotion,seed,candle holder,exact_lemma,02951993-n,noun.artifact,a holder with sockets for candles,False
+chalice cloth,chalice cloth,noun,ritual_devotion,seed,chalice cloth,exact_lemma,92425412-n,noun.artifact,special linen which pertain to the Eucharist.,False
+inner cassock,inner cassock,noun,ritual_devotion,seed,inner cassock,exact_lemma,92464592-n,noun.artifact,"a long, collared garment coming to the feet, with narrow, tapered sleeves, worn by all major and minor clergy, monastics, and often by male seminarians.",False
+outer cassock,outer cassock,noun,ritual_devotion,seed,outer cassock,exact_lemma,92464590-n,noun.artifact,"a voluminous garment worn over the inner cassock by bishops, priests, deacons, and monastics as their regular outer wear.",False
+prayer beads,prayer beads,noun,ritual_devotion,seed,prayer beads,exact_lemma,04116429-n,noun.artifact,a string of beads used in counting prayers (especially by Catholics),False
+rush candle,rush candle,noun,ritual_devotion,seed,rush candle,exact_lemma,04128322-n,noun.artifact,a tallow candle with a rush stem as the wick,False
+holy water,holy water,noun,ritual_devotion,seed,holy water,exact_lemma,14870687-n,noun.substance,water that has been blessed by a priest for use in symbolic purification,False
+wax light,wax light,noun,ritual_devotion,seed,wax light,exact_lemma,02951508-n,noun.artifact,stick of wax with a wick in the middle,False
+anointing of the sick,anointing of the sick,noun,ritual_devotion,seed,anointing of the sick,exact_lemma,01041669-n,noun.act,a Catholic sacrament; a priest anoints a dying person with oil and prays for salvation,False
+extreme unction,extreme unction,noun,ritual_devotion,seed,extreme unction,exact_lemma,01041669-n,noun.act,a Catholic sacrament; a priest anoints a dying person with oil and prays for salvation,False
+candlestick,candlestick,noun,ritual_devotion,seed,candlestick,exact_lemma,02951993-n,noun.artifact,a holder with sockets for candles,False
+candlewick,candlewick,noun,ritual_devotion,seed,candlewick,exact_lemma,02952155-n,noun.artifact,the wick of a candle,False
+compline,compline,noun,ritual_devotion,seed,compline,exact_lemma,15255159-n,noun.time,last of the seven canonical hours just before retiring,False
+vestment,vestment,noun,ritual_devotion,seed,vestment,exact_lemma,04539401-n,noun.artifact,gown (especially ceremonial garments) worn by the clergy,False
+surplice,surplice,noun,ritual_devotion,seed,surplice,exact_lemma,04372081-n,noun.artifact,a loose-fitting white ecclesiastical vestment with wide sleeves,False
+chaplet,chaplet,noun,ritual_devotion,seed,chaplet,exact_lemma,04613372-n,noun.artifact,flower arrangement consisting of a circular band of foliage or flowers for ornamental purposes,False
+vespers,vespers,noun,ritual_devotion,seed,vespers,exact_lemma,15254976-n,noun.time,the sixth of the seven canonical hours of the divine office; early evening; now often made a public service on Sundays,False
+chalice,chalice,noun,ritual_devotion,seed,chalice,exact_lemma,03006552-n,noun.artifact,a bowl-shaped drinking vessel; especially the Eucharistic cup,False
+cassock,cassock,noun,ritual_devotion,seed,cassock,exact_lemma,02982975-n,noun.artifact,a black garment reaching down to the ankles; worn by priests or choristers,False
+censer,censer,noun,ritual_devotion,seed,censer,exact_lemma,02996823-n,noun.artifact,a container for burning incense (especially one that is swung on a chain in a religious ritual),False
+candle,candle,noun,ritual_devotion,seed,candle,exact_lemma,02951508-n,noun.artifact,stick of wax with a wick in the middle,False
+rosary,rosary,noun,ritual_devotion,seed,rosary,exact_lemma,04116429-n,noun.artifact,a string of beads used in counting prayers (especially by Catholics),False
+matins,matins,noun,ritual_devotion,seed,matins,exact_lemma,15254473-n,noun.time,the first canonical hour; at daybreak,False
+taper,taper,noun,ritual_devotion,seed,taper,exact_lemma,04589115-n,noun.artifact,a loosely woven cord (in a candle or oil lamp) that draws fuel by capillary action up into the flame,False
+stole,stole,noun,ritual_devotion,seed,stole,exact_lemma,04332842-n,noun.artifact,a wide scarf worn about their shoulders by women,False
+benediction,benediction,noun,ritual_devotion,seed,benediction,exact_lemma,07204071-n,noun.communication,a ceremonial prayer invoking divine protection,False
+anointment,anointment,noun,ritual_devotion,seed,anointment,exact_lemma,00714085-n,noun.act,the act of applying oil or an oily liquid,False
+Communion,communion,noun,ritual_devotion,seed,communion,exact_lemma,01038365-n,noun.act,the act of participating in the celebration of the Eucharist,False
+good luck charm,good luck charm,noun,superstition_folklore_occult,seed,good luck charm,exact_lemma,03013287-n,noun.artifact,something believed to bring good luck,False
+fortune telling,fortune telling,noun,superstition_folklore_occult,seed,fortune telling,exact_lemma,05784209-n,noun.cognition,the art or gift of prophecy (or the pretense of prophecy) by supernatural means,False
+ignis fatuus,ignis fatuus,noun,superstition_folklore_occult,seed,ignis fatuus,exact_lemma,05905122-n,noun.cognition,an illusion that misleads,False
+magic spell,magic spell,noun,superstition_folklore_occult,seed,magic spell,exact_lemma,07174442-n,noun.communication,a verbal formula believed to have magical force,False
+poltergeist,poltergeist,noun,superstition_folklore_occult,seed,poltergeist,exact_lemma,09569274-n,noun.person,a ghost that announces its presence with rapping and the creation of disorder,False
+prophesier,prophesier,noun,superstition_folklore_occult,seed,prophesier,exact_lemma,10503115-n,noun.person,an authoritative person who divines the future,False
+talisman,talisman,noun,superstition_folklore_occult,seed,talisman,exact_lemma,02709445-n,noun.artifact,a trinket or piece of jewelry usually hung about the neck and thought to be a magical protection against evil or disease,False
+oracle,oracle,noun,superstition_folklore_occult,seed,oracle,exact_lemma,03858428-n,noun.artifact,a shrine where an oracular god is consulted,False
+amulet,amulet,noun,superstition_folklore_occult,seed,amulet,exact_lemma,02709445-n,noun.artifact,a trinket or piece of jewelry usually hung about the neck and thought to be a magical protection against evil or disease,False
+charm,charm,noun,superstition_folklore_occult,seed,charm,exact_lemma,03013287-n,noun.artifact,something believed to bring good luck,False
+bogey,bogey,noun,superstition_folklore_occult,seed,bogey,exact_lemma,02866978-n,noun.artifact,an unidentified (and possibly enemy) aircraft,False
+bogie,bogie,noun,superstition_folklore_occult,seed,bogie,exact_lemma,02866978-n,noun.artifact,an unidentified (and possibly enemy) aircraft,False
+ward,ward,noun,superstition_folklore_occult,seed,ward,exact_lemma,04557205-n,noun.artifact,block forming a division of a hospital (or a suite of rooms) shared by patients who need a similar kind of care,False
+seer,seer,noun,superstition_folklore_occult,seed,seer,exact_lemma,10776101-n,noun.person,a person with unusual powers of foresight,False
+will-o'-the-wisp,will-o'-the-wisp,noun,superstition_folklore_occult,seed,will-o'-the-wisp,exact_lemma,05905122-n,noun.cognition,an illusion that misleads,False
+superstition,superstition,noun,superstition_folklore_occult,seed,superstition,exact_lemma,05961545-n,noun.cognition,an irrational belief arising from ignorance or fear,False
+enchantment,enchantment,noun,superstition_folklore_occult,seed,enchantment,exact_lemma,05988321-n,noun.cognition,a magical spell,False
+foretelling,foretelling,noun,superstition_folklore_occult,seed,foretelling,exact_lemma,05784209-n,noun.cognition,the art or gift of prophecy (or the pretense of prophecy) by supernatural means,False
+soothsaying,soothsaying,noun,superstition_folklore_occult,seed,soothsaying,exact_lemma,05784209-n,noun.cognition,the art or gift of prophecy (or the pretense of prophecy) by supernatural means,False
+divination,divination,noun,superstition_folklore_occult,seed,divination,exact_lemma,06796012-n,noun.communication,successful conjecture by unusual insight or good luck,False
+apparition,apparition,noun,superstition_folklore_occult,seed,apparition,exact_lemma,05906160-n,noun.cognition,something existing in perception only,False
+astrology,astrology,noun,superstition_folklore_occult,seed,astrology,exact_lemma,05786128-n,noun.cognition,a pseudoscience claiming divination by the positions of the planets and sun and moon,False
+grimoire,grimoire,noun,superstition_folklore_occult,seed,grimoire,exact_lemma,06433675-n,noun.communication,a manual of black magic (for invoking spirits and demons),False
+pentacle,pentacle,noun,superstition_folklore_occult,seed,pentacle,exact_lemma,13904665-n,noun.shape,a star with 5 points; formed by 5 straight lines between the vertices of a pentagon and enclosing another pentagon,False
+folklore,folklore,noun,superstition_folklore_occult,seed,folklore,exact_lemma,05994487-n,noun.cognition,the unwritten lore (stories and proverbs and riddles and songs) of a culture,False
+phantasm,phantasm,noun,superstition_folklore_occult,seed,phantasm,exact_lemma,05906160-n,noun.cognition,something existing in perception only,False
+portent,portent,noun,superstition_folklore_occult,seed,portent,exact_lemma,07301073-n,noun.event,a sign of something about to happen,False
+alchemy,alchemy,noun,superstition_folklore_occult,seed,alchemy,exact_lemma,05786746-n,noun.cognition,a pseudoscientific forerunner of chemistry in medieval times,False
+specter,specter,noun,superstition_folklore_occult,seed,specter,exact_lemma,05906778-n,noun.cognition,a mental representation of some haunting experience,False
+chain mail,chain mail,noun,medieval_artifacts_conflict,seed,chain mail,exact_lemma,03003851-n,noun.artifact,(Middle Ages) flexible armor made of interlinked metal rings,False
+breastplate,breastplate,noun,medieval_artifacts_conflict,seed,breastplate,exact_lemma,02898416-n,noun.artifact,armor plate that protects the chest; the front part of a cuirass,False
+battlefield,battlefield,noun,medieval_artifacts_conflict,seed,battlefield,exact_lemma,08523662-n,noun.location,a region where a battle is being (or has been) fought,False
+escutcheon,escutcheon,noun,medieval_artifacts_conflict,seed,escutcheon,exact_lemma,03347207-n,noun.artifact,a flat protective covering (on a door or wall etc.) to prevent soiling by dirty fingers,False
+battlement,battlement,noun,medieval_artifacts_conflict,seed,battlement,exact_lemma,02815071-n,noun.artifact,a rampart built around the top of a castle with regular gaps for firing arrows or guns,False
+portcullis,portcullis,noun,medieval_artifacts_conflict,seed,portcullis,exact_lemma,03992239-n,noun.artifact,gate consisting of an iron or wooden grating that hangs in the entry to a castle or fortified town; can be lowered to prevent passage,False
+drawbridge,drawbridge,noun,medieval_artifacts_conflict,seed,drawbridge,exact_lemma,03238447-n,noun.artifact,a bridge that can be raised to block passage or to allow boats or ships to pass beneath it,False
+parchment,parchment,noun,medieval_artifacts_conflict,seed,parchment,exact_lemma,15000338-n,noun.substance,a superior paper resembling sheepskin,False
+tapestry,tapestry,noun,medieval_artifacts_conflict,seed,tapestry,exact_lemma,04400642-n,noun.artifact,a heavy textile with a woven design; used for curtains and upholstery,False
+standard,standard,noun,medieval_artifacts_conflict,seed,standard,exact_lemma,04308380-n,noun.artifact,an upright pole or beam (especially one used as a support),False
+heraldry,heraldry,noun,medieval_artifacts_conflict,seed,heraldry,exact_lemma,03520482-n,noun.artifact,emblem indicating the right of a person to bear arms,False
+gauntlet,gauntlet,noun,medieval_artifacts_conflict,seed,gauntlet,exact_lemma,03434681-n,noun.artifact,a glove of armored leather; protects the hand,False
+scabbard,scabbard,noun,medieval_artifacts_conflict,seed,scabbard,exact_lemma,04148392-n,noun.artifact,a sheath for a sword or dagger or bayonet,False
+halberd,halberd,noun,medieval_artifacts_conflict,seed,halberd,exact_lemma,03482533-n,noun.artifact,a pike fitted with an ax head,False
+signet,signet,noun,medieval_artifacts_conflict,seed,signet,exact_lemma,04225209-n,noun.artifact,a seal (especially one used to mark documents officially),False
+banner,banner,noun,medieval_artifacts_conflict,seed,banner,exact_lemma,04308278-n,noun.artifact,any distinctive flag,False
+gorget,gorget,noun,medieval_artifacts_conflict,seed,gorget,exact_lemma,03453534-n,noun.artifact,armor plate that protects the neck,False
+dagger,dagger,noun,medieval_artifacts_conflict,seed,dagger,exact_lemma,03163551-n,noun.artifact,a short knife with a pointed blade used for piercing or stabbing,False
+trench,trench,noun,medieval_artifacts_conflict,seed,trench,exact_lemma,04486124-n,noun.artifact,any long ditch cut in the ground,False
+sword,sword,noun,medieval_artifacts_conflict,seed,sword,exact_lemma,04380981-n,noun.artifact,a cutting or thrusting weapon that has a long metal blade and a hilt with a hand guard,False
+lance,lance,noun,medieval_artifacts_conflict,seed,lance,exact_lemma,04278258-n,noun.artifact,an implement with a shaft and barbed point used for catching fish,False
+clavicle,clavicle,noun,anatomy_antiquated_medicine,seed,clavicle,exact_lemma,05281604-n,noun.body,bone linking the scapula and sternum,False
+vertebra,vertebra,noun,anatomy_antiquated_medicine,seed,vertebra,exact_lemma,05291832-n,noun.body,one of the bony segments of the spinal column,False
+skeleton,skeleton,noun,anatomy_antiquated_medicine,seed,skeleton,exact_lemma,05593033-n,noun.body,the hard structure (bones and cartilages) that provides a frame for the body of an animal,False
+trephine,trephine,noun,anatomy_antiquated_medicine,seed,trephine,exact_lemma,04486761-n,noun.artifact,a surgical instrument used to remove sections of bone from the skull,False
+cranium,cranium,noun,anatomy_antiquated_medicine,seed,cranium,exact_lemma,05548146-n,noun.body,the part of the skull that encloses the brain,False
+sternum,sternum,noun,anatomy_antiquated_medicine,seed,sternum,exact_lemma,05288688-n,noun.body,the flat bone that articulates with the clavicles and the first seven pairs of ribs,False
+cadaver,cadaver,noun,anatomy_antiquated_medicine,seed,cadaver,exact_lemma,05225393-n,noun.body,the dead body of a human being,False
+anatomy,anatomy,noun,anatomy_antiquated_medicine,seed,anatomy,exact_lemma,05224424-n,noun.body,alternative names for the body of a human being,False
+marrow,marrow,noun,anatomy_antiquated_medicine,seed,marrow,exact_lemma,05293122-n,noun.body,the fatty network of connective tissue that fills the cavities of bones,False
+artery,artery,noun,anatomy_antiquated_medicine,seed,artery,exact_lemma,05341325-n,noun.body,a blood vessel that carries blood from the heart to the body,False
+spleen,spleen,noun,anatomy_antiquated_medicine,seed,spleen,exact_lemma,05341015-n,noun.body,a large dark-red oval organ on the left side of the body between the stomach and the diaphragm; produces cells involved in immune responses,False
+phlegm,phlegm,noun,anatomy_antiquated_medicine,seed,phlegm,exact_lemma,05423159-n,noun.body,expectorated matter; saliva mixed with discharges from the respiratory passages; in ancient and medieval physiology it was believed to cause sluggishness,False
+lancet,lancet,noun,anatomy_antiquated_medicine,seed,lancet,exact_lemma,03643101-n,noun.artifact,"an acutely pointed Gothic arch, like a lance",False
+trepan,trepan,noun,anatomy_antiquated_medicine,seed,trepan,exact_lemma,04486761-n,noun.artifact,a surgical instrument used to remove sections of bone from the skull,False
+suture,suture,noun,anatomy_antiquated_medicine,seed,suture,exact_lemma,05550526-n,noun.body,an immovable joint (especially between the bones of the skull),False
+corpse,corpse,noun,anatomy_antiquated_medicine,seed,corpse,exact_lemma,05225393-n,noun.body,the dead body of a human being,False
+skull,skull,noun,anatomy_antiquated_medicine,seed,skull,exact_lemma,05547754-n,noun.body,the bony skeleton of the head of vertebrates,False
+pulse,pulse,noun,anatomy_antiquated_medicine,seed,pulse,exact_lemma,15305913-n,noun.time,the rate at which the heart beats; usually measured to obtain a quick evaluation of a person's health,False
+heart,heart,noun,anatomy_antiquated_medicine,seed,heart,exact_lemma,05396148-n,noun.body,the hollow muscular organ located behind the sternum and between the lungs; its rhythmic contractions move the blood through the body,False
+humor,humor,noun,anatomy_antiquated_medicine,seed,humor,exact_lemma,05612290-n,noun.body,(Middle Ages) one of the four fluids in the body whose balance was believed to determine your emotional and physical state,False
+leech,leech,noun,anatomy_antiquated_medicine,seed,leech,exact_lemma,10272371-n,noun.person,a follower who hangs around a host (without benefit to the host) in hope of gain or advantage,False
+bone,bone,noun,anatomy_antiquated_medicine,seed,bone,exact_lemma,05277400-n,noun.body,rigid connective tissue that makes up the skeleton of vertebrates,False
+vein,vein,noun,anatomy_antiquated_medicine,seed,vein,exact_lemma,05426061-n,noun.body,a blood vessel that carries blood from the capillaries toward the heart,False
+lung,lung,noun,anatomy_antiquated_medicine,seed,lung,exact_lemma,05394887-n,noun.body,either of two saclike respiratory organs in the chest of vertebrates; serves to remove carbon dioxide and provide oxygen to the blood,False
+bile,bile,noun,anatomy_antiquated_medicine,seed,bile,exact_lemma,05413913-n,noun.body,a digestive juice secreted by the liver and stored in the gallbladder; aids in the digestion of fats,False
+pharmacopoeia,pharmacopoeia,noun,apothecary_remedies,seed,pharmacopoeia,exact_lemma,03927331-n,noun.artifact,a collection or stock of drugs,False
+frankincense,frankincense,noun,apothecary_remedies,seed,frankincense,exact_lemma,14898102-n,noun.substance,an aromatic gum resin obtained from various Arabian or East African trees; formerly valued for worship and for embalming and fumigation,False
+quicksilver,quicksilver,noun,apothecary_remedies,seed,quicksilver,exact_lemma,14669524-n,noun.substance,a heavy silvery toxic univalent and bivalent metallic element; the only metal that is liquid at ordinary temperatures,False
+apothecary,apothecary,noun,apothecary_remedies,seed,apothecary,exact_lemma,10441215-n,noun.person,a health professional trained in the art of preparing and dispensing drugs,False
+belladonna,belladonna,noun,apothecary_remedies,seed,belladonna,exact_lemma,02828146-n,noun.artifact,an alkaloidal extract or tincture of the poisonous belladonna plant that is used medicinally,False
+tincture,tincture,noun,apothecary_remedies,seed,tincture,exact_lemma,04446256-n,noun.artifact,(pharmacology) a medicine consisting of an extract in an alcohol solution,False
+infusion,infusion,noun,apothecary_remedies,seed,infusion,exact_lemma,14872955-n,noun.substance,a solution obtained by steeping or soaking a substance (usually in water),False
+poultice,poultice,noun,apothecary_remedies,seed,poultice,exact_lemma,03999761-n,noun.artifact,a medical dressing consisting of a soft heated mass of meal or clay that is spread on a cloth and applied to the skin to treat inflamed areas or improve circulation etc.,False
+ointment,ointment,noun,apothecary_remedies,seed,ointment,exact_lemma,03851070-n,noun.artifact,semisolid preparation (usually containing a medicine) applied externally as a remedy or for soothing an irritation,False
+liniment,liniment,noun,apothecary_remedies,seed,liniment,exact_lemma,03678920-n,noun.artifact,a medicinal liquid that is rubbed into the skin to relieve muscular stiffness and pain,False
+mandrake,mandrake,noun,apothecary_remedies,seed,mandrake,exact_lemma,12927531-n,noun.plant,the root of the mandrake plant; used medicinally or as a narcotic,False
+wormwood,wormwood,noun,apothecary_remedies,seed,wormwood,exact_lemma,11949018-n,noun.plant,any of several low composite herbs of the genera Artemisia or Seriphidium,False
+foxglove,foxglove,noun,apothecary_remedies,seed,foxglove,exact_lemma,12903539-n,noun.plant,any of several plants of the genus Digitalis,False
+draught,draught,noun,apothecary_remedies,seed,draught,exact_lemma,03235373-n,noun.artifact,a dose of liquid medicine,False
+camphor,camphor,noun,apothecary_remedies,seed,camphor,exact_lemma,14815149-n,noun.substance,a resin obtained from the camphor tree; used in making celluloid and liniment,False
+arsenic,arsenic,noun,apothecary_remedies,seed,arsenic,exact_lemma,14792380-n,noun.substance,a white powdered poisonous trioxide of arsenic; used in manufacturing glass and as a pesticide (rat poison) and weed killer,False
+mercury,mercury,noun,apothecary_remedies,seed,mercury,exact_lemma,14669524-n,noun.substance,a heavy silvery toxic univalent and bivalent metallic element; the only metal that is liquid at ordinary temperatures,False
+ampoule,ampoule,noun,apothecary_remedies,seed,ampoule,exact_lemma,03929501-n,noun.artifact,a small bottle that contains a drug (especially a sealed sterile container for injection by needle),False
+physic,physic,noun,apothecary_remedies,seed,physic,exact_lemma,04032142-n,noun.artifact,a purging medicine; stimulates evacuation of the bowels,False
+remedy,remedy,noun,apothecary_remedies,seed,remedy,exact_lemma,04081594-n,noun.artifact,a medicine or therapy that cures disease or relieve pain,False
+elixir,elixir,noun,apothecary_remedies,seed,elixir,exact_lemma,14865226-n,noun.substance,a sweet flavored liquid (usually containing a small amount of alcohol) used in compounding medicines to be taken by mouth in order to mask an unpleasant taste,False
+mortar,mortar,noun,apothecary_remedies,seed,mortar,exact_lemma,03792434-n,noun.artifact,a bowl-shaped vessel in which substances can be ground and mixed with a pestle,False
+burying ground,burying ground,noun,cemetery_landscape,seed,burying ground,exact_lemma,08538806-n,noun.location,a tract of land used for burials,False
+burial ground,burial ground,noun,cemetery_landscape,seed,burial ground,exact_lemma,08538806-n,noun.location,a tract of land used for burials,False
+memorial park,memorial park,noun,cemetery_landscape,seed,memorial park,exact_lemma,08538806-n,noun.location,a tract of land used for burials,False
+burial vault,burial vault,noun,cemetery_landscape,seed,burial vault,exact_lemma,04530985-n,noun.artifact,a burial chamber (usually underground),False
+burial site,burial site,noun,cemetery_landscape,seed,burial site,exact_lemma,08538806-n,noun.location,a tract of land used for burials,False
+grave mound,grave mound,noun,cemetery_landscape,seed,grave mound,exact_lemma,02925676-n,noun.artifact,(archeology) a heap of earth placed over prehistoric tombs,False
+common ivy,common ivy,noun,cemetery_landscape,seed,common ivy,exact_lemma,11819447-n,noun.plant,Old World vine with lobed evergreen leaves and black berrylike fruits,False
+empty tomb,empty tomb,noun,cemetery_landscape,seed,empty tomb,exact_lemma,02996649-n,noun.artifact,a monument built to honor people whose remains are interred elsewhere or whose remains cannot be recovered,False
+columbarium,columbarium,noun,cemetery_landscape,seed,columbarium,exact_lemma,03077549-n,noun.artifact,a sepulchral vault or other structure having recesses in the walls to receive cinerary urns,False
+churchyard,churchyard,noun,cemetery_landscape,seed,churchyard,exact_lemma,08664929-n,noun.location,the yard associated with a church,False
+gravestone,gravestone,noun,cemetery_landscape,seed,gravestone,exact_lemma,03460432-n,noun.artifact,a stone that is used to mark a grave,False
+cinerarium,cinerarium,noun,cemetery_landscape,seed,cinerarium,exact_lemma,03077698-n,noun.artifact,a niche for a funeral urn containing the ashes of the cremated dead,False
+graveyard,graveyard,noun,cemetery_landscape,seed,graveyard,exact_lemma,08538806-n,noun.location,a tract of land used for burials,False
+headstone,headstone,noun,cemetery_landscape,seed,headstone,exact_lemma,03620342-n,noun.artifact,the central building block at the top of an arch or vault,False
+tombstone,tombstone,noun,cemetery_landscape,seed,tombstone,exact_lemma,03460432-n,noun.artifact,a stone that is used to mark a grave,False
+columbary,columbary,noun,cemetery_landscape,seed,columbary,exact_lemma,03233395-n,noun.artifact,a birdhouse for pigeons,False
+cemetery,cemetery,noun,cemetery_landscape,seed,cemetery,exact_lemma,08538806-n,noun.location,a tract of land used for burials,False
+monument,monument,noun,cemetery_landscape,seed,monument,exact_lemma,04083825-n,noun.artifact,a burial vault (usually for some famous person),False
+lychgate,lychgate,noun,cemetery_landscape,seed,lychgate,exact_lemma,03704149-n,noun.artifact,"a roofed gate to a churchyard, formerly used as a temporary shelter for the bier during funerals",False
+lichgate,lichgate,noun,cemetery_landscape,seed,lichgate,exact_lemma,03704149-n,noun.artifact,"a roofed gate to a churchyard, formerly used as a temporary shelter for the bier during funerals",False
+cypress,cypress,noun,cemetery_landscape,seed,cypress,exact_lemma,11651341-n,noun.plant,wood of any of various cypress trees especially of the genus Cupressus,False
+bramble,bramble,noun,cemetery_landscape,seed,bramble,exact_lemma,13140629-n,noun.plant,any of various rough thorny shrubs or vines,False
+lichen,lichen,noun,cemetery_landscape,seed,lichen,exact_lemma,13007816-n,noun.plant,any thallophytic plant of the division Lichenes; occur as crusty patches or bushy growths on tree trunks or rocks or bare ground etc.,False
+avenue,avenue,noun,cemetery_landscape,seed,avenue,exact_lemma,02766477-n,noun.artifact,a wide street or thoroughfare,False
+grave,grave,noun,cemetery_landscape,seed,grave,exact_lemma,03459977-n,noun.artifact,a place for the burial of a corpse (especially beneath the ground and marked by a tombstone),False
+vault,vault,noun,cemetery_landscape,seed,vault,exact_lemma,04530985-n,noun.artifact,a burial chamber (usually underground),False
+frost,frost,noun,cemetery_landscape,seed,frost,exact_lemma,11460617-n,noun.phenomenon,weather cold enough to cause freezing,False
+country house,country house,noun,decaying_grandeur_estates,seed,country house,exact_lemma,03123620-n,noun.artifact,a house (usually large and impressive) on an estate in the country,False
+drawing room,drawing room,noun,decaying_grandeur_estates,seed,drawing room,exact_lemma,03239745-n,noun.artifact,a formal room where visitors can be received and entertained,False
+great hall,great hall,noun,decaying_grandeur_estates,seed,great hall,exact_lemma,03461950-n,noun.artifact,the principal hall in a castle or mansion; can be used for dining or entertainment,False
+conservatory,conservatory,noun,decaying_grandeur_estates,seed,conservatory,exact_lemma,03096622-n,noun.artifact,a greenhouse in which plants are arranged in a pleasing manner,False
+greenhouse,greenhouse,noun,decaying_grandeur_estates,seed,greenhouse,exact_lemma,03462844-n,noun.artifact,a building with glass walls and roof; for the cultivation and exhibition of plants under controlled conditions,False
+balustrade,balustrade,noun,decaying_grandeur_estates,seed,balustrade,exact_lemma,02791171-n,noun.artifact,a railing at the side of a staircase or balcony to prevent people from falling,False
+chandelier,chandelier,noun,decaying_grandeur_estates,seed,chandelier,exact_lemma,03008889-n,noun.artifact,branched lighting fixture; often ornate; hangs from the ceiling,False
+staircase,staircase,noun,decaying_grandeur_estates,seed,staircase,exact_lemma,04305446-n,noun.artifact,a way of access (upward and downward) consisting of a set of steps,False
+wallpaper,wallpaper,noun,decaying_grandeur_estates,seed,wallpaper,exact_lemma,15118505-n,noun.substance,a decorative paper for the walls of rooms,False
+ballroom,ballroom,noun,decaying_grandeur_estates,seed,ballroom,exact_lemma,02786347-n,noun.artifact,large room used mainly for dancing,False
+banister,banister,noun,decaying_grandeur_estates,seed,banister,exact_lemma,02791171-n,noun.artifact,a railing at the side of a staircase or balcony to prevent people from falling,False
+portrait,portrait,noun,decaying_grandeur_estates,seed,portrait,exact_lemma,03993437-n,noun.artifact,"any likeness of a person, in any medium",False
+mansion,mansion,noun,decaying_grandeur_estates,seed,mansion,exact_lemma,03724592-n,noun.artifact,a large and imposing house,False
+parlour,parlour,noun,decaying_grandeur_estates,seed,parlour,exact_lemma,03685038-n,noun.artifact,a room in a private house or establishment where people can sit and talk and relax,False
+boudoir,boudoir,noun,decaying_grandeur_estates,seed,boudoir,exact_lemma,02881776-n,noun.artifact,a lady's bedroom or private sitting room,False
+library,library,noun,decaying_grandeur_estates,seed,library,exact_lemma,03666235-n,noun.artifact,a room where books are kept,False
+gallery,gallery,noun,decaying_grandeur_estates,seed,gallery,exact_lemma,03416968-n,noun.artifact,a room or series of rooms where works of art are exhibited,False
+plaster,plaster,noun,decaying_grandeur_estates,seed,plaster,exact_lemma,03963861-n,noun.artifact,a surface of hardened plaster (as on a wall or ceiling),False
+molding,molding,noun,decaying_grandeur_estates,seed,molding,exact_lemma,03785154-n,noun.artifact,sculpture produced by molding,False
+cornice,cornice,noun,decaying_grandeur_estates,seed,cornice,exact_lemma,03115828-n,noun.artifact,a molding at the corner between the ceiling and the top of a wall,False
+drapery,drapery,noun,decaying_grandeur_estates,seed,drapery,exact_lemma,03237826-n,noun.artifact,cloth gracefully draped and arranged in loose folds,False
+parlor,parlor,noun,decaying_grandeur_estates,seed,parlor,exact_lemma,03685038-n,noun.artifact,a room in a private house or establishment where people can sit and talk and relax,False
+mirror,mirror,noun,decaying_grandeur_estates,seed,mirror,exact_lemma,03778568-n,noun.artifact,polished surface that forms images by reflecting light,False
+stucco,stucco,noun,decaying_grandeur_estates,seed,stucco,exact_lemma,15086624-n,noun.substance,a plaster now made mostly from Portland cement and sand and lime; applied while soft to cover exterior walls or surfaces,False
+cobweb,cobweb,noun,decaying_grandeur_estates,seed,cobweb,exact_lemma,03063937-n,noun.artifact,a fabric so delicate and transparent as to resemble a web of a spider,False
+manor,manor,noun,decaying_grandeur_estates,seed,manor,exact_lemma,03723997-n,noun.artifact,the mansion of a lord or wealthy person,False
+castle in the air,castle in the air,noun,dark_romantic_literature,seed,castle in the air,exact_lemma,05777468-n,noun.cognition,absentminded dreaming while awake,False
+stage whisper,stage whisper,noun,dark_romantic_literature,seed,stage whisper,exact_lemma,07145288-n,noun.communication,a loud whisper that can be overheard; on the stage it is heard by the audience but it supposed to be inaudible to the rest of the cast,False
+black letter,black letter,noun,dark_romantic_literature,seed,black letter,exact_lemma,06839639-n,noun.communication,a heavy typeface in use from 15th to 18th centuries,False
+love affair,love affair,noun,dark_romantic_literature,seed,love affair,exact_lemma,13954469-n,noun.state,a relationship between two lovers,False
+folk ballad,folk ballad,noun,dark_romantic_literature,seed,folk ballad,exact_lemma,07064992-n,noun.communication,a song that is traditionally sung by the common people of a region and forms part of their culture,False
+love story,love story,noun,dark_romantic_literature,seed,love story,exact_lemma,06382890-n,noun.communication,a story dealing with love,False
+air castle,air castle,noun,dark_romantic_literature,seed,air castle,exact_lemma,05777468-n,noun.cognition,absentminded dreaming while awake,False
+pipe dream,pipe dream,noun,dark_romantic_literature,seed,pipe dream,exact_lemma,05640577-n,noun.cognition,a fantastic but vain hope (from fantasies induced by the opium pipe),False
+desperation,desperation,noun,dark_romantic_literature,seed,desperation,exact_lemma,14509858-n,noun.state,a state in which all hope is lost or absent,False
+susurration,susurration,noun,dark_romantic_literature,seed,susurration,exact_lemma,07145049-n,noun.communication,speaking softly without vibration of the vocal cords,False
+melancholy,melancholy,noun,dark_romantic_literature,seed,melancholy,exact_lemma,07548485-n,noun.feeling,a feeling of thoughtful sadness,False
+manuscript,manuscript,noun,dark_romantic_literature,seed,manuscript,exact_lemma,06418622-n,noun.communication,the form of a literary work submitted for publication,False
+confession,confession,noun,dark_romantic_literature,seed,confession,exact_lemma,07230743-n,noun.communication,an admission of misdeeds or faults,False
+testament,testament,noun,dark_romantic_literature,seed,testament,exact_lemma,06661335-n,noun.communication,strong evidence for something,False
+nightmare,nightmare,noun,dark_romantic_literature,seed,nightmare,exact_lemma,05777059-n,noun.cognition,a terrifying or deeply upsetting dream,False
+yearning,yearning,noun,dark_romantic_literature,seed,yearning,exact_lemma,07501768-n,noun.feeling,prolonged unfulfilled desire or need,False
+solitude,solitude,noun,dark_romantic_literature,seed,solitude,exact_lemma,14438476-n,noun.state,a state of social isolation,False
+daydream,daydream,noun,dark_romantic_literature,seed,daydream,exact_lemma,05777468-n,noun.cognition,absentminded dreaming while awake,False
+romance,romance,noun,dark_romantic_literature,seed,romance,exact_lemma,06382890-n,noun.communication,a story dealing with love,False
+epitaph,epitaph,noun,dark_romantic_literature,seed,epitaph,exact_lemma,06418400-n,noun.communication,a summary statement of commemoration for a dead person,False
+journal,journal,noun,dark_romantic_literature,seed,journal,exact_lemma,06609819-n,noun.communication,a periodical dedicated to a particular subject,False
+whisper,whisper,noun,dark_romantic_literature,seed,whisper,exact_lemma,07145049-n,noun.communication,speaking softly without vibration of the vocal cords,False
+madness,madness,noun,dark_romantic_literature,seed,madness,exact_lemma,07532236-n,noun.feeling,a feeling of intense anger,False
+despair,despair,noun,dark_romantic_literature,seed,despair,exact_lemma,07557311-n,noun.feeling,the feeling that everything is wrong and nothing will turn out well,False
+longing,longing,noun,dark_romantic_literature,seed,longing,exact_lemma,07501768-n,noun.feeling,prolonged unfulfilled desire or need,False
+reverie,reverie,noun,dark_romantic_literature,seed,reverie,exact_lemma,05777468-n,noun.cognition,absentminded dreaming while awake,False
+tragedy,tragedy,noun,dark_romantic_literature,seed,tragedy,exact_lemma,07030062-n,noun.communication,drama in which the protagonist is overcome by some superior force or circumstance; excites terror or pity,False
+arcanum,arcanum,noun,dark_romantic_literature,seed,arcanum,exact_lemma,06685698-n,noun.communication,information known only to a special group,False
+constellation,constellation,noun,celestial_nocturnal,seed,constellation,exact_lemma,09275876-n,noun.object,a configuration of stars as seen from the earth,False
+moonlight,moonlight,noun,celestial_nocturnal,seed,moonlight,exact_lemma,11505375-n,noun.phenomenon,the light of the Moon,False
+starlight,starlight,noun,celestial_nocturnal,seed,starlight,exact_lemma,11505586-n,noun.phenomenon,the light of the stars,False
+firmament,firmament,noun,celestial_nocturnal,seed,firmament,exact_lemma,08538450-n,noun.location,the apparent surface of the imaginary sphere on which celestial bodies appear to be projected,False
+afterglow,afterglow,noun,celestial_nocturnal,seed,afterglow,exact_lemma,11538331-n,noun.phenomenon,a glow sometimes seen in the sky after sunset,False
+lightning,lightning,noun,celestial_nocturnal,seed,lightning,exact_lemma,11495679-n,noun.phenomenon,abrupt electric discharge from cloud to cloud or from cloud to earth accompanied by the emission of light,False
+twilight,twilight,noun,celestial_nocturnal,seed,twilight,exact_lemma,11536368-n,noun.phenomenon,the diffused light from the sky when the sun is below the horizon but its rays are refracted by the atmosphere of the earth,False
+gloaming,gloaming,noun,celestial_nocturnal,seed,gloaming,exact_lemma,15194468-n,noun.time,the time of day immediately following sunset,False
+heavens,heavens,noun,celestial_nocturnal,seed,heavens,exact_lemma,08538450-n,noun.location,the apparent surface of the imaginary sphere on which celestial bodies appear to be projected,False
+planet,planet,noun,celestial_nocturnal,seed,planet,exact_lemma,09417539-n,noun.object,any celestial body (other than comets or satellites) that revolves around a star,False
+meteor,meteor,noun,celestial_nocturnal,seed,meteor,exact_lemma,11504390-n,noun.phenomenon,a streak of light in the sky at night that results when a meteoroid hits the earth's atmosphere and air friction causes the meteoroid to melt or vaporize or explode,False
+nebula,nebula,noun,celestial_nocturnal,seed,nebula,exact_lemma,09389837-n,noun.object,an immense cloud of gas (mainly hydrogen) and dust in interstellar space,False
+aurora,aurora,noun,celestial_nocturnal,seed,aurora,exact_lemma,11447355-n,noun.phenomenon,an atmospheric phenomenon consisting of bands of light caused by charged solar particles following the earth's magnetic lines of force,False
+corona,corona,noun,celestial_nocturnal,seed,corona,exact_lemma,11447181-n,noun.phenomenon,the outermost region of the sun's atmosphere; visible as a white halo during a solar eclipse,False
+zodiac,zodiac,noun,celestial_nocturnal,seed,zodiac,exact_lemma,08702926-n,noun.location,a belt-shaped region in the heavens on either side to the ecliptic; divided into 12 constellations or signs for astrological purposes,False
+comet,comet,noun,celestial_nocturnal,seed,comet,exact_lemma,09274313-n,noun.object,(astronomy) a relatively small extraterrestrial body consisting of a frozen mass that travels around the sun in a highly elliptical orbit,False
+night,night,noun,celestial_nocturnal,seed,night,exact_lemma,15194806-n,noun.time,a shortening of nightfall,False
+cloud,cloud,noun,celestial_nocturnal,seed,cloud,exact_lemma,09270316-n,noun.object,a visible mass of water or ice particles suspended at a considerable altitude,False
+storm,storm,noun,celestial_nocturnal,seed,storm,exact_lemma,11482925-n,noun.phenomenon,a violent weather condition with winds 64-72 knots (11 on the Beaufort scale) and precipitation and thunder and lightning,False
+moon,moon,noun,celestial_nocturnal,seed,moon,exact_lemma,09381447-n,noun.object,any object resembling a moon,False
+star,star,noun,celestial_nocturnal,seed,star,exact_lemma,09467687-n,noun.object,any celestial body visible (as a point of light) from the Earth at night,False
+halo,halo,noun,celestial_nocturnal,seed,halo,exact_lemma,11507824-n,noun.phenomenon,a circle of light around the sun or moon,False
+dusk,dusk,noun,celestial_nocturnal,seed,dusk,exact_lemma,15194468-n,noun.time,the time of day immediately following sunset,False
+dawn,dawn,noun,celestial_nocturnal,seed,dawn,exact_lemma,15292774-n,noun.time,an opening time period,False
+mist,mist,noun,celestial_nocturnal,seed,mist,exact_lemma,11503106-n,noun.phenomenon,a thin fog with condensation near the ground,False
+fog,fog,noun,celestial_nocturnal,seed,fog,exact_lemma,11478731-n,noun.phenomenon,droplets of water vapor suspended in the air near the ground,False
+crescent,crescent,noun,celestial_nocturnal,seed,crescent,exact_lemma,13918910-n,noun.shape,any shape resembling the curved shape of the moon in its first or last quarters,False
+whippoorwill,whippoorwill,noun,nocturnal_creatures,seed,whippoorwill,exact_lemma,01838728-n,noun.animal,American nocturnal goatsucker with grey-and-white plumage,False
+nightjar,nightjar,noun,nocturnal_creatures,seed,nightjar,exact_lemma,01837917-n,noun.animal,mainly crepuscular or nocturnal nonpasserine birds with mottled greyish-brown plumage and large eyes; feed on insects,False
+glowworm,glowworm,noun,nocturnal_creatures,seed,glowworm,exact_lemma,02171079-n,noun.animal,the luminous larva or wingless grub-like female of a firefly,False
+hedgehog,hedgehog,noun,nocturnal_creatures,seed,hedgehog,exact_lemma,01896466-n,noun.animal,small nocturnal Old World mammal covered with both hair and protective spines,False
+cricket,cricket,noun,nocturnal_creatures,seed,cricket,exact_lemma,02232196-n,noun.animal,leaping insect; male makes chirping noises by rubbing the forewings together,False
+firefly,firefly,noun,nocturnal_creatures,seed,firefly,exact_lemma,02170897-n,noun.animal,nocturnal beetle common in warm regions having luminescent abdominal organs,False
+jackdaw,jackdaw,noun,nocturnal_creatures,seed,jackdaw,exact_lemma,01582219-n,noun.animal,common black-and-grey Eurasian bird noted for thievery,False
+badger,badger,noun,nocturnal_creatures,seed,badger,exact_lemma,02449997-n,noun.animal,sturdy carnivorous burrowing mammal with strong claws; widely distributed in the Northern Hemisphere,False
+weasel,weasel,noun,nocturnal_creatures,seed,weasel,exact_lemma,02444573-n,noun.animal,small carnivorous mammal with short legs and elongated body and neck,False
+spider,spider,noun,nocturnal_creatures,seed,spider,exact_lemma,01774863-n,noun.animal,"predatory arachnid with eight legs, two poison fangs, two feelers, and usually two silk-spinning organs at the back end of the body; they spin silk to make cocoons for eggs or traps for prey",False
+beetle,beetle,noun,nocturnal_creatures,seed,beetle,exact_lemma,02167116-n,noun.animal,insect having biting mouthparts and front wings modified to form horny covers overlying the membranous rear wings,False
+magpie,magpie,noun,nocturnal_creatures,seed,magpie,exact_lemma,01584861-n,noun.animal,long-tailed black-and-white crow that utters a raucous chattering call,False
+stoat,stoat,noun,nocturnal_creatures,seed,stoat,exact_lemma,02444967-n,noun.animal,the ermine in its brown summer coat with black-tipped tail,False
+snail,snail,noun,nocturnal_creatures,seed,snail,exact_lemma,01947031-n,noun.animal,freshwater or marine or terrestrial gastropod mollusk usually having an external enclosing spiral shell,False
+moth,moth,noun,nocturnal_creatures,seed,moth,exact_lemma,02285853-n,noun.animal,typically crepuscular or nocturnal insect having a stout body and feathery or hairlike antennae,False
+wolf,wolf,noun,nocturnal_creatures,seed,wolf,exact_lemma,02116752-n,noun.animal,any of various predatory carnivorous canine mammals of North America and Eurasia that usually hunt in packs,False
+toad,toad,noun,nocturnal_creatures,seed,toad,exact_lemma,01642406-n,noun.animal,any of various tailless stout-bodied amphibians with long hind limbs for leaping; semiaquatic and terrestrial species,False
+frog,frog,noun,nocturnal_creatures,seed,frog,exact_lemma,01642406-n,noun.animal,any of various tailless stout-bodied amphibians with long hind limbs for leaping; semiaquatic and terrestrial species,False
+slug,slug,noun,nocturnal_creatures,seed,slug,exact_lemma,01948326-n,noun.animal,any of various terrestrial gastropods having an elongated slimy body and no external shell,False
+crow,crow,noun,nocturnal_creatures,seed,crow,exact_lemma,01581669-n,noun.animal,black birds having a raucous call,False
+rook,rook,noun,nocturnal_creatures,seed,rook,exact_lemma,01582051-n,noun.animal,common gregarious Old World bird about the size and color of the American crow,False
+bat,bat,noun,nocturnal_creatures,seed,bat,exact_lemma,02141851-n,noun.animal,nocturnal mouselike mammal with forelimbs modified to form membranous wings and anatomical adaptations for echolocation by which they navigate,False
+owl,owl,noun,nocturnal_creatures,seed,owl,exact_lemma,01623768-n,noun.animal,nocturnal bird of prey with hawk-like beak and claws and large head with front-facing eyes,False
+blessed thistle,blessed thistle,noun,botanical_decay,seed,blessed thistle,exact_lemma,12035994-n,noun.plant,tall Old World biennial thistle with large clasping white-blotched leaves and purple flower heads; naturalized in California and South America,False
+brain mushroom,brain mushroom,noun,botanical_decay,seed,brain mushroom,exact_lemma,13058828-n,noun.plant,a poisonous gyromitra; the surface of the fertile body is smooth at first and becomes progressively undulating and wrinkled (but never truly pitted); color varies from dull yellow to brown,False
+bridal wreath,bridal wreath,noun,botanical_decay,seed,bridal wreath,exact_lemma,12818620-n,noun.plant,Chilean evergreen shrub having delicate spikes of small white flowers,False
+flower petal,flower petal,noun,botanical_decay,seed,flower petal,exact_lemma,11710924-n,noun.plant,part of the perianth that is usually brightly colored,False
+black willow,black willow,noun,botanical_decay,seed,black willow,exact_lemma,12750075-n,noun.plant,North American shrubby willow having dark bark and linear leaves growing close to streams and lakes,False
+toadstool,toadstool,noun,botanical_decay,seed,toadstool,exact_lemma,13021966-n,noun.plant,common name for an inedible or poisonous agaric (contrasting with the edible mushroom),False
+asphodel,asphodel,noun,botanical_decay,seed,asphodel,exact_lemma,12462463-n,noun.plant,any of various chiefly Mediterranean plants of the genera Asphodeline and Asphodelus having linear leaves and racemes of white or pink or yellow flowers,False
+mushroom,mushroom,noun,botanical_decay,seed,mushroom,exact_lemma,13021801-n,noun.plant,common name for an edible agaric (contrasting with the inedible toadstool),False
+rosebush,rosebush,noun,botanical_decay,seed,rosebush,exact_lemma,12640957-n,noun.plant,any of many shrubs of the genus Rosa that bear roses,False
+thistle,thistle,noun,botanical_decay,seed,thistle,exact_lemma,11964665-n,noun.plant,any of numerous plants of the family Compositae and especially of the genera Carduus and Cirsium and Onopordum having prickly-edged leaves,False
+seedpod,seedpod,noun,botanical_decay,seed,seedpod,exact_lemma,13159832-n,noun.plant,a several-seeded dehiscent fruit as e.g. of a leguminous plant,False
+garland,garland,noun,botanical_decay,seed,garland,exact_lemma,04613372-n,noun.artifact,flower arrangement consisting of a circular band of foliage or flowers for ornamental purposes,False
+bouquet,bouquet,noun,botanical_decay,seed,bouquet,exact_lemma,02882329-n,noun.artifact,an arrangement of flowers that is usually given as a present,False
+corsage,corsage,noun,botanical_decay,seed,corsage,exact_lemma,02882329-n,noun.artifact,an arrangement of flowers that is usually given as a present,False
+foliage,foliage,noun,botanical_decay,seed,foliage,exact_lemma,13173519-n,noun.plant,the main organ of photosynthesis and transpiration in higher plants,False
+leafage,leafage,noun,botanical_decay,seed,leafage,exact_lemma,13173519-n,noun.plant,the main organ of photosynthesis and transpiration in higher plants,False
+nosegay,nosegay,noun,botanical_decay,seed,nosegay,exact_lemma,02882329-n,noun.artifact,an arrangement of flowers that is usually given as a present,False
+prickle,prickle,noun,botanical_decay,seed,prickle,exact_lemma,13110391-n,noun.plant,a small sharp-pointed tip resembling a spike on a stem or leaf,False
+violet,violet,noun,botanical_decay,seed,violet,exact_lemma,12408356-n,noun.plant,any of numerous low-growing violas with small flowers,False
+willow,willow,noun,botanical_decay,seed,willow,exact_lemma,12745702-n,noun.plant,any of numerous deciduous trees and shrubs of the genus Salix,False
+nettle,nettle,noun,botanical_decay,seed,nettle,exact_lemma,12412587-n,noun.plant,any of numerous plants having stinging hairs that cause skin irritation on contact (especially of the genus Urtica or family Urticaceae),False
+mildew,mildew,noun,botanical_decay,seed,mildew,exact_lemma,13098055-n,noun.plant,a fungus that produces a superficial (usually white) growth on organic matter,False
+wreath,wreath,noun,botanical_decay,seed,wreath,exact_lemma,04613372-n,noun.artifact,flower arrangement consisting of a circular band of foliage or flowers for ornamental purposes,False
+thorn,thorn,noun,botanical_decay,seed,thorn,exact_lemma,13110391-n,noun.plant,a small sharp-pointed tip resembling a spike on a stem or leaf,False
+mould,mould,noun,botanical_decay,seed,mould,exact_lemma,13097793-n,noun.plant,a fungus that produces a superficial growth on various kinds of damp or decaying organic matter,False
+frock coat,frock coat,noun,antique_textiles_garments,seed,frock coat,exact_lemma,03403143-n,noun.artifact,a man's coat having knee-length skirts front and back; worn in the 19th century,False
+embroidery,embroidery,noun,antique_textiles_garments,seed,embroidery,exact_lemma,03287844-n,noun.artifact,decorative needlework,False
+needlework,needlework,noun,antique_textiles_garments,seed,needlework,exact_lemma,03822389-n,noun.artifact,a creation created or assembled by needle and thread,False
+waistcoat,waistcoat,noun,antique_textiles_garments,seed,waistcoat,exact_lemma,04539168-n,noun.artifact,a man's sleeveless garment worn underneath a coat,False
+cashmere,cashmere,noun,antique_textiles_garments,seed,cashmere,exact_lemma,02980789-n,noun.artifact,a soft fabric made from the wool of the Cashmere goat,False
+brocade,brocade,noun,antique_textiles_garments,seed,brocade,exact_lemma,02908128-n,noun.artifact,thick heavy expensive material with a raised pattern,False
+taffeta,taffeta,noun,antique_textiles_garments,seed,taffeta,exact_lemma,04390926-n,noun.artifact,a crisp smooth lustrous fabric,False
+chiffon,chiffon,noun,antique_textiles_garments,seed,chiffon,exact_lemma,03020522-n,noun.artifact,a sheer fabric of silk or rayon,False
+organza,organza,noun,antique_textiles_garments,seed,organza,exact_lemma,03860734-n,noun.artifact,a fabric made of silk or a silklike fabric that resembles organdy,False
+velvet,velvet,noun,antique_textiles_garments,seed,velvet,exact_lemma,04532333-n,noun.artifact,a silky densely piled fabric with a plain back,False
+damask,damask,noun,antique_textiles_garments,seed,damask,exact_lemma,03165406-n,noun.artifact,a fabric of linen or cotton or silk or wool with a reversible pattern woven into it,False
+muslin,muslin,noun,antique_textiles_garments,seed,muslin,exact_lemma,03807933-n,noun.artifact,plain-woven cotton fabric,False
+bonnet,bonnet,noun,antique_textiles_garments,seed,bonnet,exact_lemma,03536090-n,noun.artifact,protective covering consisting of a metal part that covers the engine,False
+corset,corset,noun,antique_textiles_garments,seed,corset,exact_lemma,03117520-n,noun.artifact,a woman's close-fitting foundation garment,False
+bodice,bodice,noun,antique_textiles_garments,seed,bodice,exact_lemma,02864727-n,noun.artifact,part of a dress above the waist,False
+ribbon,ribbon,noun,antique_textiles_garments,seed,ribbon,exact_lemma,04095170-n,noun.artifact,a long strip of inked material for making characters on paper with a typewriter,False
+fringe,fringe,noun,antique_textiles_garments,seed,fringe,exact_lemma,03402598-n,noun.artifact,an ornamental border consisting of short lengths of hanging threads or tassels,False
+tassel,tassel,noun,antique_textiles_garments,seed,tassel,exact_lemma,04402336-n,noun.artifact,adornment consisting of a bunch of cords fastened at one end,False
+crepe,crepe,noun,antique_textiles_garments,seed,crepe,exact_lemma,03135214-n,noun.artifact,a soft thin light fabric with a crinkled surface,False
+crape,crape,noun,antique_textiles_garments,seed,crape,exact_lemma,03135214-n,noun.artifact,a soft thin light fabric with a crinkled surface,False
+satin,satin,noun,antique_textiles_garments,seed,satin,exact_lemma,04145344-n,noun.artifact,a smooth fabric of silk or rayon; has a glossy face and a dull back,False
+linen,linen,noun,antique_textiles_garments,seed,linen,exact_lemma,03677678-n,noun.artifact,white goods or clothing made with linen cloth,False
+glove,glove,noun,antique_textiles_garments,seed,glove,exact_lemma,03446036-n,noun.artifact,handwear: covers the hand and wrist,False
+cloak,cloak,noun,antique_textiles_garments,seed,cloak,exact_lemma,03049683-n,noun.artifact,anything that covers or conceals,False
+shawl,shawl,noun,antique_textiles_garments,seed,shawl,exact_lemma,04193498-n,noun.artifact,cloak consisting of an oblong piece of cloth used to cover the head and shoulders,False
+lace,lace,noun,antique_textiles_garments,seed,lace,exact_lemma,03636736-n,noun.artifact,a cord that is drawn through eyelets or around hooks in order to draw together two edges (as of a shoe or garment),False
+silk,silk,noun,antique_textiles_garments,seed,silk,exact_lemma,04226491-n,noun.artifact,a fabric made from the fine threads produced by certain insect larvae,False
+wool,wool,noun,antique_textiles_garments,seed,wool,exact_lemma,04606562-n,noun.artifact,a fabric made from the hair of sheep,False
+veil,veil,noun,antique_textiles_garments,seed,veil,exact_lemma,03554110-n,noun.artifact,a vestment worn by a priest at High Mass in the Roman Catholic Church; a silk shawl,False
+trim,trim,noun,antique_textiles_garments,seed,trim,exact_lemma,04491416-n,noun.artifact,a decoration or adornment typically on the edge of a garment,False
+fur,fur,noun,antique_textiles_garments,seed,fur,exact_lemma,14788240-n,noun.substance,the dressed hairy coat of a mammal,False
+stereoscopic photograph,stereoscopic photograph,noun,relics_mementos,seed,stereoscopic photograph,exact_lemma,04323413-n,noun.artifact,two photographs taken from slightly different angles that appear three-dimensional when viewed together,False
+pectoral medallion,pectoral medallion,noun,relics_mementos,seed,pectoral medallion,exact_lemma,03909368-n,noun.artifact,an adornment worn on the chest or breast,False
+photograph album,photograph album,noun,relics_mementos,seed,photograph album,exact_lemma,03932299-n,noun.artifact,an album for photographs,False
+stock photograph,stock photograph,noun,relics_mementos,seed,stock photograph,exact_lemma,03932172-n,noun.artifact,an existing photograph licensed for a specific use,False
+engagement ring,engagement ring,noun,relics_mementos,seed,engagement ring,exact_lemma,03292538-n,noun.artifact,a ring given and worn as a sign of betrothal,False
+wedding ring,wedding ring,noun,relics_mementos,seed,wedding ring,exact_lemma,04576624-n,noun.artifact,a ring (usually plain gold) given to the bride (and sometimes one is also given to the groom) at the wedding,False
+wedding band,wedding band,noun,relics_mementos,seed,wedding band,exact_lemma,04576624-n,noun.artifact,a ring (usually plain gold) given to the bride (and sometimes one is also given to the groom) at the wedding,False
+signet ring,signet ring,noun,relics_mementos,seed,signet ring,exact_lemma,04225338-n,noun.artifact,a ring bearing a signet,False
+seal ring,seal ring,noun,relics_mementos,seed,seal ring,exact_lemma,04225338-n,noun.artifact,a ring bearing a signet,False
+love letter,love letter,noun,relics_mementos,seed,love letter,exact_lemma,06639125-n,noun.communication,a personal letter to a loved one expressing affection,False
+billet doux,billet doux,noun,relics_mementos,seed,billet doux,exact_lemma,06639125-n,noun.communication,a personal letter to a loved one expressing affection,False
+dead letter,dead letter,noun,relics_mementos,seed,dead letter,exact_lemma,06639250-n,noun.communication,mail that can neither be delivered nor returned,False
+air letter,air letter,noun,relics_mementos,seed,air letter,exact_lemma,06638567-n,noun.communication,a letter sent by air mail,False
+fan letter,fan letter,noun,relics_mementos,seed,fan letter,exact_lemma,06637724-n,noun.communication,a letter that is a piece of fan mail,False
+handkerchief,handkerchief,noun,relics_mementos,seed,handkerchief,exact_lemma,03490877-n,noun.artifact,a square piece of cloth used for wiping the eyes or nose or as a costume accessory,False
+illumination,illumination,noun,relics_mementos,seed,illumination,exact_lemma,03774932-n,noun.artifact,painting or drawing included in a book (especially in illuminated medieval manuscripts),False
+photograph,photograph,noun,relics_mementos,seed,photograph,exact_lemma,03931348-n,noun.artifact,a representation of a person or scene in the form of a print or transparent slide or in digital format,False
+silhouette,silhouette,noun,relics_mementos,seed,silhouette,exact_lemma,04226344-n,noun.artifact,a drawing of the outline of an object; filled in with some uniform color,False
+miniature,miniature,noun,relics_mementos,seed,miniature,exact_lemma,03774932-n,noun.artifact,painting or drawing included in a book (especially in illuminated medieval manuscripts),False
+scrapbook,scrapbook,noun,relics_mementos,seed,scrapbook,exact_lemma,04157925-n,noun.artifact,an album into which clippings or notes or pictures can be pasted,False
+breastpin,breastpin,noun,relics_mementos,seed,breastpin,exact_lemma,02909763-n,noun.artifact,a decorative pin worn by women,False
+souvenir,souvenir,noun,relics_mementos,seed,souvenir,exact_lemma,03615483-n,noun.artifact,something of sentimental value,False
+trinket,trinket,noun,relics_mementos,seed,trinket,exact_lemma,02790458-n,noun.artifact,cheap showy jewelry or ornament on clothing,False
+picture,picture,noun,relics_mementos,seed,picture,exact_lemma,03937282-n,noun.artifact,a visual representation (of an object or scene or person or abstraction) produced on a surface,False
+locket,locket,noun,relics_mementos,seed,locket,exact_lemma,03689321-n,noun.artifact,a small ornamental case; usually contains a picture or a lock of hair and is worn on a necklace,False
+brooch,brooch,noun,relics_mementos,seed,brooch,exact_lemma,02909763-n,noun.artifact,a decorative pin worn by women,False
+bangle,bangle,noun,relics_mementos,seed,bangle,exact_lemma,02891211-n,noun.artifact,jewelry worn around the wrist for decoration,False
+courtly love,courtly love,noun,grief_longing_remembrance,seed,courtly love,exact_lemma,05676425-n,noun.cognition,(Middle Ages) a highly conventionalized code of conduct for lovers,False
+sorrowfulness,sorrowfulness,noun,grief_longing_remembrance,seed,sorrowfulness,exact_lemma,07550597-n,noun.feeling,a state of gloomy sorrow,False
+recollection,recollection,noun,grief_longing_remembrance,seed,recollection,exact_lemma,05769915-n,noun.cognition,the ability to recall past occurrences,False
+homesickness,homesickness,noun,grief_longing_remembrance,seed,homesickness,exact_lemma,07502734-n,noun.feeling,a longing to return home,False
+leave-taking,leave-taking,noun,grief_longing_remembrance,seed,leave-taking,exact_lemma,00053917-n,noun.act,the act of departing politely,False
+mercifulness,mercifulness,noun,grief_longing_remembrance,seed,mercifulness,exact_lemma,07570065-n,noun.feeling,the feeling that motivates compassion,False
+reminiscence,reminiscence,noun,grief_longing_remembrance,seed,reminiscence,exact_lemma,05769556-n,noun.cognition,the process of remembering (especially the process of recovering information by mental effort),False
+remembrance,remembrance,noun,grief_longing_remembrance,seed,remembrance,exact_lemma,05769915-n,noun.cognition,the ability to recall past occurrences,False
+forlornness,forlornness,noun,grief_longing_remembrance,seed,forlornness,exact_lemma,07549496-n,noun.feeling,sadness resulting from being forsaken or abandoned,False
+suspiration,suspiration,noun,grief_longing_remembrance,seed,suspiration,exact_lemma,07144310-n,noun.communication,an utterance made by exhaling audibly,False
+remembering,remembering,noun,grief_longing_remembrance,seed,remembering,exact_lemma,05768199-n,noun.cognition,the cognitive processes whereby past experience is remembered,False
+loneliness,loneliness,noun,grief_longing_remembrance,seed,loneliness,exact_lemma,14438567-n,noun.state,the state of being alone in solitary isolation,False
+compassion,compassion,noun,grief_longing_remembrance,seed,compassion,exact_lemma,07569189-n,noun.feeling,a deep awareness of and sympathy for another's suffering,False
+desolation,desolation,noun,grief_longing_remembrance,seed,desolation,exact_lemma,07549496-n,noun.feeling,sadness resulting from being forsaken or abandoned,False
+heartbreak,heartbreak,noun,grief_longing_remembrance,seed,heartbreak,exact_lemma,07550398-n,noun.feeling,intense sorrow caused by loss of a loved one (especially by death),False
+ruefulness,ruefulness,noun,grief_longing_remembrance,seed,ruefulness,exact_lemma,07551058-n,noun.feeling,sadness associated with some wrong done or some disappointment,False
+nostalgia,nostalgia,noun,grief_longing_remembrance,seed,nostalgia,exact_lemma,07502515-n,noun.feeling,longing for something past,False
+heartache,heartache,noun,grief_longing_remembrance,seed,heartache,exact_lemma,07550398-n,noun.feeling,intense sorrow caused by loss of a loved one (especially by death),False
+anamnesis,anamnesis,noun,grief_longing_remembrance,seed,anamnesis,exact_lemma,05769915-n,noun.cognition,the ability to recall past occurrences,False
+farewell,farewell,noun,grief_longing_remembrance,seed,farewell,exact_lemma,06641899-n,noun.communication,an acknowledgment or expression of goodwill at parting,False
+devotion,devotion,noun,grief_longing_remembrance,seed,devotion,exact_lemma,07559879-n,noun.feeling,feelings of ardent love,False
+absence,absence,noun,grief_longing_remembrance,seed,absence,exact_lemma,14111894-n,noun.state,"the occurrence of an abrupt, transient loss or impairment of consciousness (which is not subsequently remembered), sometimes with light twitching, fluttering eyelids, etc.; common in petit mal epilepsy",False
+parting,parting,noun,grief_longing_remembrance,seed,parting,exact_lemma,00053917-n,noun.act,the act of departing politely,False
+goodbye,goodbye,noun,grief_longing_remembrance,seed,goodbye,exact_lemma,06642117-n,noun.communication,a farewell remark,False
+weeping,weeping,noun,grief_longing_remembrance,seed,weeping,exact_lemma,00869874-n,noun.act,the process of shedding tears (usually accompanied by sobs or other inarticulate sounds),False
+silence,silence,noun,grief_longing_remembrance,seed,silence,exact_lemma,13948583-n,noun.state,the state of being silent (as when no one is speaking),False
+promise,promise,noun,grief_longing_remembrance,seed,promise,exact_lemma,05959600-n,noun.cognition,grounds for feeling hopeful about the future,False
+sobbing,sobbing,noun,grief_longing_remembrance,seed,sobbing,exact_lemma,00870347-n,noun.act,convulsive gasp made while weeping,False
+passion,passion,noun,grief_longing_remembrance,seed,passion,exact_lemma,07503928-n,noun.feeling,a feeling of strong sexual desire,False
+sorrow,sorrow,noun,grief_longing_remembrance,seed,sorrow,exact_lemma,07549818-n,noun.feeling,an emotion of great sadness associated with loss or bereavement,False
+old age,old age,noun,time_age_decay,seed,old age,exact_lemma,15178747-n,noun.time,a late time of life,False
+anniversary,anniversary,noun,time_age_decay,seed,anniversary,exact_lemma,15274610-n,noun.time,the date on which an event occurred in some previous year (or the celebration of it),False
+hourglass,hourglass,noun,time_age_decay,seed,hourglass,exact_lemma,03549323-n,noun.artifact,a sandglass that runs for sixty minutes,False
+childhood,childhood,noun,time_age_decay,seed,childhood,exact_lemma,15172057-n,noun.time,the time of person's life when they are a child,False
+verdigris,verdigris,noun,time_age_decay,seed,verdigris,exact_lemma,04535374-n,noun.artifact,a green patina that forms on copper or brass or bronze that has been exposed to the air or water for long periods of time,False
+remainder,remainder,noun,time_age_decay,seed,remainder,exact_lemma,03291294-n,noun.artifact,a piece of cloth that is left over after the rest has been used or sold,False
+calendar,calendar,noun,time_age_decay,seed,calendar,exact_lemma,15198526-n,noun.time,a system of timekeeping that defines the beginning and length and divisions of the year,False
+birthday,birthday,noun,time_age_decay,seed,birthday,exact_lemma,15274989-n,noun.time,an anniversary of the day on which a person was born (or the celebration of it),False
+sundial,sundial,noun,time_age_decay,seed,sundial,exact_lemma,04362416-n,noun.artifact,timepiece that indicates the daylight hours by the shadow that the gnomon casts on a calibrated dial,False
+century,century,noun,time_age_decay,seed,century,exact_lemma,15230328-n,noun.time,a period of 100 years,False
+remnant,remnant,noun,time_age_decay,seed,remnant,exact_lemma,03291294-n,noun.artifact,a piece of cloth that is left over after the rest has been used or sold,False
+memory,memory,noun,time_age_decay,seed,memory,exact_lemma,03749767-n,noun.artifact,an electronic memory device,False
+patina,patina,noun,time_age_decay,seed,patina,exact_lemma,03905309-n,noun.artifact,a fine coating of oxide (produced by oxidation over a long period of time) on the surface of a metal (particularly copper),False
+clock,clock,noun,time_age_decay,seed,clock,exact_lemma,03050242-n,noun.artifact,a timepiece that shows the time of day,False
+watch,watch,noun,time_age_decay,seed,watch,exact_lemma,15317579-n,noun.time,a period of time (4 or 2 hours) during which some of a ship's crew are on duty,False
+youth,youth,noun,time_age_decay,seed,youth,exact_lemma,15172673-n,noun.time,the time of life between childhood and maturity,False
+trace,trace,noun,time_age_decay,seed,trace,exact_lemma,04470508-n,noun.artifact,a drawing created by superimposing a semitransparent sheet of paper on the original image and copying on it the lines of the original image,False
+dust,dust,noun,time_age_decay,seed,dust,exact_lemma,14882048-n,noun.substance,the remains of something that has been destroyed or broken up,False
+tarnish,tarnish,noun,time_age_decay,seed,tarnish,exact_lemma,04703311-n,noun.attribute,discoloration of metal surface caused by oxidation,False
+erosion,erosion,noun,time_age_decay,seed,erosion,exact_lemma,14542526-n,noun.state,condition in which the earth's surface is worn away by the action of water and wind,False
+decay,decay,noun,time_age_decay,seed,decay,exact_lemma,14584204-n,noun.state,an inferior state resulting from the process of decaying,False
+rust,rust,noun,time_age_decay,seed,rust,exact_lemma,14301157-n,noun.state,a plant disease that produces a reddish-brown discoloration of leaves and stems; caused by various rust fungi,False
+ruin,ruin,noun,time_age_decay,seed,ruin,exact_lemma,14585916-n,noun.state,an irrecoverable state of devastation and destruction,False
+minute,minute,noun,time_age_decay,seed,minute,exact_lemma,15259561-n,noun.time,a unit of time equal to 60 seconds or 1/60th of an hour,False
+second,second,noun,time_age_decay,seed,second,exact_lemma,15259923-n,noun.time,1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites,False
+future,future,noun,time_age_decay,seed,future,exact_lemma,15146567-n,noun.time,the time yet to come,False
+abandoned infant,abandoned infant,noun,tenderness_vulnerability,seed,abandoned infant,exact_lemma,10127652-n,noun.person,a child who has been abandoned and whose parents are unknown,False
+day nursery,day nursery,noun,tenderness_vulnerability,seed,day nursery,exact_lemma,03170132-n,noun.artifact,a nursery for the supervision of preschool children while the parents work,False
+hope chest,hope chest,noun,tenderness_vulnerability,seed,hope chest,exact_lemma,03540204-n,noun.artifact,chest for storage of clothing (trousseau) and household goods in anticipation of marriage,False
+eternal rest,eternal rest,noun,tenderness_vulnerability,seed,eternal rest,exact_lemma,13986101-n,noun.state,euphemisms for death (based on an analogy between lying in a bed and in a tomb),False
+heartbeat,heartbeat,noun,tenderness_vulnerability,seed,heartbeat,exact_lemma,15271921-n,noun.time,a very short time (as the time it takes the eye to blink or the heart to beat),False
+comforter,comforter,noun,tenderness_vulnerability,seed,comforter,exact_lemma,03079772-n,noun.artifact,device used for an infant to suck or bite on,False
+youngster,youngster,noun,tenderness_vulnerability,seed,youngster,exact_lemma,09937051-n,noun.person,a young person of either sex,False
+nestling,nestling,noun,tenderness_vulnerability,seed,nestling,exact_lemma,09937051-n,noun.person,a young person of either sex,False
+nursery,nursery,noun,tenderness_vulnerability,seed,nursery,exact_lemma,03841582-n,noun.artifact,a child's room for a baby,False
+infant,infant,noun,tenderness_vulnerability,seed,infant,exact_lemma,09846929-n,noun.person,a very young child (birth to 1 year) who has not yet begun to walk or talk,False
+orphan,orphan,noun,tenderness_vulnerability,seed,orphan,exact_lemma,10404091-n,noun.person,a child who has lost both parents,False
+cradle,cradle,noun,tenderness_vulnerability,seed,cradle,exact_lemma,04105889-n,noun.artifact,a trough that can be rocked back and forth; used by gold miners to shake auriferous earth in water in order to separate the gold,False
+rocker,rocker,noun,tenderness_vulnerability,seed,rocker,exact_lemma,10555578-n,noun.person,an attendant who rocks a child in a cradle,False
+child,child,noun,tenderness_vulnerability,seed,child,exact_lemma,09938220-n,noun.person,a member of a clan or tribe,False
+dolly,dolly,noun,tenderness_vulnerability,seed,dolly,exact_lemma,03223838-n,noun.artifact,a small replica of a person; used as a toy,False
+quilt,quilt,noun,tenderness_vulnerability,seed,quilt,exact_lemma,04040471-n,noun.artifact,bedding made of two layers of cloth filled with stuffing and stitched together,False
+doll,doll,noun,tenderness_vulnerability,seed,doll,exact_lemma,03223838-n,noun.artifact,a small replica of a person; used as a toy,False
+tear,tear,noun,tenderness_vulnerability,seed,tear,exact_lemma,05412667-n,noun.body,a drop of the clear salty saline solution secreted by the lacrimal glands,False
+babe,babe,noun,tenderness_vulnerability,seed,babe,exact_lemma,09846929-n,noun.person,a very young child (birth to 1 year) who has not yet begun to walk or talk,False
+toy,toy,noun,tenderness_vulnerability,seed,toy,exact_lemma,04469337-n,noun.artifact,a nonfunctional replica of something else (frequently used as a modifier),False
+vulnerability,vulnerability,noun,tenderness_vulnerability,seed,vulnerability,exact_lemma,14567533-n,noun.state,the state of being vulnerable or exposed,False
+innocence,innocence,noun,tenderness_vulnerability,seed,innocence,exact_lemma,14013112-n,noun.state,a state or condition of being innocent of a specific crime or offense,False
+lullaby,lullaby,noun,tenderness_vulnerability,seed,lullaby,exact_lemma,00547775-n,noun.act,the act of singing a quiet song to lull a child to sleep,False
+embrace,embrace,noun,tenderness_vulnerability,seed,embrace,exact_lemma,14450812-n,noun.state,the state of taking in or encircling,False
+frailty,frailty,noun,tenderness_vulnerability,seed,frailty,exact_lemma,14571235-n,noun.state,the state of being weak in health or body (especially from old age),False
+comfort,comfort,noun,tenderness_vulnerability,seed,comfort,exact_lemma,07507656-n,noun.feeling,a feeling of freedom from worry or disappointment,False
+breath,breath,noun,tenderness_vulnerability,seed,breath,exact_lemma,00836693-n,noun.act,the process of taking in and expelling air during breathing,False
+sleep,sleep,noun,tenderness_vulnerability,seed,sleep,exact_lemma,14049464-n,noun.state,a torpid state resembling deep sleep,False
+smile,smile,noun,tenderness_vulnerability,seed,smile,exact_lemma,06891121-n,noun.communication,a facial expression characterized by turning up the corners of the mouth; usually shows pleasure or amusement,False
+mercy,mercy,noun,tenderness_vulnerability,seed,mercy,exact_lemma,07570065-n,noun.feeling,the feeling that motivates compassion,False
+gold leaf,gold leaf,noun,materials_light_weather,seed,gold leaf,exact_lemma,03449771-n,noun.artifact,a very thin form of gold foil,False
+candlelight,candlelight,noun,materials_light_weather,seed,candlelight,exact_lemma,11453549-n,noun.phenomenon,the light provided by a burning candle,False
+alabaster,alabaster,noun,materials_light_weather,seed,alabaster,exact_lemma,14689648-n,noun.substance,a hard compact kind of calcite,False
+porcelain,porcelain,noun,materials_light_weather,seed,porcelain,exact_lemma,03990592-n,noun.artifact,ceramic ware made of a more or less translucent ceramic,False
+charcoal,charcoal,noun,materials_light_weather,seed,charcoal,exact_lemma,14709457-n,noun.substance,a carbonaceous material obtained by heating wood or other organic matter in the absence of air,False
+granite,granite,noun,materials_light_weather,seed,granite,exact_lemma,14914437-n,noun.substance,plutonic igneous rock having visibly crystalline texture; generally composed of feldspar and mica and quartz,False
+crystal,crystal,noun,materials_light_weather,seed,crystal,exact_lemma,14903901-n,noun.substance,colorless glass made of almost pure silica,False
+sunbeam,sunbeam,noun,materials_light_weather,seed,sunbeam,exact_lemma,11505982-n,noun.phenomenon,a ray of sunlight,False
+silver,silver,noun,materials_light_weather,seed,silver,exact_lemma,04227590-n,noun.artifact,a trophy made of silver (or having the appearance of silver) that is usually awarded for winning second place in a competition,False
+bronze,bronze,noun,materials_light_weather,seed,bronze,exact_lemma,14741436-n,noun.substance,an alloy of copper and tin and sometimes other elements; also any copper-base alloy containing other elements in place of tin,False
+copper,copper,noun,materials_light_weather,seed,copper,exact_lemma,14659900-n,noun.substance,a ductile malleable reddish-brown corrosion-resistant diamagnetic metallic element; occurs in various minerals but is the only metal that occurs abundantly in large masses; used as an electrical and thermal conductor,False
+marble,marble,noun,materials_light_weather,seed,marble,exact_lemma,14971945-n,noun.substance,a hard crystalline metamorphic rock that takes a high polish; used for sculpture and as building material,False
+ivory,ivory,noun,materials_light_weather,seed,ivory,exact_lemma,14781726-n,noun.substance,a hard smooth ivory colored dentine that makes up most of the tusks of elephants and walruses,False
+brass,brass,noun,materials_light_weather,seed,brass,exact_lemma,14741158-n,noun.substance,an alloy of copper and zinc,False
+slate,slate,noun,materials_light_weather,seed,slate,exact_lemma,04241776-n,noun.artifact,(formerly) a writing tablet made of slate,False
+china,china,noun,materials_light_weather,seed,china,exact_lemma,03021863-n,noun.artifact,high quality porcelain originally made only in China,False
+glass,glass,noun,materials_light_weather,seed,glass,exact_lemma,03759824-n,noun.artifact,an amphetamine derivative (trade name Methedrine) used in the form of a crystalline hydrochloride; used as a stimulant to the nervous system and as an appetite suppressant,False
+paper,paper,noun,materials_light_weather,seed,paper,exact_lemma,14998823-n,noun.substance,a material made of cellulose pulp derived mainly from wood or rags or certain grasses,False
+smoke,smoke,noun,materials_light_weather,seed,smoke,exact_lemma,04110585-n,noun.artifact,tobacco leaves that have been made into a cylinder,False
+gilt,gilt,noun,materials_light_weather,seed,gilt,exact_lemma,03442340-n,noun.artifact,a coating of gold or of something that looks like gold,False
+lead,lead,noun,materials_light_weather,seed,lead,exact_lemma,14667645-n,noun.substance,a soft heavy toxic malleable metallic element; bluish white when freshly cut but tarnishes readily to dull grey,False
+iron,iron,noun,materials_light_weather,seed,iron,exact_lemma,14666595-n,noun.substance,a heavy ductile magnetic metallic element; is silver-white in pure form but readily rusts; used in construction and tools and armament; plays a role in the transport of oxygen by the blood,False
+soot,soot,noun,materials_light_weather,seed,soot,exact_lemma,14817703-n,noun.substance,a black colloidal substance consisting wholly or principally of amorphous carbon and used to make pigments and ink,False
+snow,snow,noun,materials_light_weather,seed,snow,exact_lemma,15068330-n,noun.substance,a layer of snowflakes (white crystals of frozen water) covering the ground,False
+disembodied spirit,disembodied spirit,noun,spiritual_uncertainty,seed,disembodied spirit,exact_lemma,09568453-n,noun.person,any incorporeal supernatural being that can become visible (or audible) to human beings,False
+familiar spirit,familiar spirit,noun,spiritual_uncertainty,seed,familiar spirit,exact_lemma,09568300-n,noun.person,a spirit (usually in animal form) that acts as an assistant to a witch or wizard,False
+guardian spirit,guardian spirit,noun,spiritual_uncertainty,seed,guardian spirit,exact_lemma,09563166-n,noun.person,an angel believed to have special affection for a particular individual,False
+evil spirit,evil spirit,noun,spiritual_uncertainty,seed,evil spirit,exact_lemma,09565030-n,noun.person,a spirit tending to cause harm,False
+free spirit,free spirit,noun,spiritual_uncertainty,seed,free spirit,exact_lemma,10129431-n,noun.person,someone acting freely or even irresponsibly,False
+good spirit,good spirit,noun,spiritual_uncertainty,seed,good spirit,exact_lemma,09565826-n,noun.person,a benevolent spirit,False
+dead soul,dead soul,noun,spiritual_uncertainty,seed,dead soul,exact_lemma,10014481-n,noun.person,someone who is no longer alive,False
+divine revelation,divine revelation,noun,spiritual_uncertainty,seed,divine revelation,exact_lemma,07227892-n,noun.communication,communication of knowledge to man by a divine or supernatural agency,False
+eternal damnation,eternal damnation,noun,spiritual_uncertainty,seed,eternal damnation,exact_lemma,14482041-n,noun.state,the state of being condemned to eternal punishment in Hell,False
+remission of sin,remission of sin,noun,spiritual_uncertainty,seed,remission of sin,exact_lemma,00095060-n,noun.act,the act of absolving or remitting; formal redemption as pronounced by a priest in the sacrament of penance,False
+nether region,nether region,noun,spiritual_uncertainty,seed,nether region,exact_lemma,05637465-n,noun.cognition,(Christianity) the abode of Satan and the forces of evil; where sinners suffer eternal punishment,False
+supplicant,supplicant,noun,spiritual_uncertainty,seed,supplicant,exact_lemma,10483618-n,noun.person,someone who prays to God,False
+afterlife,afterlife,noun,spiritual_uncertainty,seed,afterlife,exact_lemma,15168824-n,noun.time,life after death,False
+resurrection,resurrection,noun,spiritual_uncertainty,seed,resurrection,exact_lemma,01049983-n,noun.act,a revival from inactivity and disuse,False
+renunciation,renunciation,noun,spiritual_uncertainty,seed,renunciation,exact_lemma,14436815-n,noun.state,the state of having rejected your religious beliefs for your political party or a cause (often in favor of opposing beliefs or causes),False
+supplication,supplication,noun,spiritual_uncertainty,seed,supplication,exact_lemma,01044000-n,noun.act,the act of communicating with a deity (especially as a petition or in adoration or contrition or thanksgiving),False
+forgiveness,forgiveness,noun,spiritual_uncertainty,seed,forgiveness,exact_lemma,01229679-n,noun.act,the act of excusing a mistake or offense,False
+incertitude,incertitude,noun,spiritual_uncertainty,seed,incertitude,exact_lemma,05706212-n,noun.cognition,the state of being unsure of something,False
+netherworld,netherworld,noun,spiritual_uncertainty,seed,netherworld,exact_lemma,05637164-n,noun.cognition,(religion) the world of the dead,False
+absolution,absolution,noun,spiritual_uncertainty,seed,absolution,exact_lemma,14597894-n,noun.state,the condition of being formally forgiven by a priest in the sacrament of penance,False
+revelation,revelation,noun,spiritual_uncertainty,seed,revelation,exact_lemma,05816110-n,noun.cognition,an enlightening or astonishing disclosure,False
+redemption,redemption,noun,spiritual_uncertainty,seed,redemption,exact_lemma,00094821-n,noun.act,(theology) the act of delivering from sin or saving from evil,False
+repentance,repentance,noun,spiritual_uncertainty,seed,repentance,exact_lemma,07552258-n,noun.feeling,remorse for your past conduct,False
+heterodoxy,heterodoxy,noun,spiritual_uncertainty,seed,heterodoxy,exact_lemma,06222157-n,noun.cognition,any opinions or doctrines at variance with the official or orthodox position,False
+salvation,salvation,noun,spiritual_uncertainty,seed,salvation,exact_lemma,14562767-n,noun.state,the state of being saved or preserved from harm,False
+damnation,damnation,noun,spiritual_uncertainty,seed,damnation,exact_lemma,14482041-n,noun.state,the state of being condemned to eternal punishment in Hell,False
+purgatory,purgatory,noun,spiritual_uncertainty,seed,purgatory,exact_lemma,05639232-n,noun.cognition,(theology) in Roman Catholic theology the place where those who have died in a state of grace undergo limited torment to expiate their sins,False
+penitence,penitence,noun,spiritual_uncertainty,seed,penitence,exact_lemma,07552258-n,noun.feeling,remorse for your past conduct,False
+disbelief,disbelief,noun,spiritual_uncertainty,seed,disbelief,exact_lemma,05988776-n,noun.cognition,a rejection of belief,False
+unbelief,unbelief,noun,spiritual_uncertainty,seed,unbelief,exact_lemma,05988776-n,noun.cognition,a rejection of belief,False
+apostasy,apostasy,noun,spiritual_uncertainty,seed,apostasy,exact_lemma,14436815-n,noun.state,the state of having rejected your religious beliefs for your political party or a cause (often in favor of opposing beliefs or causes),False
+lugubrious,lugubrious,adjective,mourning_customs,seed,lugubrious,exact_lemma,01368978-s,adj.all,excessively mournful,False
+plaintive,plaintive,adjective,mourning_customs,seed,plaintive,exact_lemma,01369073-s,adj.all,expressing sorrow,False
+bereaved,bereaved,adjective,mourning_customs,seed,bereaved,exact_lemma,01367733-s,adj.all,sorrowful through loss or deprivation,False
+grieving,grieving,adjective,mourning_customs,seed,grieving,exact_lemma,01367733-s,adj.all,sorrowful through loss or deprivation,False
+mournful,mournful,adjective,mourning_customs,seed,mournful,exact_lemma,01369073-s,adj.all,expressing sorrow,False
+forlorn,forlorn,adjective,mourning_customs,seed,forlorn,exact_lemma,01233260-s,adj.all,marked by or showing hopelessness,False
+widowed,widowed,adjective,mourning_customs,seed,widowed,exact_lemma,01486172-s,adj.all,single because of death of the spouse,False
+doleful,doleful,adjective,mourning_customs,seed,doleful,exact_lemma,01365303-s,adj.all,filled with or evoking sadness,False
+solemn,solemn,adjective,mourning_customs,seed,solemn,exact_lemma,02126493-s,adj.all,dignified and somber in manner or character and committed to keeping promises,False
+cadaverous,cadaverous,adjective,funerary_objects_occupations,seed,cadaverous,exact_lemma,02683876-a,adj.pert,of or relating to a cadaver or corpse,False
+posthumous,posthumous,adjective,funerary_objects_occupations,seed,posthumous,exact_lemma,00820811-s,adj.all,occurring or coming into existence after a person's death,False
+cadaveric,cadaveric,adjective,funerary_objects_occupations,seed,cadaveric,exact_lemma,02683876-a,adj.pert,of or relating to a cadaver or corpse,False
+emaciated,emaciated,adjective,funerary_objects_occupations,seed,emaciated,exact_lemma,00992194-s,adj.all,very thin especially from disease or hunger or cold,False
+funerary,funerary,adjective,funerary_objects_occupations,seed,funerary,exact_lemma,02961925-a,adj.pert,of or for or relating to a funeral,False
+interred,interred,adjective,funerary_objects_occupations,seed,interred,exact_lemma,00293477-a,adj.all,placed in a grave,False
+unburied,unburied,adjective,funerary_objects_occupations,seed,unburied,exact_lemma,00293738-a,adj.all,not buried,False
+lifeless,lifeless,adjective,funerary_objects_occupations,seed,lifeless,exact_lemma,01091246-s,adj.all,destitute or having been emptied of life or living beings,False
+charnel,charnel,adjective,funerary_objects_occupations,seed,charnel,exact_lemma,01629673-s,adj.all,gruesomely indicative of death or the dead,False
+ghastly,ghastly,adjective,funerary_objects_occupations,seed,ghastly,exact_lemma,01629673-s,adj.all,gruesomely indicative of death or the dead,False
+haggard,haggard,adjective,funerary_objects_occupations,seed,haggard,exact_lemma,02441812-s,adj.all,showing the wearing effects of overwork or care or suffering,False
+inhumed,inhumed,adjective,funerary_objects_occupations,seed,inhumed,exact_lemma,00293477-a,adj.all,placed in a grave,False
+ecclesiastical,ecclesiastical,adjective,ecclesiastical_architecture,seed,ecclesiastical,exact_lemma,02910738-a,adj.pert,of or associated with a church (especially a Christian Church),False
+unconsecrated,unconsecrated,adjective,ecclesiastical_architecture,seed,unconsecrated,exact_lemma,02062330-s,adj.all,not holy because unconsecrated or impure or defiled,False
+ecclesiastic,ecclesiastic,adjective,ecclesiastical_architecture,seed,ecclesiastic,exact_lemma,02910738-a,adj.pert,of or associated with a church (especially a Christian Church),False
+sacrilegious,sacrilegious,adjective,ecclesiastical_architecture,seed,sacrilegious,exact_lemma,02019844-s,adj.all,grossly irreverent toward what is held to be sacred,False
+unsanctified,unsanctified,adjective,ecclesiastical_architecture,seed,unsanctified,exact_lemma,02062330-s,adj.all,not holy because unconsecrated or impure or defiled,False
+consecrated,consecrated,adjective,ecclesiastical_architecture,seed,consecrated,exact_lemma,00575501-a,adj.all,solemnly dedicated to or set apart for a high or sacred purpose,False
+sequestered,sequestered,adjective,ecclesiastical_architecture,seed,sequestered,exact_lemma,01864995-s,adj.all,providing privacy or seclusion,False
+cloistered,cloistered,adjective,ecclesiastical_architecture,seed,cloistered,exact_lemma,02589332-s,adj.all,of communal life sequestered from the world under religious vows,False
+conventual,conventual,adjective,ecclesiastical_architecture,seed,conventual,exact_lemma,02589332-s,adj.all,of communal life sequestered from the world under religious vows,False
+monastical,monastical,adjective,ecclesiastical_architecture,seed,monastical,exact_lemma,02589332-s,adj.all,of communal life sequestered from the world under religious vows,False
+sanctified,sanctified,adjective,ecclesiastical_architecture,seed,sanctified,exact_lemma,02061714-s,adj.all,made or declared or believed to be holy; devoted to a deity or some religious ceremony or use,False
+cloistral,cloistral,adjective,ecclesiastical_architecture,seed,cloistral,exact_lemma,02589332-s,adj.all,of communal life sequestered from the world under religious vows,False
+sacramental,sacramental,adjective,ritual_devotion,seed,sacramental,exact_lemma,02942540-a,adj.pert,of or relating to or involving a sacrament,False
+devotional,devotional,adjective,ritual_devotion,seed,devotional,exact_lemma,01786326-s,adj.all,relating to worship,False
+liturgical,liturgical,adjective,ritual_devotion,seed,liturgical,exact_lemma,03005820-a,adj.pert,of or relating to or in accord with liturgy,False
+prayerful,prayerful,adjective,ritual_devotion,seed,prayerful,exact_lemma,01786971-s,adj.all,disposed to pray or appearing to pray,False
+reverent,reverent,adjective,ritual_devotion,seed,reverent,exact_lemma,02018906-a,adj.all,feeling or showing profound respect or veneration,False
+penitent,penitent,adjective,ritual_devotion,seed,penitent,exact_lemma,01747466-a,adj.all,feeling or expressing remorse for misdeeds,False
+incensed,incensed,adjective,ritual_devotion,seed,incensed,exact_lemma,00116305-s,adj.all,angered at something unjust or wrong,False
+blessed,blessed,adjective,ritual_devotion,seed,blessed,exact_lemma,02061479-s,adj.all,Roman Catholic; proclaimed one of the blessed and thus worthy of veneration,False
+superstitious,superstitious,adjective,superstition_folklore_occult,seed,superstitious,exact_lemma,01933460-s,adj.all,showing ignorance of the laws of nature and faith in magic or chance,False
+otherworldly,otherworldly,adjective,superstition_folklore_occult,seed,otherworldly,exact_lemma,01581495-s,adj.all,existing outside of or not in accordance with nature,False
+spectral,spectral,adjective,superstition_folklore_occult,seed,spectral,exact_lemma,01579318-s,adj.all,resembling or characteristic of a phantom,False
+esoteric,esoteric,adjective,superstition_folklore_occult,seed,esoteric,exact_lemma,00902256-a,adj.all,confined to and understandable by only an enlightened inner circle,False
+oracular,oracular,adjective,superstition_folklore_occult,seed,oracular,exact_lemma,03012376-a,adj.pert,of or relating to an oracle,False
+haunted,haunted,adjective,superstition_folklore_occult,seed,haunted,exact_lemma,02467490-s,adj.all,showing emotional affliction or disquiet,False
+ghostly,ghostly,adjective,superstition_folklore_occult,seed,ghostly,exact_lemma,01579318-s,adj.all,resembling or characteristic of a phantom,False
+fateful,fateful,adjective,superstition_folklore_occult,seed,fateful,exact_lemma,01889205-s,adj.all,ominously prophetic,False
+ominous,ominous,adjective,superstition_folklore_occult,seed,ominous,exact_lemma,00179426-s,adj.all,presaging ill fortune,False
+battle-scarred,battle-scarred,adjective,medieval_artifacts_conflict,seed,battle-scarred,exact_lemma,01321194-s,adj.all,scarred by battle,False
+tatterdemalion,tatterdemalion,adjective,medieval_artifacts_conflict,seed,tatterdemalion,exact_lemma,02594057-s,adj.all,worn to shreds; or wearing torn or ragged clothing,False
+feudalistic,feudalistic,adjective,medieval_artifacts_conflict,seed,feudalistic,exact_lemma,02737282-a,adj.pert,of or relating to or characteristic of feudalism,False
+warriorlike,warriorlike,adjective,medieval_artifacts_conflict,seed,warriorlike,exact_lemma,01522777-s,adj.all,(of persons) befitting a warrior,False
+chivalric,chivalric,adjective,medieval_artifacts_conflict,seed,chivalric,exact_lemma,01733389-s,adj.all,characteristic of the time of chivalry and knighthood in the Middle Ages,False
+panoplied,panoplied,adjective,medieval_artifacts_conflict,seed,panoplied,exact_lemma,01098340-s,adj.all,equipped with the complete arms and armor of a warrior,False
+shattered,shattered,adjective,medieval_artifacts_conflict,seed,shattered,exact_lemma,00740215-s,adj.all,ruined or disrupted,False
+soldierly,soldierly,adjective,medieval_artifacts_conflict,seed,soldierly,exact_lemma,01522777-s,adj.all,(of persons) befitting a warrior,False
+medieval,medieval,adjective,medieval_artifacts_conflict,seed,medieval,exact_lemma,03001222-a,adj.pert,relating to or belonging to the Middle Ages,False
+armoured,armoured,adjective,medieval_artifacts_conflict,seed,armoured,exact_lemma,00148151-a,adj.all,used of animals; provided with protective covering,False
+besieged,besieged,adjective,medieval_artifacts_conflict,seed,besieged,exact_lemma,01661555-s,adj.all,surrounded by hostile forces,False
+exsanguinous,exsanguinous,adjective,anatomy_antiquated_medicine,seed,exsanguinous,exact_lemma,00097092-s,adj.all,destitute of blood or apparently so,False
+consumptive,consumptive,adjective,anatomy_antiquated_medicine,seed,consumptive,exact_lemma,02554206-s,adj.all,afflicted with or associated with pulmonary tuberculosis,False
+underweight,underweight,adjective,anatomy_antiquated_medicine,seed,underweight,exact_lemma,00993331-s,adj.all,being very thin,False
+anatomical,anatomical,adjective,anatomy_antiquated_medicine,seed,anatomical,exact_lemma,02908982-a,adj.pert,of or relating to the branch of morphology that studies the structure of organisms,False
+exsanguine,exsanguine,adjective,anatomy_antiquated_medicine,seed,exsanguine,exact_lemma,00097092-s,adj.all,destitute of blood or apparently so,False
+bloodless,bloodless,adjective,anatomy_antiquated_medicine,seed,bloodless,exact_lemma,02289547-s,adj.all,without vigor or zest or energy,False
+atrophied,atrophied,adjective,anatomy_antiquated_medicine,seed,atrophied,exact_lemma,00557099-a,adj.all,(of an organ or body part) diminished in size or strength as a result of disease or injury or lack of use,False
+skeletal,skeletal,adjective,anatomy_antiquated_medicine,seed,skeletal,exact_lemma,02947062-a,adj.pert,of or relating to or forming or attached to a skeleton,False
+feverish,feverish,adjective,anatomy_antiquated_medicine,seed,feverish,exact_lemma,02737451-a,adj.pert,of or relating to or characterized by fever,False
+anatomic,anatomic,adjective,anatomy_antiquated_medicine,seed,anatomic,exact_lemma,02908982-a,adj.pert,of or relating to the branch of morphology that studies the structure of organisms,False
+blanched,blanched,adjective,anatomy_antiquated_medicine,seed,blanched,exact_lemma,00406631-s,adj.all,(especially of plants) developed without chlorophyll by being deprived of light,False
+feverous,feverous,adjective,anatomy_antiquated_medicine,seed,feverous,exact_lemma,02555662-s,adj.all,having or affected by a fever,False
+scraggly,scraggly,adjective,anatomy_antiquated_medicine,seed,scraggly,exact_lemma,02435043-s,adj.all,"ragged, thin, or untidy in appearance",False
+restorative,restorative,adjective,apothecary_remedies,seed,restorative,exact_lemma,01360590-s,adj.all,tending to impart new life and vigor to,False
+medicinal,medicinal,adjective,apothecary_remedies,seed,medicinal,exact_lemma,01170200-s,adj.all,having the properties of medicine,False
+poisonous,poisonous,adjective,apothecary_remedies,seed,poisonous,exact_lemma,02459585-s,adj.all,having the qualities or effects of a poison,False
+narcotic,narcotic,adjective,apothecary_remedies,seed,narcotic,exact_lemma,02874393-a,adj.pert,of or relating to or designating narcotics,False
+sedative,sedative,adjective,apothecary_remedies,seed,sedative,exact_lemma,02316152-s,adj.all,tending to soothe or tranquilize,False
+curative,curative,adjective,apothecary_remedies,seed,curative,exact_lemma,01169487-s,adj.all,tending to cure or restore to health,False
+pungent,pungent,adjective,apothecary_remedies,seed,pungent,exact_lemma,02407331-s,adj.all,strong and sharp,False
+herbal,herbal,adjective,apothecary_remedies,seed,herbal,exact_lemma,02904447-a,adj.pert,of or relating to herbs,False
+toxic,toxic,adjective,apothecary_remedies,seed,toxic,exact_lemma,02458503-a,adj.all,of or relating to or caused by a toxin or poison,False
+weather-beaten,weather-beaten,adjective,cemetery_landscape,seed,weather-beaten,exact_lemma,02594897-s,adj.all,worn by exposure to the weather,False
+weatherworn,weatherworn,adjective,cemetery_landscape,seed,weatherworn,exact_lemma,02594897-s,adj.all,worn by exposure to the weather,False
+moss-grown,moss-grown,adjective,cemetery_landscape,seed,moss-grown,exact_lemma,01701085-s,adj.all,overgrown with moss,False
+motionless,motionless,adjective,cemetery_landscape,seed,motionless,exact_lemma,01568708-s,adj.all,not in physical motion,False
+overgrown,overgrown,adjective,cemetery_landscape,seed,overgrown,exact_lemma,02584530-s,adj.all,abounding in usually unwanted vegetation,False
+desolate,desolate,adjective,cemetery_landscape,seed,desolate,exact_lemma,01245624-s,adj.all,providing no shelter or sustenance,False
+secluded,secluded,adjective,cemetery_landscape,seed,secluded,exact_lemma,01866520-s,adj.all,hidden from general view or use,False
+frosted,frosted,adjective,cemetery_landscape,seed,frosted,exact_lemma,00435686-s,adj.all,(of glass) having a roughened coating resembling frost,False
+sunken,sunken,adjective,cemetery_landscape,seed,sunken,exact_lemma,02272277-s,adj.all,having a sunken area,False
+barren,barren,adjective,cemetery_landscape,seed,barren,exact_lemma,01245624-s,adj.all,providing no shelter or sustenance,False
+aristocratical,aristocratical,adjective,decaying_grandeur_estates,seed,aristocratical,exact_lemma,01594891-s,adj.all,belonging to or characteristic of the nobility or aristocracy,False
+aristocratic,aristocratic,adjective,decaying_grandeur_estates,seed,aristocratic,exact_lemma,01594891-s,adj.all,belonging to or characteristic of the nobility or aristocracy,False
+blue-blooded,blue-blooded,adjective,decaying_grandeur_estates,seed,blue-blooded,exact_lemma,01594891-s,adj.all,belonging to or characteristic of the nobility or aristocracy,False
+dust-covered,dust-covered,adjective,decaying_grandeur_estates,seed,dust-covered,exact_lemma,01700799-s,adj.all,covered with a layer of dust,False
+broken-down,broken-down,adjective,decaying_grandeur_estates,seed,broken-down,exact_lemma,02132267-s,adj.all,not in working order,False
+dilapidated,dilapidated,adjective,decaying_grandeur_estates,seed,dilapidated,exact_lemma,00682984-s,adj.all,in deplorable condition,False
+tumble-down,tumble-down,adjective,decaying_grandeur_estates,seed,tumble-down,exact_lemma,00682984-s,adj.all,in deplorable condition,False
+bedraggled,bedraggled,adjective,decaying_grandeur_estates,seed,bedraggled,exact_lemma,00682984-s,adj.all,in deplorable condition,False
+ramshackle,ramshackle,adjective,decaying_grandeur_estates,seed,ramshackle,exact_lemma,00682984-s,adj.all,in deplorable condition,False
+washed-out,washed-out,adjective,decaying_grandeur_estates,seed,washed-out,exact_lemma,02442263-s,adj.all,drained of energy or effectiveness; extremely tired; completely exhausted,False
+abandoned,abandoned,adjective,decaying_grandeur_estates,seed,abandoned,exact_lemma,01315959-s,adj.all,forsaken by owner or inhabitants,False
+patrician,patrician,adjective,decaying_grandeur_estates,seed,patrician,exact_lemma,01955670-s,adj.all,befitting a person of noble origin,False
+woebegone,woebegone,adjective,decaying_grandeur_estates,seed,woebegone,exact_lemma,02591968-s,adj.all,worn and broken down by hard use,False
+contemplative,contemplative,adjective,dark_romantic_literature,seed,contemplative,exact_lemma,02428209-s,adj.all,deeply or seriously thoughtful,False
+melodramatic,melodramatic,adjective,dark_romantic_literature,seed,melodramatic,exact_lemma,00799892-s,adj.all,characteristic of acting or a stage performance; often affected,False
+ill-starred,ill-starred,adjective,dark_romantic_literature,seed,ill-starred,exact_lemma,01055109-s,adj.all,marked by or promising bad fortune,False
+melancholic,melancholic,adjective,dark_romantic_literature,seed,melancholic,exact_lemma,01365600-s,adj.all,characterized by or causing or expressing sadness,False
+ill-omened,ill-omened,adjective,dark_romantic_literature,seed,ill-omened,exact_lemma,01055109-s,adj.all,marked by or promising bad fortune,False
+ruminative,ruminative,adjective,dark_romantic_literature,seed,ruminative,exact_lemma,02428209-s,adj.all,deeply or seriously thoughtful,False
+dreamlike,dreamlike,adjective,dark_romantic_literature,seed,dreamlike,exact_lemma,01945843-s,adj.all,resembling a dream,False
+ill-fated,ill-fated,adjective,dark_romantic_literature,seed,ill-fated,exact_lemma,01055109-s,adj.all,marked by or promising bad fortune,False
+romantic,romantic,adjective,dark_romantic_literature,seed,romantic,exact_lemma,01468104-s,adj.all,expressive of or exciting sexual love or romance,False
+brooding,brooding,adjective,dark_romantic_literature,seed,brooding,exact_lemma,02428209-s,adj.all,deeply or seriously thoughtful,False
+literary,literary,adjective,dark_romantic_literature,seed,literary,exact_lemma,02841386-a,adj.pert,of or relating to or characteristic of literature,False
+ghoulish,ghoulish,adjective,dark_romantic_literature,seed,ghoulish,exact_lemma,01630621-s,adj.all,suggesting the horror of death and decay,False
+poetical,poetical,adjective,dark_romantic_literature,seed,poetical,exact_lemma,02868188-a,adj.pert,of or relating to poetry,False
+phosphorescent,phosphorescent,adjective,celestial_nocturnal,seed,phosphorescent,exact_lemma,00273421-s,adj.all,emitting light without appreciable heat as by slow oxidation of phosphorous,False
+iridescent,iridescent,adjective,celestial_nocturnal,seed,iridescent,exact_lemma,00404149-s,adj.all,varying in color when seen in different lights or from different angles,False
+celestial,celestial,adjective,celestial_nocturnal,seed,celestial,exact_lemma,02695890-a,adj.pert,of or relating to the sky,False
+luminous,luminous,adjective,celestial_nocturnal,seed,luminous,exact_lemma,00280198-s,adj.all,softly bright or radiant,False
+moonlit,moonlit,adjective,celestial_nocturnal,seed,moonlit,exact_lemma,00278872-a,adj.all,lighted by moonlight,False
+astral,astral,adjective,celestial_nocturnal,seed,astral,exact_lemma,02813799-a,adj.pert,being or relating to or resembling or emanating from stars,False
+starry,starry,adjective,celestial_nocturnal,seed,starry,exact_lemma,02307118-a,adj.all,abounding with or resembling stars,False
+twilit,twilit,adjective,celestial_nocturnal,seed,twilit,exact_lemma,00276352-s,adj.all,lighted by or as if by twilight,False
+stormy,stormy,adjective,celestial_nocturnal,seed,stormy,exact_lemma,01747161-s,adj.all,characterized by violent emotions or behavior,False
+insectivorous,insectivorous,adjective,nocturnal_creatures,seed,insectivorous,exact_lemma,00316280-a,adj.all,(of animals and plants) feeding on insects,False
+carnivorous,carnivorous,adjective,nocturnal_creatures,seed,carnivorous,exact_lemma,02691317-a,adj.pert,relating to or characteristic of carnivores,False
+stone-blind,stone-blind,adjective,nocturnal_creatures,seed,stone-blind,exact_lemma,02168037-s,adj.all,completely blind,False
+membranous,membranous,adjective,nocturnal_creatures,seed,membranous,exact_lemma,03097000-a,adj.pert,relating to or made of or similar to a membrane,False
+feathered,feathered,adjective,nocturnal_creatures,seed,feathered,exact_lemma,01001023-a,adj.all,having or covered with feathers,False
+predatory,predatory,adjective,nocturnal_creatures,seed,predatory,exact_lemma,01633893-s,adj.all,characterized by plundering or pillaging or marauding,False
+leathery,leathery,adjective,nocturnal_creatures,seed,leathery,exact_lemma,02455138-s,adj.all,resembling or made to resemble leather; tough but pliable,False
+wingless,wingless,adjective,nocturnal_creatures,seed,wingless,exact_lemma,02578841-a,adj.all,lacking wings,False
+winged,winged,adjective,nocturnal_creatures,seed,winged,exact_lemma,02577356-a,adj.all,having wings or as if having wings of a specified kind,False
+furred,furred,adjective,nocturnal_creatures,seed,furred,exact_lemma,00215593-s,adj.all,covered with a dense coat of fine silky hairs,False
+silent,silent,adjective,nocturnal_creatures,seed,silent,exact_lemma,01925827-s,adj.all,marked by absence of sound,False
+tufted,tufted,adjective,nocturnal_creatures,seed,tufted,exact_lemma,02261573-s,adj.all,(of plants) growing in small dense clumps or tufts,False
+blind,blind,adjective,nocturnal_creatures,seed,blind,exact_lemma,02166241-a,adj.all,unable to see,False
+desiccated,desiccated,adjective,botanical_decay,seed,desiccated,exact_lemma,02563619-s,adj.all,thoroughly dried out,False
+shrivelled,shrivelled,adjective,botanical_decay,seed,shrivelled,exact_lemma,02564004-s,adj.all,(used especially of vegetation) having lost all moisture,False
+shriveled,shriveled,adjective,botanical_decay,seed,shriveled,exact_lemma,02564004-s,adj.all,(used especially of vegetation) having lost all moisture,False
+blighted,blighted,adjective,botanical_decay,seed,blighted,exact_lemma,00738450-s,adj.all,affected by blight; anything that mars or prevents growth or prosperity,False
+leafless,leafless,adjective,botanical_decay,seed,leafless,exact_lemma,01707947-a,adj.all,having no leaves,False
+shrunken,shrunken,adjective,botanical_decay,seed,shrunken,exact_lemma,00993672-s,adj.all,lean and wrinkled by shrinkage as from age or illness,False
+pressed,pressed,adjective,botanical_decay,seed,pressed,exact_lemma,01362613-s,adj.all,compacted by ironing,False
+wizened,wizened,adjective,botanical_decay,seed,wizened,exact_lemma,00993672-s,adj.all,lean and wrinkled by shrinkage as from age or illness,False
+wilted,wilted,adjective,botanical_decay,seed,wilted,exact_lemma,02413520-s,adj.all,"(of plants) limp due to heat, loss of water, or disease",False
+mouldy,mouldy,adjective,botanical_decay,seed,mouldy,exact_lemma,01073758-s,adj.all,covered with or smelling of mold,False
+thorny,thorny,adjective,botanical_decay,seed,thorny,exact_lemma,00752287-s,adj.all,bristling with perplexities,False
+moth-eaten,moth-eaten,adjective,antique_textiles_garments,seed,moth-eaten,exact_lemma,02593481-s,adj.all,showing signs of wear and tear,False
+tattered,tattered,adjective,antique_textiles_garments,seed,tattered,exact_lemma,02594057-s,adj.all,worn to shreds; or wearing torn or ragged clothing,False
+brocaded,brocaded,adjective,antique_textiles_garments,seed,brocaded,exact_lemma,00057389-s,adj.all,embellished with a raised pattern created by pressure or embroidery,False
+velvety,velvety,adjective,antique_textiles_garments,seed,velvety,exact_lemma,01158709-s,adj.all,resembling velvet in having a smooth soft surface,False
+antique,antique,adjective,antique_textiles_garments,seed,antique,exact_lemma,01643588-s,adj.all,made in or typical of earlier times and valued for its age,False
+silken,silken,adjective,antique_textiles_garments,seed,silken,exact_lemma,00283541-s,adj.all,"having a smooth, gleaming surface reflecting light; being of a smooth, soft and lustrous quality, resembling silk",False
+satiny,satiny,adjective,antique_textiles_garments,seed,satiny,exact_lemma,00283541-s,adj.all,"having a smooth, gleaming surface reflecting light; being of a smooth, soft and lustrous quality, resembling silk",False
+frayed,frayed,adjective,antique_textiles_garments,seed,frayed,exact_lemma,02592601-s,adj.all,worn away or tattered along the edges,False
+beaded,beaded,adjective,antique_textiles_garments,seed,beaded,exact_lemma,01699613-s,adj.all,covered with beads of liquid,False
+lacy,lacy,adjective,antique_textiles_garments,seed,lacy,exact_lemma,01801109-s,adj.all,made of or resembling lace,False
+patrimonial,patrimonial,adjective,relics_mementos,seed,patrimonial,exact_lemma,01317151-s,adj.all,inherited or inheritable by established rules (usually legal rules) of descent,False
+hereditary,hereditary,adjective,relics_mementos,seed,hereditary,exact_lemma,01317151-s,adj.all,inherited or inheritable by established rules (usually legal rules) of descent,False
+ancestral,ancestral,adjective,relics_mementos,seed,ancestral,exact_lemma,02615330-a,adj.pert,of or belonging to or inherited from an ancestor,False
+inherited,inherited,adjective,relics_mementos,seed,inherited,exact_lemma,01317491-s,adj.all,occurring among members of a family usually by heredity,False
+cherished,cherished,adjective,relics_mementos,seed,cherished,exact_lemma,01465547-s,adj.all,characterized by feeling or showing fond affection for,False
+forgotten,forgotten,adjective,relics_mementos,seed,forgotten,exact_lemma,01613047-s,adj.all,not noticed inadvertently,False
+treasured,treasured,adjective,relics_mementos,seed,treasured,exact_lemma,01465547-s,adj.all,characterized by feeling or showing fond affection for,False
+waterworn,waterworn,adjective,relics_mementos,seed,waterworn,exact_lemma,02594785-s,adj.all,(of rocks especially) worn smooth by the action of water,False
+precious,precious,adjective,relics_mementos,seed,precious,exact_lemma,00149910-s,adj.all,obviously contrived to charm,False
+familial,familial,adjective,relics_mementos,seed,familial,exact_lemma,02952096-a,adj.pert,relating to or having the characteristics of a family,False
+careworn,careworn,adjective,relics_mementos,seed,careworn,exact_lemma,02441812-s,adj.all,showing the wearing effects of overwork or care or suffering,False
+worn-out,worn-out,adjective,relics_mementos,seed,worn-out,exact_lemma,02593311-s,adj.all,used until no longer useful,False
+lachrymose,lachrymose,adjective,grief_longing_remembrance,seed,lachrymose,exact_lemma,01368155-s,adj.all,showing sorrow,False
+sorrowful,sorrowful,adjective,grief_longing_remembrance,seed,sorrowful,exact_lemma,01366924-a,adj.all,experiencing or marked by or expressing sorrow especially that associated with irreparable loss,False
+homesick,homesick,adjective,grief_longing_remembrance,seed,homesick,exact_lemma,00892532-s,adj.all,longing to return home,False
+merciful,merciful,adjective,grief_longing_remembrance,seed,merciful,exact_lemma,01510813-a,adj.all,showing or giving mercy,False
+faithful,faithful,adjective,grief_longing_remembrance,seed,faithful,exact_lemma,00963818-a,adj.all,"not having sexual relations with anyone except your husband or wife, or your boyfriend or girlfriend",False
+dolorous,dolorous,adjective,grief_longing_remembrance,seed,dolorous,exact_lemma,01368155-s,adj.all,showing sorrow,False
+lonesome,lonesome,adjective,grief_longing_remembrance,seed,lonesome,exact_lemma,02222405-s,adj.all,being the only one; single and isolated from others,False
+lovelorn,lovelorn,adjective,grief_longing_remembrance,seed,lovelorn,exact_lemma,01466336-s,adj.all,unhappy in love; suffering from unrequited love,False
+solitary,solitary,adjective,grief_longing_remembrance,seed,solitary,exact_lemma,02258174-s,adj.all,characterized by or preferring solitude,False
+tearful,tearful,adjective,grief_longing_remembrance,seed,tearful,exact_lemma,02482616-a,adj.all,filled with or marked by tears,False
+short-lived,short-lived,adjective,time_age_decay,seed,short-lived,exact_lemma,01760804-s,adj.all,lasting a very short time,False
+transitory,transitory,adjective,time_age_decay,seed,transitory,exact_lemma,01760804-s,adj.all,lasting a very short time,False
+transient,transient,adjective,time_age_decay,seed,transient,exact_lemma,01760804-s,adj.all,lasting a very short time,False
+erstwhile,erstwhile,adjective,time_age_decay,seed,erstwhile,exact_lemma,01733798-s,adj.all,belonging to some prior time,False
+fugacious,fugacious,adjective,time_age_decay,seed,fugacious,exact_lemma,01760804-s,adj.all,lasting a very short time,False
+momentary,momentary,adjective,time_age_decay,seed,momentary,exact_lemma,01445988-s,adj.all,lasting for a markedly brief time,False
+timeworn,timeworn,adjective,time_age_decay,seed,timeworn,exact_lemma,01693210-s,adj.all,repeated too often; overfamiliar through overuse,False
+fleeting,fleeting,adjective,time_age_decay,seed,fleeting,exact_lemma,01445988-s,adj.all,lasting for a markedly brief time,False
+fugitive,fugitive,adjective,time_age_decay,seed,fugitive,exact_lemma,01445988-s,adj.all,lasting for a markedly brief time,False
+ancient,ancient,adjective,time_age_decay,seed,ancient,exact_lemma,01732846-s,adj.all,belonging to times long past especially of the historical period before the fall of the Western Roman Empire,False
+belated,belated,adjective,time_age_decay,seed,belated,exact_lemma,01907298-s,adj.all,after the expected or usual time; delayed,False
+elderly,elderly,adjective,time_age_decay,seed,elderly,exact_lemma,01648667-s,adj.all,advanced in years; (‘aged’ is pronounced as two syllables),False
+vulnerable,vulnerable,adjective,tenderness_vulnerability,seed,vulnerable,exact_lemma,02533434-a,adj.all,susceptible to attack,False
+childlike,childlike,adjective,tenderness_vulnerability,seed,childlike,exact_lemma,02279797-s,adj.all,exhibiting childlike simplicity and credulity,False
+innocent,innocent,adjective,tenderness_vulnerability,seed,innocent,exact_lemma,02523672-s,adj.all,free from sin,False
+delicate,delicate,adjective,tenderness_vulnerability,seed,delicate,exact_lemma,02457397-s,adj.all,easily hurt,False
+sleeping,sleeping,adjective,tenderness_vulnerability,seed,sleeping,exact_lemma,01241787-s,adj.all,lying with head on paws as if sleeping,False
+hopeful,hopeful,adjective,tenderness_vulnerability,seed,hopeful,exact_lemma,01231403-a,adj.all,having or manifesting hope,False
+tender,tender,adjective,tenderness_vulnerability,seed,tender,exact_lemma,02457962-a,adj.all,given to sympathy or gentleness or sentimentality,False
+gentle,gentle,adjective,tenderness_vulnerability,seed,gentle,exact_lemma,01512745-s,adj.all,soft and mild; not harsh or stern or severe,False
+loving,loving,adjective,tenderness_vulnerability,seed,loving,exact_lemma,01466898-a,adj.all,feeling or showing love and affection,False
+crystalline,crystalline,adjective,materials_light_weather,seed,crystalline,exact_lemma,00784134-s,adj.all,distinctly or sharply outlined,False
+coppery,coppery,adjective,materials_light_weather,seed,coppery,exact_lemma,00374555-s,adj.all,of something having the color of copper,False
+marbled,marbled,adjective,materials_light_weather,seed,marbled,exact_lemma,01793626-s,adj.all,patterned with veins or streaks or color resembling marble,False
+pearly,pearly,adjective,materials_light_weather,seed,pearly,exact_lemma,00392004-s,adj.all,of a white the color of pearls,False
+gilded,gilded,adjective,materials_light_weather,seed,gilded,exact_lemma,01532849-s,adj.all,made from or covered with gold,False
+leaden,leaden,adjective,materials_light_weather,seed,leaden,exact_lemma,02764784-a,adj.pert,made of lead,False
+glassy,glassy,adjective,materials_light_weather,seed,glassy,exact_lemma,02245505-s,adj.all,resembling glass in smoothness and shininess and slickness,False
+frosty,frosty,adjective,materials_light_weather,seed,frosty,exact_lemma,01256326-s,adj.all,covered with frost,False
+slaty,slaty,adjective,materials_light_weather,seed,slaty,exact_lemma,00392958-s,adj.all,of the color of slate or granite,False
+sooty,sooty,adjective,materials_light_weather,seed,sooty,exact_lemma,00424950-s,adj.all,covered with or as if with soot,False
+smoky,smoky,adjective,materials_light_weather,seed,smoky,exact_lemma,02407652-s,adj.all,tasting of smoke,False
+diabolical,diabolical,adjective,spiritual_uncertainty,seed,diabolical,exact_lemma,01136015-s,adj.all,extremely evil or cruel; expressive of cruelty or befitting hell,False
+iniquitous,iniquitous,adjective,spiritual_uncertainty,seed,iniquitous,exact_lemma,02524601-s,adj.all,characterized by iniquity; wicked because it is believed to be a sin,False
+unhallowed,unhallowed,adjective,spiritual_uncertainty,seed,unhallowed,exact_lemma,02062183-a,adj.all,not hallowed or consecrated,False
+uncertain,uncertain,adjective,spiritual_uncertainty,seed,uncertain,exact_lemma,00337066-a,adj.all,not established beyond doubt; still undecided or unknown,False
+spiritual,spiritual,adjective,spiritual_uncertainty,seed,spiritual,exact_lemma,02589574-s,adj.all,concerned with or affecting the spirit or soul,False
+dubitable,dubitable,adjective,spiritual_uncertainty,seed,dubitable,exact_lemma,01923360-s,adj.all,open to doubt or suspicion,False
+incertain,incertain,adjective,spiritual_uncertainty,seed,incertain,exact_lemma,00338302-a,adj.all,lacking or indicating lack of confidence or assurance,False
+tentative,tentative,adjective,spiritual_uncertainty,seed,tentative,exact_lemma,02138052-s,adj.all,unsettled in mind or opinion,False
+unsettled,unsettled,adjective,spiritual_uncertainty,seed,unsettled,exact_lemma,02137894-a,adj.all,still in doubt,False
+doubtful,doubtful,adjective,spiritual_uncertainty,seed,doubtful,exact_lemma,02138052-s,adj.all,unsettled in mind or opinion,False
+mystical,mystical,adjective,spiritual_uncertainty,seed,mystical,exact_lemma,02874746-a,adj.pert,relating to or resembling mysticism,False

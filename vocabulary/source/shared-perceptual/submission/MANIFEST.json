@@ -1,0 +1,104 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5622,
+      "sha256": "ccf43be4f6941a01d12cdf4f46ee71ea6c36aef6d47fe2161e8a8b4f9919de65"
+    },
+    {
+      "path": "SOURCE_CITATIONS.md",
+      "bytes": 2128,
+      "sha256": "93fab8307f9e0fb11d4e4890f252d267fdae1a0b1b957193e433bbb04b40c0ea"
+    },
+    {
+      "path": "counts.json",
+      "bytes": 5882,
+      "sha256": "cbaea18f9b5abbb8581d6d56730cc9e14e61182f6dca91cb85d1133d1420e2af"
+    },
+    {
+      "path": "editorial_sample_50.csv",
+      "bytes": 16201,
+      "sha256": "1aca5b1a184732b7ed82ff607da9a85767e7d987991636b80bd380959e229f9f"
+    },
+    {
+      "path": "editorial_search_seeds.txt",
+      "bytes": 2188,
+      "sha256": "3eef7dfef8a98d0ff6638176676f8b25ee617127e0b8e8c8972947530f0799b7"
+    },
+    {
+      "path": "licenses/CMUdict_LICENSE.txt",
+      "bytes": 1754,
+      "sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+    },
+    {
+      "path": "licenses/OEWN_NOTICE.txt",
+      "bytes": 751,
+      "sha256": "608f4b041190d6b981ac999ae3dc50842d246348475600e7f32b7edab100cddf"
+    },
+    {
+      "path": "licenses/WNDB_License.txt",
+      "bytes": 1521,
+      "sha256": "e7e2274790e34d57a795d468f8ee61d8178da799e90d1d53d5f13f45aa92b35a"
+    },
+    {
+      "path": "perceptual_coverage.csv",
+      "bytes": 5451,
+      "sha256": "8d3a4ff46e3c61a3bbef294c6322aa161f4eb05c711401731a94d1926180a690"
+    },
+    {
+      "path": "perceptual_vocabulary.csv",
+      "bytes": 277208,
+      "sha256": "359da3c177bcbfd4df48e08c5e13179cb1843e45ded545520abe8ff1762ebda1"
+    },
+    {
+      "path": "perceptual_vocabulary.json",
+      "bytes": 1181900,
+      "sha256": "70f4365528b5a8a5e80245bf166f3a098758d5740b25574c0d7f09d24220e754"
+    },
+    {
+      "path": "scripts/editorial_selection.py",
+      "bytes": 6349,
+      "sha256": "e2823215b97dd463d0e73024e7dcd767b5459ed0d8da5ec15e89ccbf3565d4bd"
+    },
+    {
+      "path": "scripts/enrich_cmudict.py",
+      "bytes": 998,
+      "sha256": "181f34da19161bb6f473a67e6e9277c50540e4174e02c9f2891d8dc828a42fe6"
+    },
+    {
+      "path": "scripts/explore_oewn_graph.py",
+      "bytes": 2494,
+      "sha256": "2b27084955c181d0622c1f72de6c766aa80bce4f3647279b72514a511031d5a0"
+    },
+    {
+      "path": "scripts/rebuild_from_snapshots.py",
+      "bytes": 1596,
+      "sha256": "69203b8af90d3c7c93290f193cfd510627efb655b3f9327d2b69779f1d539d9b"
+    },
+    {
+      "path": "scripts/validate_oewn_archive.py",
+      "bytes": 2290,
+      "sha256": "f6cc84c455865f778c6649f836c2cf697288328b7d603851bbabf0a68ff28bbf"
+    },
+    {
+      "path": "scripts/verify_bundle.py",
+      "bytes": 1051,
+      "sha256": "086f5c0c744b3a0cb3e17df2d06ca295096cdb6506f49e5d01ab166a3f919f31"
+    },
+    {
+      "path": "validation/README.md",
+      "bytes": 599,
+      "sha256": "e9c5c4aa2784545722c908b33d31ff57dc95de36ad4c2751b029ebe2bd0f3fad"
+    },
+    {
+      "path": "validation/perceptual_assignments_500.json",
+      "bytes": 172556,
+      "sha256": "a3a8b3a24ba1dc3fb20a821965a640c41b1fbc71a48d620094a4e935d5894964"
+    },
+    {
+      "path": "validation/source_records_500.json",
+      "bytes": 277709,
+      "sha256": "58d15402cacfe932dc65a49d836092cbeaef43f50c563ba7eed3ae7f583fcedc"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "submitted": 500,
+  "unique_spellings": 500,
+  "counts": {
+    "total": 500,
+    "categories": {
+      "noun": 328,
+      "adjective": 172
+    },
+    "exact_pronunciation_entries": 332,
+    "missing_pronunciation_entries": 168,
+    "graph_discoveries": 38,
+    "editorial_seed_matches": 462
+  },
+  "graph_paths_verified": 38,
+  "entries_with_alternates": 18,
+  "unique_verified_territories": {
+    "industry": 74,
+    "modifiers": 172,
+    "obsolete": 47,
+    "clothing": 46,
+    "commerce": 34,
+    "domestic": 56,
+    "municipal": 47,
+    "circumstance": 24
+  },
+  "territory_lexfiles": {
+    "industry": {
+      "noun.substance": 35,
+      "noun.relation": 2,
+      "noun.artifact": 25,
+      "noun.group": 3,
+      "noun.object": 2,
+      "noun.body": 1,
+      "noun.event": 1,
+      "noun.shape": 2,
+      "noun.state": 1,
+      "noun.process": 2
+    },
+    "modifiers": {
+      "adj.all": 160,
+      "adj.pert": 12
+    },
+    "obsolete": {
+      "noun.artifact": 42,
+      "noun.substance": 3,
+      "noun.possession": 1,
+      "noun.communication": 1
+    },
+    "clothing": {
+      "noun.artifact": 39,
+      "noun.communication": 2,
+      "noun.body": 1,
+      "noun.person": 1,
+      "noun.substance": 2,
+      "noun.object": 1
+    },
+    "commerce": {
+      "noun.artifact": 28,
+      "noun.location": 2,
+      "noun.food": 1,
+      "noun.person": 1,
+      "noun.state": 1,
+      "noun.group": 1
+    },
+    "domestic": {
+      "noun.artifact": 44,
+      "noun.attribute": 1,
+      "noun.body": 1,
+      "noun.substance": 7,
+      "noun.person": 2,
+      "noun.object": 1
+    },
+    "municipal": {
+      "noun.substance": 12,
+      "noun.artifact": 26,
+      "noun.location": 4,
+      "noun.object": 3,
+      "noun.communication": 2
+    },
+    "circumstance": {
+      "noun.state": 8,
+      "noun.plant": 1,
+      "noun.object": 1,
+      "noun.phenomenon": 2,
+      "noun.substance": 4,
+      "noun.artifact": 3,
+      "noun.body": 2,
+      "noun.feeling": 1,
+      "noun.person": 1,
+      "noun.possession": 1
+    }
+  },
+  "licenses": {
+    "matches_pinned_notices": {
+      "oewn": [],
+      "princeton": [],
+      "citation": [],
+      "cmudict": [
+        "licenses/CMUdict_LICENSE.txt"
+      ]
+    },
+    "supplied": [
+      "licenses/CMUdict_LICENSE.txt",
+      "licenses/OEWN_NOTICE.txt",
+      "licenses/WNDB_License.txt"
+    ]
+  },
+  "package_manifest": {
+    "manifest": "MANIFEST.json",
+    "files_checked": 20,
+    "mismatches": []
+  },
+  "findings": {
+    "phonetic_key_array_differences": [
+      "brooch",
+      "misshapen"
+    ],
+    "graph_failures": []
+  },
+  "sample": [
+    {
+      "entry": "bleached",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "red:pale"
+    },
+    {
+      "entry": "bedraggled",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "red:muted"
+    },
+    {
+      "entry": "butcher shop",
+      "class": "noun_adjunct",
+      "territory": "commerce",
+      "bucket": "red:classic"
+    },
+    {
+      "entry": "fire door",
+      "class": "noun_adjunct",
+      "territory": "municipal",
+      "bucket": "red:bright"
+    },
+    {
+      "entry": "cinder block",
+      "class": "noun_adjunct",
+      "territory": "municipal",
+      "bucket": "coral:muted"
+    },
+    {
+      "entry": "earthen",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "coral:classic"
+    },
+    {
+      "entry": "acrylic",
+      "class": "noun_adjunct",
+      "territory": "industry",
+      "bucket": "coral:bright"
+    },
+    {
+      "entry": "calico",
+      "class": "noun_adjunct",
+      "territory": "industry",
+      "bucket": "coral:deep"
+    },
+    {
+      "entry": "clothespin",
+      "class": "noun_adjunct",
+      "territory": "domestic",
+      "bucket": "orange:classic"
+    },
+    {
+      "entry": "incandescent lamp",
+      "class": "noun_adjunct",
+      "territory": "obsolete",
+      "bucket": "orange:bright"
+    },
+    {
+      "entry": "dry rot",
+      "class": "noun_adjunct",
+      "territory": "circumstance",
+      "bucket": "orange:deep"
+    },
+    {
+      "entry": "barroom",
+      "class": "noun_adjunct",
+      "territory": "commerce",
+      "bucket": "orange:dark"
+    },
+    {
+      "entry": "hard hat",
+      "class": "noun_adjunct",
+      "territory": "clothing",
+      "bucket": "yellow:bright"
+    },
+    {
+      "entry": "deadbolt",
+      "class": "noun_adjunct",
+      "territory": "domestic",
+      "bucket": "yellow:deep"
+    },
+    {
+      "entry": "begrimed",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "yellow:dark"
+    },
+    {
+      "entry": "callus",
+      "class": "noun_adjunct",
+      "territory": "circumstance",
+      "bucket": "yellow:pale"
+    },
+    {
+      "entry": "lime",
+      "class": "noun_adjunct",
+      "territory": "industry",
+      "bucket": "lime:deep"
+    },
+    {
+      "entry": "rubber band",
+      "class": "noun_adjunct",
+      "territory": "domestic",
+      "bucket": "lime:dark"
+    },
+    {
+      "entry": "chalky",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "lime:pale"
+    },
+    {
+      "entry": "acrid",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "lime:muted"
+    },
+    {
+      "entry": "billiard room",
+      "class": "noun_adjunct",
+      "territory": "commerce",
+      "bucket": "green:dark"
+    },
+    {
+      "entry": "pasty",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "green:pale"
+    },
+    {
+      "entry": "dumpster",
+      "class": "noun_adjunct",
+      "territory": "municipal",
+      "bucket": "green:muted"
+    },
+    {
+      "entry": "fatigues",
+      "class": "noun_adjunct",
+      "territory": "clothing",
+      "bucket": "green:classic"
+    },
+    {
+      "entry": "delicatessen",
+      "class": "noun_adjunct",
+      "territory": "commerce",
+      "bucket": "teal:pale"
+    },
+    {
+      "entry": "shower curtain",
+      "class": "noun_adjunct",
+      "territory": "domestic",
+      "bucket": "teal:muted"
+    },
+    {
+      "entry": "diner",
+      "class": "noun_adjunct",
+      "territory": "commerce",
+      "bucket": "teal:classic"
+    },
+    {
+      "entry": "grocery store",
+      "class": "noun_adjunct",
+      "territory": "commerce",
+      "bucket": "teal:bright"
+    },
+    {
+      "entry": "cistern",
+      "class": "noun_adjunct",
+      "territory": "domestic",
+      "bucket": "blue:muted"
+    },
+    {
+      "entry": "denim",
+      "class": "noun_adjunct",
+      "territory": "industry",
+      "bucket": "blue:classic"
+    },
+    {
+      "entry": "dishwater",
+      "class": "noun_adjunct",
+      "territory": "domestic",
+      "bucket": "blue:bright"
+    },
+    {
+      "entry": "frozen",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "blue:deep"
+    },
+    {
+      "entry": "livid",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "violet:classic"
+    },
+    {
+      "entry": "flickering",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "violet:bright"
+    },
+    {
+      "entry": "clammy",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "violet:deep"
+    },
+    {
+      "entry": "contaminated",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "violet:dark"
+    },
+    {
+      "entry": "hair curler",
+      "class": "noun_adjunct",
+      "territory": "obsolete",
+      "bucket": "magenta:bright"
+    },
+    {
+      "entry": "bloodshot",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "magenta:deep"
+    },
+    {
+      "entry": "fetid",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "magenta:dark"
+    },
+    {
+      "entry": "wan",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "magenta:pale"
+    },
+    {
+      "entry": "antiseptic",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "neutral:white"
+    },
+    {
+      "entry": "bleach",
+      "class": "noun_adjunct",
+      "territory": "domestic",
+      "bucket": "neutral:white"
+    },
+    {
+      "entry": "envelope",
+      "class": "noun_adjunct",
+      "territory": "obsolete",
+      "bucket": "neutral:pale"
+    },
+    {
+      "entry": "eraser",
+      "class": "noun_adjunct",
+      "territory": "obsolete",
+      "bucket": "neutral:pale"
+    },
+    {
+      "entry": "abrasive material",
+      "class": "noun_adjunct",
+      "territory": "industry",
+      "bucket": "neutral:mid"
+    },
+    {
+      "entry": "aerosol can",
+      "class": "noun_adjunct",
+      "territory": "obsolete",
+      "bucket": "neutral:mid"
+    },
+    {
+      "entry": "ashtray",
+      "class": "noun_adjunct",
+      "territory": "domestic",
+      "bucket": "neutral:deep"
+    },
+    {
+      "entry": "asphaltic",
+      "class": "adjective",
+      "territory": "modifiers",
+      "bucket": "neutral:deep"
+    },
+    {
+      "entry": "cassette tape",
+      "class": "noun_adjunct",
+      "territory": "obsolete",
+      "bucket": "neutral:black"
+    },
+    {
+      "entry": "exhaust",
+      "class": "noun_adjunct",
+      "territory": "circumstance",
+      "bucket": "neutral:black"
+    }
+  ],
+  "bucket_counts": {
+    "blue": 116,
+    "blue:bright": 22,
+    "blue:classic": 49,
+    "blue:dark": 34,
+    "blue:deep": 34,
+    "blue:muted": 70,
+    "blue:pale": 20,
+    "coral": 116,
+    "coral:bright": 10,
+    "coral:classic": 45,
+    "coral:dark": 21,
+    "coral:deep": 32,
+    "coral:muted": 64,
+    "coral:pale": 8,
+    "green": 116,
+    "green:bright": 10,
+    "green:classic": 54,
+    "green:dark": 36,
+    "green:deep": 39,
+    "green:muted": 74,
+    "green:pale": 8,
+    "lime": 116,
+    "lime:bright": 19,
+    "lime:classic": 49,
+    "lime:dark": 28,
+    "lime:deep": 32,
+    "lime:muted": 69,
+    "lime:pale": 8,
+    "magenta": 116,
+    "magenta:bright": 19,
+    "magenta:classic": 50,
+    "magenta:dark": 35,
+    "magenta:deep": 36,
+    "magenta:muted": 70,
+    "magenta:pale": 22,
+    "neutral:black": 14,
+    "neutral:deep": 63,
+    "neutral:mid": 130,
+    "neutral:pale": 16,
+    "neutral:white": 14,
+    "orange": 116,
+    "orange:bright": 23,
+    "orange:classic": 50,
+    "orange:dark": 30,
+    "orange:deep": 45,
+    "orange:muted": 78,
+    "orange:pale": 8,
+    "red": 116,
+    "red:bright": 15,
+    "red:classic": 41,
+    "red:dark": 21,
+    "red:deep": 27,
+    "red:muted": 56,
+    "red:pale": 8,
+    "teal": 116,
+    "teal:bright": 23,
+    "teal:classic": 52,
+    "teal:dark": 21,
+    "teal:deep": 33,
+    "teal:muted": 68,
+    "teal:pale": 14,
+    "violet": 116,
+    "violet:bright": 18,
+    "violet:classic": 48,
+    "violet:dark": 34,
+    "violet:deep": 35,
+    "violet:muted": 69,
+    "violet:pale": 20,
+    "yellow": 116,
+    "yellow:bright": 24,
+    "yellow:classic": 55,
+    "yellow:dark": 21,
+    "yellow:deep": 42,
+    "yellow:muted": 79,
+    "yellow:pale": 27
+  },
+  "archive_sha256": "110bd9d0cce50a6c9dbaa6e03a5e7c0f7c7993125d1ac235e02a4cce2fb61409",
+  "prompt_sha256": "951d24087b9a2c36b3db0f39623499d27ea1160608eeff99eeeb1c4aed7fbad8",
+  "wordnet_sha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+  "cmudict_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+}

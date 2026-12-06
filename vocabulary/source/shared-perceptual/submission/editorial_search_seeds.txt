@@ -1,0 +1,20 @@
+# Paint Fiction shared perceptual vocabulary — editorial search seeds
+# Seeds are search proposals, not source evidence. Every accepted record must be validated against OEWN.
+
+[materials]
+metal steel iron copper bronze brass nickel zinc galvanized alloy mineral stone slate marble granite quartz mica clay ceramic porcelain glass crystal wood timber plywood hardboard paper parchment fiber cotton wool linen canvas burlap leather rubber plastic acrylic resin bakelite celluloid asphalt tar concrete plaster brick mortar tile enamel lacquer varnish pigment dye ink soot ash cinder charcoal graphite
+
+[surface_and_finish]
+gloss glossy matte satin polished reflective mirrored translucent transparent opaque frosted glazed waxed oily greasy chalky powdery dusty grainy fibrous leathery rubbery gritty sandy pitted perforated ribbed corrugated embossed mottled blotchy streaked spotted marbled weathered worn frayed tattered threadbare cracked crazed chipped scuffed scratched tarnished stained soiled
+
+[transformation]
+oxidized oxidation tarnished patina patinated bleached faded sun-faded weathered scorched singed charred carbonized corroded rusted dried parched desiccated stained fermented roasted baked boiled smoked pickled mineralized calcified deposited sunbaked aged worn reclaimed unbleached washed washed-out
+
+[natural_phenomena]
+fog mist haze smoke smog cloud rain ice frost snow sleet slush mud loam soil sediment sand silt clay moss lichen algae mildew mold leaf bark wood flower pollen mineral gemstone salt tide surf shadow dusk dawn moonlight sunlight storm marsh swamp
+
+[human_environment]
+primer plaster concrete asphalt tarmac linoleum formica enamel tile institutional industrial municipal domestic warehouse factory foundry workshop kitchen laundry basement attic storefront diner motel tenement station platform subway gutter curb manhole dumpster mailbox radiator pipe duct boiler loading dock
+
+[sensory_cross_association]
+hot warm lukewarm tepid cool cold frozen damp clammy wet sodden soggy dry parched brittle soft hard rough smooth slick slimy sticky gummy gooey dense heavy light airy dusty musty acrid bitter sour smoky metallic waxy leathery rubbery fibrous

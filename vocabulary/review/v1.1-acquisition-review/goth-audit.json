@@ -1,0 +1,485 @@
+{
+  "submitted": 1000,
+  "unique_spellings": 1000,
+  "counts": {
+    "total": 1000,
+    "categories": {
+      "noun": 700,
+      "adjective": 300
+    },
+    "exact_pronunciation_entries": 665,
+    "missing_pronunciation_entries": 335,
+    "graph_discoveries": 172,
+    "editorial_seed_matches": 828
+  },
+  "graph_paths_verified": 172,
+  "entries_with_alternates": 50,
+  "unique_verified_territories": {
+    "mourning_customs": 49,
+    "funerary_objects_occupations": 48,
+    "ecclesiastical_architecture": 48,
+    "ritual_devotion": 48,
+    "superstition_folklore_occult": 47,
+    "medieval_artifacts_conflict": 47,
+    "anatomy_antiquated_medicine": 47,
+    "apothecary_remedies": 47,
+    "cemetery_landscape": 48,
+    "decaying_grandeur_estates": 48,
+    "dark_romantic_literature": 47,
+    "celestial_nocturnal": 48,
+    "nocturnal_creatures": 47,
+    "botanical_decay": 48,
+    "antique_textiles_garments": 48,
+    "relics_mementos": 48,
+    "grief_longing_remembrance": 48,
+    "time_age_decay": 47,
+    "tenderness_vulnerability": 47,
+    "materials_light_weather": 48,
+    "spiritual_uncertainty": 47
+  },
+  "territory_lexfiles": {
+    "mourning_customs": {
+      "noun.state": 2,
+      "noun.communication": 13,
+      "noun.artifact": 9,
+      "noun.person": 6,
+      "noun.event": 1,
+      "noun.act": 3,
+      "adj.all": 14,
+      "adj.pert": 1
+    },
+    "funerary_objects_occupations": {
+      "noun.artifact": 22,
+      "noun.person": 12,
+      "adj.all": 10,
+      "adj.pert": 4
+    },
+    "ecclesiastical_architecture": {
+      "noun.artifact": 33,
+      "noun.substance": 1,
+      "adj.all": 12,
+      "adj.pert": 2
+    },
+    "ritual_devotion": {
+      "noun.act": 5,
+      "noun.communication": 2,
+      "noun.artifact": 23,
+      "noun.time": 3,
+      "noun.substance": 1,
+      "adj.all": 12,
+      "adj.pert": 2
+    },
+    "superstition_folklore_occult": {
+      "noun.cognition": 16,
+      "noun.artifact": 8,
+      "noun.communication": 4,
+      "noun.shape": 1,
+      "noun.person": 3,
+      "noun.event": 1,
+      "adj.all": 13,
+      "adj.pert": 1
+    },
+    "medieval_artifacts_conflict": {
+      "noun.artifact": 29,
+      "noun.location": 1,
+      "noun.communication": 1,
+      "noun.substance": 2,
+      "adj.all": 11,
+      "adj.pert": 3
+    },
+    "anatomy_antiquated_medicine": {
+      "noun.body": 28,
+      "noun.artifact": 3,
+      "noun.person": 1,
+      "noun.time": 1,
+      "adj.pert": 4,
+      "adj.all": 10
+    },
+    "apothecary_remedies": {
+      "noun.artifact": 17,
+      "noun.person": 1,
+      "noun.substance": 8,
+      "noun.plant": 7,
+      "adj.all": 12,
+      "adj.pert": 2
+    },
+    "cemetery_landscape": {
+      "noun.artifact": 18,
+      "noun.plant": 6,
+      "noun.location": 8,
+      "noun.phenomenon": 2,
+      "adj.all": 14
+    },
+    "decaying_grandeur_estates": {
+      "noun.artifact": 31,
+      "noun.substance": 2,
+      "adj.all": 15
+    },
+    "dark_romantic_literature": {
+      "noun.cognition": 6,
+      "noun.communication": 18,
+      "noun.feeling": 6,
+      "noun.state": 3,
+      "adj.all": 12,
+      "adj.pert": 2
+    },
+    "celestial_nocturnal": {
+      "noun.phenomenon": 12,
+      "noun.object": 9,
+      "noun.shape": 1,
+      "noun.time": 5,
+      "noun.location": 6,
+      "adj.pert": 3,
+      "adj.all": 12
+    },
+    "nocturnal_creatures": {
+      "noun.animal": 33,
+      "adj.all": 12,
+      "adj.pert": 2
+    },
+    "botanical_decay": {
+      "noun.plant": 28,
+      "noun.artifact": 5,
+      "adj.all": 15
+    },
+    "antique_textiles_garments": {
+      "noun.artifact": 33,
+      "noun.substance": 1,
+      "adj.all": 14
+    },
+    "relics_mementos": {
+      "noun.communication": 5,
+      "noun.artifact": 29,
+      "adj.pert": 2,
+      "adj.all": 12
+    },
+    "grief_longing_remembrance": {
+      "noun.state": 3,
+      "noun.cognition": 7,
+      "noun.feeling": 14,
+      "noun.communication": 4,
+      "noun.act": 5,
+      "adj.all": 15
+    },
+    "time_age_decay": {
+      "noun.time": 13,
+      "noun.artifact": 14,
+      "noun.state": 4,
+      "noun.substance": 1,
+      "noun.attribute": 1,
+      "adj.all": 14
+    },
+    "tenderness_vulnerability": {
+      "noun.person": 11,
+      "noun.act": 2,
+      "noun.feeling": 2,
+      "noun.artifact": 9,
+      "noun.state": 6,
+      "noun.time": 1,
+      "noun.communication": 1,
+      "noun.body": 1,
+      "adj.all": 14
+    },
+    "materials_light_weather": {
+      "noun.substance": 21,
+      "noun.phenomenon": 3,
+      "noun.artifact": 9,
+      "adj.all": 14,
+      "adj.pert": 1
+    },
+    "spiritual_uncertainty": {
+      "noun.state": 6,
+      "noun.time": 1,
+      "noun.cognition": 9,
+      "noun.person": 8,
+      "noun.communication": 1,
+      "noun.act": 6,
+      "noun.feeling": 2,
+      "adj.all": 13,
+      "adj.pert": 1
+    }
+  },
+  "licenses": {
+    "matches_pinned_notices": {
+      "oewn": [
+        "licenses/OEWN_LICENSE.md"
+      ],
+      "princeton": [
+        "licenses/WNDB_License.txt"
+      ],
+      "citation": [],
+      "cmudict": [
+        "licenses/CMUDICT_LICENSE.txt"
+      ]
+    },
+    "supplied": [
+      "licenses/CMUDICT_LICENSE.txt",
+      "licenses/OEWN_LICENSE.md",
+      "licenses/WNDB_License.txt"
+    ]
+  },
+  "package_manifest": {
+    "manifest": "MANIFEST.sha256",
+    "files_checked": 19,
+    "mismatches": []
+  },
+  "findings": {
+    "graph_failures": []
+  },
+  "sample": [
+    {
+      "entry": "reliquary",
+      "class": "noun",
+      "territory": "ecclesiastical_architecture"
+    },
+    {
+      "entry": "sexton",
+      "class": "noun",
+      "territory": "funerary_objects_occupations"
+    },
+    {
+      "entry": "mourning ring",
+      "class": "noun",
+      "territory": "mourning_customs"
+    },
+    {
+      "entry": "mastaba",
+      "class": "noun",
+      "territory": "funerary_objects_occupations"
+    },
+    {
+      "entry": "rood screen",
+      "class": "noun",
+      "territory": "ecclesiastical_architecture"
+    },
+    {
+      "entry": "thurible",
+      "class": "noun",
+      "territory": "ritual_devotion"
+    },
+    {
+      "entry": "palimpsest",
+      "class": "noun",
+      "territory": "medieval_artifacts_conflict"
+    },
+    {
+      "entry": "calvaria",
+      "class": "noun",
+      "territory": "anatomy_antiquated_medicine"
+    },
+    {
+      "entry": "laudanum",
+      "class": "noun",
+      "territory": "apothecary_remedies"
+    },
+    {
+      "entry": "potter's field",
+      "class": "noun",
+      "territory": "cemetery_landscape"
+    },
+    {
+      "entry": "baluster",
+      "class": "noun",
+      "territory": "decaying_grandeur_estates"
+    },
+    {
+      "entry": "epithalamium",
+      "class": "noun",
+      "territory": "dark_romantic_literature"
+    },
+    {
+      "entry": "nadir",
+      "class": "noun",
+      "territory": "celestial_nocturnal"
+    },
+    {
+      "entry": "chuck-will's-widow",
+      "class": "noun",
+      "territory": "nocturnal_creatures"
+    },
+    {
+      "entry": "adder's tongue",
+      "class": "noun",
+      "territory": "botanical_decay"
+    },
+    {
+      "entry": "gauze",
+      "class": "noun",
+      "territory": "antique_textiles_garments"
+    },
+    {
+      "entry": "daguerreotype",
+      "class": "noun",
+      "territory": "relics_mementos"
+    },
+    {
+      "entry": "autumn years",
+      "class": "noun",
+      "territory": "time_age_decay"
+    },
+    {
+      "entry": "foundling",
+      "class": "noun",
+      "territory": "tenderness_vulnerability"
+    },
+    {
+      "entry": "mother-of-pearl",
+      "class": "noun",
+      "territory": "materials_light_weather"
+    },
+    {
+      "entry": "cenotaph",
+      "class": "noun",
+      "territory": "cemetery_landscape"
+    },
+    {
+      "entry": "ossuary",
+      "class": "noun",
+      "territory": "cemetery_landscape"
+    },
+    {
+      "entry": "vellum",
+      "class": "noun",
+      "territory": "medieval_artifacts_conflict"
+    },
+    {
+      "entry": "candelabrum",
+      "class": "noun",
+      "territory": "decaying_grandeur_estates"
+    },
+    {
+      "entry": "sphagnum",
+      "class": "noun",
+      "territory": "cemetery_landscape"
+    },
+    {
+      "entry": "sepulchral",
+      "class": "adjective",
+      "territory": "funerary_objects_occupations"
+    },
+    {
+      "entry": "funereal",
+      "class": "adjective",
+      "territory": "mourning_customs"
+    },
+    {
+      "entry": "votive",
+      "class": "adjective",
+      "territory": "ritual_devotion"
+    },
+    {
+      "entry": "uncanny",
+      "class": "adjective",
+      "territory": "superstition_folklore_occult"
+    },
+    {
+      "entry": "heraldic",
+      "class": "adjective",
+      "territory": "medieval_artifacts_conflict"
+    },
+    {
+      "entry": "pallid",
+      "class": "adjective",
+      "territory": "anatomy_antiquated_medicine"
+    },
+    {
+      "entry": "bitter",
+      "class": "adjective",
+      "territory": "apothecary_remedies"
+    },
+    {
+      "entry": "mossy",
+      "class": "adjective",
+      "territory": "cemetery_landscape"
+    },
+    {
+      "entry": "derelict",
+      "class": "adjective",
+      "territory": "decaying_grandeur_estates"
+    },
+    {
+      "entry": "elegiac",
+      "class": "adjective",
+      "territory": "mourning_customs"
+    },
+    {
+      "entry": "crepuscular",
+      "class": "adjective",
+      "territory": "celestial_nocturnal"
+    },
+    {
+      "entry": "nocturnal",
+      "class": "adjective",
+      "territory": "celestial_nocturnal"
+    },
+    {
+      "entry": "withered",
+      "class": "adjective",
+      "territory": "botanical_decay"
+    },
+    {
+      "entry": "gauzy",
+      "class": "adjective",
+      "territory": "antique_textiles_garments"
+    },
+    {
+      "entry": "weathered",
+      "class": "adjective",
+      "territory": "cemetery_landscape"
+    },
+    {
+      "entry": "wistful",
+      "class": "adjective",
+      "territory": "mourning_customs"
+    },
+    {
+      "entry": "ephemeral",
+      "class": "adjective",
+      "territory": "time_age_decay"
+    },
+    {
+      "entry": "fragile",
+      "class": "adjective",
+      "territory": "tenderness_vulnerability"
+    },
+    {
+      "entry": "sublunar",
+      "class": "adjective",
+      "territory": "spiritual_uncertainty"
+    },
+    {
+      "entry": "achromatic",
+      "class": "adjective",
+      "territory": "materials_light_weather"
+    },
+    {
+      "entry": "contrite",
+      "class": "adjective",
+      "territory": "ritual_devotion"
+    },
+    {
+      "entry": "unworldly",
+      "class": "adjective",
+      "territory": "ecclesiastical_architecture"
+    },
+    {
+      "entry": "starlit",
+      "class": "adjective",
+      "territory": "celestial_nocturnal"
+    },
+    {
+      "entry": "threadbare",
+      "class": "adjective",
+      "territory": "antique_textiles_garments"
+    },
+    {
+      "entry": "ashen",
+      "class": "adjective",
+      "territory": "materials_light_weather"
+    }
+  ],
+  "archive_sha256": "f96444b1995e754b19041f7ba329d48d175650e3edba71aa0a20bb0e98492ae2",
+  "prompt_sha256": "cf924f8969c883bcc0c366a7a0d78a97b38620a72778202a127ae8fa059ef3df",
+  "wordnet_sha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+  "cmudict_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+}

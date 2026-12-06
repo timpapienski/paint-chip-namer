@@ -1,0 +1,40 @@
+{
+  "ai_generated_vocabulary_additions": 0,
+  "categories": {
+    "affection_and_companionship": 167,
+    "belonging_and_community": 167,
+    "childhood_and_discovery": 167,
+    "family_and_domestic_life": 167,
+    "nostalgia_and_cultural_memory": 166,
+    "sensory_experience": 166
+  },
+  "discovery": {
+    "direct_seed_matching": 771,
+    "direct_seed_percentage": 77.1,
+    "lexical_graph_exploration": 229,
+    "lexical_graph_percentage": 22.9,
+    "relations": {
+      "direct_seed": 771,
+      "hyponym": 10,
+      "mero_part": 8,
+      "similar": 42,
+      "synonym": 169
+    }
+  },
+  "form": {
+    "multiword_entries": 247,
+    "multiword_percentage": 24.7
+  },
+  "modifiers": 300,
+  "nouns": 700,
+  "phonetics": {
+    "coverage_percentage": 64.2,
+    "exact_cmudict_entries": 642,
+    "missing_cmudict_entries": 358,
+    "modifier_coverage_percentage": 78.33,
+    "noun_coverage_percentage": 58.14,
+    "synthesized_pronunciations": 0
+  },
+  "total": 1000,
+  "unique_terms_within_pool": 1000
+}

@@ -1,0 +1,103 @@
+{
+  "total": 1000,
+  "pos": {
+    "noun": 700,
+    "adjective": 300
+  },
+  "uniqueSurfaceForms": 1000,
+  "discovery": {
+    "seed": 828,
+    "graph": 172,
+    "seedProportion": 0.828,
+    "graphProportion": 0.172
+  },
+  "phonetics": {
+    "available": 665,
+    "missing": 335,
+    "coverage": 0.665,
+    "byPos": {
+      "noun": {
+        "available": 443,
+        "total": 700,
+        "coverage": 0.6329
+      },
+      "adjective": {
+        "available": 222,
+        "total": 300,
+        "coverage": 0.74
+      }
+    },
+    "withAlternativePronunciations": 50
+  },
+  "multiwordEntries": 134,
+  "territories": {
+    "noun": {
+      "mourning_customs": 34,
+      "funerary_objects_occupations": 34,
+      "ecclesiastical_architecture": 34,
+      "ritual_devotion": 34,
+      "superstition_folklore_occult": 33,
+      "medieval_artifacts_conflict": 33,
+      "anatomy_antiquated_medicine": 33,
+      "apothecary_remedies": 33,
+      "cemetery_landscape": 34,
+      "decaying_grandeur_estates": 33,
+      "dark_romantic_literature": 33,
+      "celestial_nocturnal": 33,
+      "nocturnal_creatures": 33,
+      "botanical_decay": 33,
+      "antique_textiles_garments": 34,
+      "relics_mementos": 34,
+      "grief_longing_remembrance": 33,
+      "time_age_decay": 33,
+      "tenderness_vulnerability": 33,
+      "materials_light_weather": 33,
+      "spiritual_uncertainty": 33
+    },
+    "adjective": {
+      "mourning_customs": 15,
+      "funerary_objects_occupations": 14,
+      "ecclesiastical_architecture": 14,
+      "ritual_devotion": 14,
+      "superstition_folklore_occult": 14,
+      "medieval_artifacts_conflict": 14,
+      "anatomy_antiquated_medicine": 14,
+      "apothecary_remedies": 14,
+      "cemetery_landscape": 14,
+      "decaying_grandeur_estates": 15,
+      "dark_romantic_literature": 14,
+      "celestial_nocturnal": 15,
+      "nocturnal_creatures": 14,
+      "botanical_decay": 15,
+      "antique_textiles_garments": 14,
+      "relics_mementos": 14,
+      "grief_longing_remembrance": 15,
+      "time_age_decay": 14,
+      "tenderness_vulnerability": 14,
+      "materials_light_weather": 15,
+      "spiritual_uncertainty": 14
+    }
+  },
+  "sources": {
+    "openEnglishWordNet": {
+      "name": "Open English WordNet",
+      "version": "2025 Edition",
+      "tag": "2025-edition",
+      "commit": "dc343f2683279ecbb13fab4e2fd778d7b162d287",
+      "repositoryUrl": "https://github.com/globalwordnet/english-wordnet",
+      "websiteUrl": "https://en-word.net/",
+      "license": "CC BY 4.0 plus underlying Princeton WordNet license",
+      "archiveSha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd"
+    },
+    "cmudict": {
+      "name": "Carnegie Mellon Pronouncing Dictionary",
+      "distribution": "cmudict Python package",
+      "distributionVersion": "1.1.3",
+      "repositoryUrl": "https://github.com/cmusphinx/cmudict",
+      "packageUrl": "https://pypi.org/project/cmudict/1.1.3/",
+      "dataLicense": "Carnegie Mellon University CMUdict license",
+      "cmudictDictSha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "licenseSha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "source-validated candidates; provisional editorial/interchange acceptance",
+  "unique_entries": 1000,
+  "grammatical_classes": {
+    "noun": 1000
+  },
+  "semantic_territories": {
+    "Architecture and inhabited environments": 75,
+    "Bureaucracy and institutions": 71,
+    "Childhood and education": 60,
+    "Clothing and possessions": 68,
+    "Commerce and employment": 72,
+    "Communication and technology": 74,
+    "Domestic life": 65,
+    "Food and hospitality": 70,
+    "Human relationships and social circumstances": 59,
+    "Miscellaneous human artifacts": 66,
+    "Nature and living things": 61,
+    "Public life": 66,
+    "Recreation and culture": 67,
+    "Time change and life events": 63,
+    "Travel and transportation": 63
+  },
+  "discovery_methods": {
+    "direct_seed": 639,
+    "graph_discovery": 361
+  },
+  "phonetic_coverage": 896,
+  "alternative_pronunciation_coverage": 92,
+  "wordnet_normalized_noun_index_size": 97618,
+  "wordnet_noun_synsets": 71864,
+  "source_graph_relation_counts": {
+    "hypernym": 74224,
+    "mero_part": 5387,
+    "mero_substance": 825,
+    "domain_topic": 3950,
+    "exemplifies": 1243,
+    "mero_member": 723,
+    "also": 12
+  },
+  "graph_path_visits_by_territory": {
+    "Domestic life": 1878,
+    "Childhood and education": 1620,
+    "Public life": 1002,
+    "Commerce and employment": 2383,
+    "Bureaucracy and institutions": 2333,
+    "Clothing and possessions": 2429,
+    "Food and hospitality": 4496,
+    "Travel and transportation": 2163,
+    "Recreation and culture": 2428,
+    "Architecture and inhabited environments": 3775,
+    "Nature and living things": 5001,
+    "Communication and technology": 4551,
+    "Human relationships and social circumstances": 6150,
+    "Time change and life events": 1794,
+    "Miscellaneous human artifacts": 8781
+  },
+  "graph_candidate_counts_by_territory": {
+    "Domestic life": 1680,
+    "Childhood and education": 1463,
+    "Public life": 1136,
+    "Commerce and employment": 2034,
+    "Bureaucracy and institutions": 1473,
+    "Clothing and possessions": 1435,
+    "Food and hospitality": 2464,
+    "Travel and transportation": 1852,
+    "Recreation and culture": 2222,
+    "Architecture and inhabited environments": 1641,
+    "Nature and living things": 4151,
+    "Communication and technology": 2015,
+    "Human relationships and social circumstances": 2970,
+    "Time change and life events": 1711,
+    "Miscellaneous human artifacts": 4907
+  },
+  "direct_seed_search_misses": 56,
+  "selection_rejections": {
+    "redundant selected synset": 60,
+    "not in verified graph pool": 2,
+    "normalized duplicate": 18,
+    "generic graph anchor": 32,
+    "spelling or close lexical variant": 2
+  },
+  "source_fingerprints": {
+    "wordnet_archive_sha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+    "wordnet_archive_comment": "dc343f2683279ecbb13fab4e2fd778d7b162d287",
+    "cmudict_version": "1.1.3",
+    "cmudict_dictionary_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+  }
+}
