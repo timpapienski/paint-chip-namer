@@ -32,7 +32,7 @@ export function extractTraditional(source) {
   return evaluate(instrumented).tables;
 }
 
-export function verifyTraditional(source, vocabulary, allColors = false) {
+export function verifyTraditional(source, vocabulary, allColors = false, releaseNamer) {
   assert.deepEqual(vocabulary, extractTraditional(source), "The extracted tables must exactly match the inline tables");
   const start = source.indexOf(tableStart);
   const end = source.indexOf(algorithmStart);
@@ -40,7 +40,7 @@ export function verifyTraditional(source, vocabulary, allColors = false) {
   const replaced = source.slice(0, start) +
     "  const { anchors, neutralNames, colorNames } = traditionalVocabulary;\n\n" + source.slice(end);
   const original = evaluate(source).paintChipNamer;
-  const extracted = evaluate(replaced, vocabulary).paintChipNamer;
+  const generateName = releaseNamer ?? evaluate(replaced, vocabulary).paintChipNamer.generatePaintName;
   const colors = allColors ? hexBytes : hexBytes.filter((_, value) => value % 17 === 0);
   let checked = 0;
   for (const red of colors) {
@@ -48,7 +48,7 @@ export function verifyTraditional(source, vocabulary, allColors = false) {
       for (const blue of colors) {
         const hex = "#" + red + green + blue;
         const expected = original.generatePaintName(hex);
-        const actual = extracted.generatePaintName(hex);
+        const actual = generateName(hex);
         if (actual !== expected) assert.equal(actual, expected, `Traditional output for ${hex}`);
         checked++;
       }
@@ -56,12 +56,12 @@ export function verifyTraditional(source, vocabulary, allColors = false) {
   }
   for (const [hex, name] of Object.entries(vocabulary.anchors)) {
     assert.equal(original.generatePaintName(hex), name, `Baseline anchor ${hex}`);
-    assert.equal(extracted.generatePaintName(hex), name, `JSON anchor ${hex}`);
-    assert.equal(extracted.generatePaintName(`  ${hex.slice(1).toLowerCase()}  `), name, `Normalized anchor ${hex}`);
+    assert.equal(generateName(hex), name, `JSON anchor ${hex}`);
+    assert.equal(generateName(`  ${hex.slice(1).toLowerCase()}  `), name, `Normalized anchor ${hex}`);
   }
   for (const invalid of ["", "#ABC", "zzzzzz", "#1234567"]) {
     assert.throws(() => original.generatePaintName(invalid), /Invalid hex color/);
-    assert.throws(() => extracted.generatePaintName(invalid), /Invalid hex color/);
+    assert.throws(() => generateName(invalid), /Invalid hex color/);
   }
   return checked;
 }

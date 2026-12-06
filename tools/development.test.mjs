@@ -5,8 +5,9 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { runInNewContext } from "node:vm";
+import { createExperimentalNamer, createTraditionalNamer, getColorTraits, lexicalKey, vocabularyBundleVersion, vocabularyDirectory } from "../naming.mjs";
 import { convertVocabulary } from "./convert-vocabulary.mjs";
-import { collectTrace } from "./trace-name.mjs";
+import { collectTrace, createTraceGenerator } from "./trace-name.mjs";
 import { extractTraditional, readTaggedScript, verifyTraditional } from "./extract-traditional.mjs";
 
 const read = (relativePath, encoding) => readFile(new URL(relativePath, import.meta.url), encoding);
@@ -64,6 +65,24 @@ test("Traditional JSON preserves the tagged vocabulary, ordering and naming beha
   assert.equal(verifyTraditional(source, JSON.parse(json)), 4096);
 });
 
+test("frozen vocabulary files match the signed-off preflight hashes", async () => {
+  const proof = await readJson("../vocabulary/review/v1.1-acquisition-review/accepted/frozen-bundle-proof.json");
+  assert.equal(vocabularyBundleVersion, proof.bundleVersion);
+  for (const [file, expected] of Object.entries(proof.files)) {
+    const bytes = await readFile(new URL(file, vocabularyDirectory));
+    assert.equal(bytes.length, expected.bytes, file);
+    assert.equal(createHash("sha256").update(bytes).digest("hex"), expected.sha256, file);
+  }
+});
+
+test("v1.1 Traditional matches the tagged naming implementation", async t => {
+  const vocabulary = JSON.parse(await readFile(new URL("traditional.json", vocabularyDirectory), "utf8"));
+  const exhaustive = process.env.PAINT_FICTION_EXHAUSTIVE === "1";
+  const compared = verifyTraditional(readTaggedScript(), vocabulary, exhaustive, createTraditionalNamer(vocabulary));
+  assert.equal(compared, exhaustive ? 16_777_216 : 4_096);
+  t.diagnostic(`${compared.toLocaleString("en-US")} RGB colors compared with zero mismatches`);
+});
+
 test("Grunge conversion is stable and keeps adjuncts and pronunciation variants", async () => {
   const source = "../vocabulary/source/grunge/";
   const records = await readJson(source + "grunge_vocabulary.json");
@@ -114,5 +133,104 @@ test("experimental diagnostics reject identical lexical entries", async () => {
       semanticPairing: "dimensional+dimensional", modifier: " back  yard ", noun: "Back Yard",
       requestedPhoneticPreference, phoneticOutcome, name: "Back Yard Back Yard", vocabularyBundleVersion: "fixture-1",
     })), /must use distinct words/);
+  }
+});
+
+test("all four experimental generators honor roles, phonetics, seed normalization and release weights", async t => {
+  const readBank = async name => JSON.parse(await readFile(new URL(`${name}.json`, vocabularyDirectory), "utf8"));
+  const shared = await readBank("shared");
+  const pairings = ["perceptual+dimensional", "dimensional+dimensional", "dimensional+associative"];
+  const preferences = ["unrestricted", "alliteration", "exact-rhyme"];
+  const hasMatch = (modifier, noun, key) => (modifier[key] ?? []).some(value => noun[key]?.includes(value));
+
+  for (const dimension of ["grunge", "goth", "oxytocin", "steam-punk"]) {
+    const bank = await readBank(dimension);
+    const generateTrace = await createTraceGenerator(dimension);
+    const replay = createExperimentalNamer(bank, shared);
+    const indexed = new Map();
+    const locateWord = (pool, text) => {
+      if (!indexed.has(pool)) indexed.set(pool, new Map(pool.map(word => [word.text, word])));
+      return indexed.get(pool).get(text);
+    };
+    const pairingCounts = [0, 0, 0];
+    const preferenceCounts = [0, 0, 0];
+    const outcomes = { unrestricted: 0, satisfied: 0, fallback: 0 };
+    const satisfied = new Set();
+    let colors = 0;
+
+    for (let rgb = 0; rgb <= 0xffffff; rgb += 4093) {
+      const color = `#${rgb.toString(16).toUpperCase().padStart(6, "0")}`;
+      const trace = generateTrace({ color });
+      const { semanticPairing, requestedPhoneticPreference, phoneticOutcome } = await collectTrace(color, dimension, () => trace);
+      assert.deepEqual(trace, { ...replay(`  ${color.slice(1).toLowerCase()}  `), vocabularyBundleVersion });
+
+      const { family, mood } = getColorTraits(color);
+      const modifiers = semanticPairing === pairings[0] ? shared.perceptualModifiers[`${family}:${mood}`] : bank.modifiers;
+      const nouns = semanticPairing === pairings[2] ? shared.associativeNouns : bank.nouns;
+      const modifier = locateWord(modifiers, trace.modifier);
+      const noun = locateWord(nouns, trace.noun);
+      assert(modifier && noun, `${dimension} ${color} used a word outside its selected role`);
+      const key = requestedPhoneticPreference === "alliteration" ? "initial" : "rhyme";
+      if (phoneticOutcome === "satisfied") {
+        assert(hasMatch(modifier, noun, key), `${dimension} ${color} did not satisfy ${requestedPhoneticPreference}`);
+        satisfied.add(requestedPhoneticPreference);
+      } else if (phoneticOutcome === "fallback") {
+        assert(!modifiers.some(a => nouns.some(b => lexicalKey(a.text) !== lexicalKey(b.text) && hasMatch(a, b, key))),
+          `${dimension} ${color} fell back despite an eligible match`);
+      }
+
+      pairingCounts[pairings.indexOf(semanticPairing)]++;
+      preferenceCounts[preferences.indexOf(requestedPhoneticPreference)]++;
+      outcomes[phoneticOutcome]++;
+      colors++;
+    }
+
+    for (const [counts, weights] of [[pairingCounts, [0.35, 0.45, 0.20]], [preferenceCounts, [0.65, 0.25, 0.10]]]) {
+      counts.forEach((count, index) => assert(Math.abs(count / colors - weights[index]) < 0.025, `${dimension} weights: ${counts}`));
+    }
+    assert.deepEqual(satisfied, new Set(["alliteration", "exact-rhyme"]), dimension);
+    if (dimension === "grunge") assert(outcomes.fallback > 0, "Expected an exact-rhyme fallback in the frozen bank");
+    t.diagnostic(`${dimension}: ${colors} colors, pairings ${pairingCounts.join("/")}, requests ${preferenceCounts.join("/")}, outcomes ${JSON.stringify(outcomes)}`);
+  }
+});
+
+test("generator excludes normalized duplicates from unrestricted, matching and fallback picks", () => {
+  const modifier = { text: "CAFE\u0301   DOOR", initial: ["S", "K"], rhyme: ["OO"] };
+  const duplicate = { text: " café door ", initial: ["K"], rhyme: ["OO"] };
+  const missingPhonetics = { text: "bucket" };
+  const alternative = { text: "candle", initial: ["K"] };
+  const generate = nouns => createExperimentalNamer({ id: "grunge", modifiers: [modifier], nouns }, {});
+  const unrestricted = generate([duplicate, missingPhonetics])("#2E86AB");
+  assert.equal(unrestricted.phoneticOutcome, "unrestricted");
+  assert.equal(unrestricted.noun, "bucket");
+
+  const alliteration = generate([duplicate, missingPhonetics, alternative])("#000002");
+  assert.equal(alliteration.requestedPhoneticPreference, "alliteration");
+  assert.equal(alliteration.phoneticOutcome, "satisfied");
+  assert.equal(alliteration.noun, "candle");
+
+  const rhyme = generate([duplicate, missingPhonetics])("#FFAD42");
+  assert.equal(rhyme.requestedPhoneticPreference, "exact-rhyme");
+  assert.equal(rhyme.phoneticOutcome, "fallback");
+  assert.equal(rhyme.semanticPairing, "dimensional+dimensional");
+  assert.equal(rhyme.noun, "bucket");
+});
+
+test("perceptual lookup prefers the exact bucket, then family, then the dimensional pairing", () => {
+  const color = "#CBF9BA";
+  const { family, mood } = getColorTraits(color);
+  const bucket = `${family}:${mood}`;
+  const bank = { id: "grunge", modifiers: [{ text: "smudged" }], nouns: [{ text: "grease" }] };
+  const exact = [{ text: "washed" }];
+  const generic = [{ text: "pale" }];
+  for (const [perceptualModifiers, pairing, modifier] of [
+    [{ [bucket]: exact, [family]: generic }, "perceptual+dimensional", "washed"],
+    [{ [bucket]: [], [family]: generic }, "perceptual+dimensional", "pale"],
+    [{}, "dimensional+dimensional", "smudged"],
+  ]) {
+    const result = createExperimentalNamer(bank, { perceptualModifiers })(color);
+    assert.equal(result.semanticPairing, pairing);
+    assert.equal(result.modifier, modifier);
+    assert.equal(result.noun, "grease");
   }
 });

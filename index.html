@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Paint Chip Namer</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <script type="module" src="script.js"></script>
   </head>
   <body>
     <main class="app-shell">
@@ -25,7 +25,16 @@
           <output id="hexValue" for="colorPicker">#FFAD42</output>
         </div>
 
-        <button id="nameButton" type="button">Name the Color</button>
+        <div class="dimension-row">
+          <label for="dimensionPicker">Dimension</label>
+          <select id="dimensionPicker">
+            <option value="traditional">Traditional</option>
+            <option value="grunge">Grunge</option>
+            <option value="goth">Goth</option>
+            <option value="oxytocin">Oxytocin</option>
+            <option value="steam-punk">Steam Punk</option>
+          </select>
+        </div>
       </section>
 
       <section class="chip-panel" aria-label="Paint chip">

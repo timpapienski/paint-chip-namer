@@ -19,7 +19,7 @@ The generated `grunge-review-1` directory is an immutable single-dimension revie
 
 ## Name diagnostics
 
-The CLI runs outside the browser. It can trace the tagged Traditional behavior now. A future generator adapter can be passed as the third argument and must export `generateTrace({ color, dimension })`. It returns `semanticPairing`, `requestedPhoneticPreference`, `phoneticOutcome`, `name`, and `vocabularyBundleVersion` from the same selection call. Experimental adapters also supply the selected `modifier` and `noun` for validation. The harness adds the input color and dimension to the output. Fixtures verify the response contract for satisfied, fallback, and unrestricted outcomes while the experimental generator is pending.
+The CLI runs outside the browser and traces all five dimensions using the release generator and frozen banks. An optional adapter passed as the third argument must export `generateTrace({ color, dimension })`. It returns `semanticPairing`, `requestedPhoneticPreference`, `phoneticOutcome`, `name`, and `vocabularyBundleVersion` from the same selection call. Experimental adapters also supply the selected `modifier` and `noun` for validation. The harness adds the input color and dimension to the output. See the [release acceptance results](../docs/acceptance.md) for the actual generator checks.
 
 Pairing values are `perceptual+dimensional`, `dimensional+dimensional`, and `dimensional+associative`. The requested preference is `unrestricted`, `alliteration`, or `exact-rhyme`. Constrained outcomes are `satisfied` or `fallback`. An unrestricted request reports `unrestricted`. The Traditional trace reports pairing `traditional`, a null phonetic request, and outcome `not-applicable`.
 

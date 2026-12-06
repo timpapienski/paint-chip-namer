@@ -1,14 +1,11 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
+import { createExperimentalNamer, createTraditionalNamer, lexicalKey, vocabularyBundleVersion, vocabularyDirectory } from "../naming.mjs";
 
 const pairings = ["perceptual+dimensional", "dimensional+dimensional", "dimensional+associative"];
 const preferences = ["unrestricted", "alliteration", "exact-rhyme"];
-
-function lexicalKey(word) {
-  assert(typeof word === "string" && word.trim(), "Missing selected modifier or noun");
-  return word.normalize("NFC").trim().replace(/\s+/gu, " ").toLowerCase();
-}
 
 export async function collectTrace(hex, dimension, generateTrace) {
   assert(/^#?[0-9a-f]{6}$/i.test(hex), "Expected a six-digit hex color");
@@ -23,6 +20,7 @@ export async function collectTrace(hex, dimension, generateTrace) {
     assert.equal(requestedPhoneticPreference, null);
     assert.equal(phoneticOutcome, "not-applicable");
   } else {
+    assert([trace.modifier, trace.noun].every(word => typeof word === "string" && word.trim()), "Missing selected modifier or noun");
     assert.notEqual(lexicalKey(trace.modifier), lexicalKey(trace.noun), "Experimental pairings must use distinct words");
     assert(pairings.includes(semanticPairing), "Unknown semantic pairing");
     assert(preferences.includes(requestedPhoneticPreference), "Unknown phonetic preference");
@@ -32,22 +30,30 @@ export async function collectTrace(hex, dimension, generateTrace) {
   return { color, dimension, semanticPairing, requestedPhoneticPreference, phoneticOutcome, name, vocabularyBundleVersion };
 }
 
-async function baselineTrace({ color, dimension }) {
-  assert.equal(dimension, "traditional", "Experimental dimensions require a generator adapter");
-  await import("../script.js");
-  return {
-    semanticPairing: "traditional",
-    requestedPhoneticPreference: null,
-    phoneticOutcome: "not-applicable",
-    name: globalThis.paintChipNamer.generatePaintName(color),
-    vocabularyBundleVersion: "v1.0.0-inline",
-  };
+const readBank = async name => JSON.parse(await readFile(new URL(`${name}.json`, vocabularyDirectory), "utf8"));
+
+export async function createTraceGenerator(dimension) {
+  assert(["traditional", "grunge", "goth", "oxytocin", "steam-punk"].includes(dimension), `Unknown dimension: ${dimension}`);
+  if (dimension === "traditional") {
+    const generate = createTraditionalNamer(await readBank(dimension));
+    return ({ color }) => ({
+      semanticPairing: "traditional",
+      requestedPhoneticPreference: null,
+      phoneticOutcome: "not-applicable",
+      name: generate(color),
+      vocabularyBundleVersion,
+    });
+  }
+
+  const [bank, shared] = await Promise.all([readBank(dimension), readBank("shared")]);
+  const generate = createExperimentalNamer(bank, shared);
+  return ({ color }) => ({ ...generate(color), vocabularyBundleVersion });
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const [hex, dimension, adapter] = process.argv.slice(2);
-  assert(hex && dimension, 'Usage: node tools/trace-name.mjs "#808080" traditional [adapter.mjs]');
-  const generateTrace = adapter ? (await import(pathToFileURL(resolve(adapter)).href)).generateTrace : baselineTrace;
+  assert(hex && dimension, 'Usage: node tools/trace-name.mjs "#808080" grunge [adapter.mjs]');
+  const generateTrace = adapter ? (await import(pathToFileURL(resolve(adapter)).href)).generateTrace : await createTraceGenerator(dimension);
   assert.equal(typeof generateTrace, "function", "The adapter must export generateTrace");
   console.log(JSON.stringify(await collectTrace(hex, dimension, generateTrace), null, 2));
 }

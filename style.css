@@ -124,10 +124,19 @@ output {
   font-weight: 800;
 }
 
-button {
-  width: 100%;
-  min-height: 52px;
+.dimension-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   margin-top: 8px;
+}
+
+.dimension-row select {
+  width: min(100%, 180px);
+  min-width: 0;
+  min-height: 52px;
+  padding-inline: 12px;
   border: 0;
   border-radius: 8px;
   color: #ffffff;
@@ -135,15 +144,14 @@ button {
   font: inherit;
   font-weight: 800;
   cursor: pointer;
-  transition: background 160ms ease, transform 160ms ease;
+  transition: background 160ms ease;
 }
 
-button:hover {
+.dimension-row select:hover {
   background: var(--button-hover);
-  transform: translateY(-1px);
 }
 
-button:focus-visible,
+.dimension-row select:focus-visible,
 input[type="color"]:focus-visible {
   outline: 3px solid rgba(15, 118, 110, 0.35);
   outline-offset: 3px;
@@ -229,9 +237,12 @@ input[type="color"]:focus-visible {
     font-size: 0.95rem;
   }
 
-  button {
-    min-height: 44px;
+  .dimension-row {
     margin-top: 2px;
+  }
+
+  .dimension-row select {
+    min-height: 44px;
   }
 
   .chip-panel {
