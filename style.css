@@ -7,7 +7,6 @@
   --line: #dad7ce;
   --button: #243b53;
   --button-hover: #1b2d40;
-  --accent: #0f766e;
   --shadow: 0 18px 42px rgba(25, 28, 33, 0.14);
 }
 
@@ -52,20 +51,6 @@ body {
   align-content: start;
   gap: 22px;
   padding: clamp(22px, 4vw, 34px);
-}
-
-.heading-row {
-  display: grid;
-  gap: 8px;
-}
-
-.eyebrow {
-  margin: 0;
-  color: var(--accent);
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0;
-  text-transform: uppercase;
 }
 
 h1 {
@@ -207,14 +192,6 @@ input[type="color"]:focus-visible {
   .tool-panel {
     gap: 12px;
     padding: 16px;
-  }
-
-  .heading-row {
-    gap: 6px;
-  }
-
-  .eyebrow {
-    font-size: 0.72rem;
   }
 
   h1 {

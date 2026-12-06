@@ -206,7 +206,16 @@ test("static release updates accessible names at desktop and mobile viewports", 
       const markup = await evaluate(`(() => {
         const picker = document.querySelector('#dimensionPicker');
         const result = document.querySelector('#resultName');
+        const panel = document.querySelector('.tool-panel');
+        const heading = document.querySelector('#page-title');
+        const panelGap = parseFloat(getComputedStyle(panel).rowGap);
+        const headingBottom = heading.getBoundingClientRect().bottom;
+        const pickerTop = document.querySelector('.picker-row').getBoundingClientRect().top;
         return {
+          title: document.title,
+          heading: heading.textContent,
+          compactHeading: panel.firstElementChild === heading && !/color counter/i.test(panel.textContent) &&
+            Math.abs(pickerTop - headingBottom - panelGap) < 1,
           ids: Array.from(picker.options, option => option.value),
           labels: Array.from(picker.options, option => option.textContent),
           pickerLabel: picker.labels[0].textContent,
@@ -217,7 +226,11 @@ test("static release updates accessible names at desktop and mobile viewports", 
           diagnosticGlobal: typeof window.paintChipNamer,
         };
       })()`);
-      assert.deepEqual(markup, { ids: dimensions, labels, pickerLabel: "Dimension", colorLabel: "Color", live: "polite", resultCount: 1, oldButton: false, diagnosticGlobal: "undefined" });
+      assert.deepEqual(markup, {
+        title: "Paint Fiction", heading: "Paint Fiction", compactHeading: true,
+        ids: dimensions, labels, pickerLabel: "Dimension", colorLabel: "Color", live: "polite",
+        resultCount: 1, oldButton: false, diagnosticGlobal: "undefined",
+      });
       await checkLayout(width, height, mobile);
 
       if (!mobile) {
