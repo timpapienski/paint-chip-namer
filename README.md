@@ -9,3 +9,5 @@ Open `index.html` in a browser, choose a color, and select **Name the Color**. T
 The three runtime files were extracted byte for byte from `codex-sandbox` commit `bc8fa4672c037da7a34655e31bde908b8abb9da4`, historically labeled “v2.0 mobile responsive, moved to S3 on AWS”. This is the first standalone release of the recovered application.
 
 The original application code is available under the [MIT License](LICENSE).
+
+See the [acceptance methodology and results](docs/acceptance.md) for the exhaustive comparison of all 16,777,216 RGB inputs and the v1.1 acceptance checks.
