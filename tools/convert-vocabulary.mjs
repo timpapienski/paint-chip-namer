@@ -89,7 +89,7 @@ export function convertVocabulary(id, records, counts, nounAdjunctExclusions = [
   return { bank: { id, modifiers, nouns }, summary };
 }
 
-async function writeImmutable(path, value) {
+export async function writeImmutable(path, value) {
   const json = JSON.stringify(value) + "\n";
   try {
     await writeFile(path, json, { flag: "wx" });

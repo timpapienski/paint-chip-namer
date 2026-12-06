@@ -5,6 +5,7 @@ import test from "node:test";
 import { runInNewContext } from "node:vm";
 import { convertVocabulary } from "./convert-vocabulary.mjs";
 import { collectTrace } from "./trace-name.mjs";
+import { extractTraditional, readTaggedScript, verifyTraditional } from "./extract-traditional.mjs";
 
 const read = (relativePath, encoding) => readFile(new URL(relativePath, import.meta.url), encoding);
 const readJson = async path => JSON.parse(await read(path, "utf8"));
@@ -52,6 +53,13 @@ test("baseline bytes and click-to-name behavior match the extracted release", as
   assert.equal(name.textContent, "Pencil Smudge");
 });
 
+test("Traditional JSON preserves the tagged vocabulary, ordering and naming behavior", async () => {
+  const source = readTaggedScript();
+  const json = await read("../vocabulary/runtime/traditional-v1.0.0/traditional.json", "utf8");
+  assert.equal(json, JSON.stringify(extractTraditional(source)) + "\n");
+  assert.equal(verifyTraditional(source, JSON.parse(json)), 4096);
+});
+
 test("Grunge conversion is stable and keeps adjuncts and pronunciation variants", async () => {
   const source = "../vocabulary/source/grunge/";
   const records = await readJson(source + "grunge_vocabulary.json");
@@ -78,17 +86,29 @@ test("Grunge conversion is stable and keeps adjuncts and pronunciation variants"
 
 test("diagnostic emits the input, pairing, requested preference, outcome, name and version", async () => {
   const base = { semanticPairing: "perceptual+dimensional", name: "Dusty Drum", vocabularyBundleVersion: "fixture-1" };
+  const words = { modifier: "Dusty", noun: "Drum" };
   for (const [preference, outcome] of [
     ["unrestricted", "unrestricted"], ["alliteration", "satisfied"], ["exact-rhyme", "fallback"],
   ]) {
     const trace = { ...base, requestedPhoneticPreference: preference, phoneticOutcome: outcome };
     const result = await collectTrace("808080", "grunge", input => {
       assert.deepEqual(input, { color: "#808080", dimension: "grunge" });
-      return trace;
+      return { ...trace, ...words };
     });
     assert.deepEqual(result, { color: "#808080", dimension: "grunge", ...trace });
   }
   await assert.rejects(collectTrace("#808080", "grunge", () => ({
-    ...base, requestedPhoneticPreference: "exact-rhyme", phoneticOutcome: "unrestricted",
+    ...base, ...words, requestedPhoneticPreference: "exact-rhyme", phoneticOutcome: "unrestricted",
   })), /Phonetic outcome/);
+});
+
+test("experimental diagnostics reject identical lexical entries", async () => {
+  for (const [requestedPhoneticPreference, phoneticOutcome] of [
+    ["unrestricted", "unrestricted"], ["alliteration", "satisfied"], ["exact-rhyme", "fallback"],
+  ]) {
+    await assert.rejects(collectTrace("#808080", "grunge", () => ({
+      semanticPairing: "dimensional+dimensional", modifier: " back  yard ", noun: "Back Yard",
+      requestedPhoneticPreference, phoneticOutcome, name: "Back Yard Back Yard", vocabularyBundleVersion: "fixture-1",
+    })), /must use distinct words/);
+  }
 });

@@ -5,6 +5,11 @@ import { pathToFileURL } from "node:url";
 const pairings = ["perceptual+dimensional", "dimensional+dimensional", "dimensional+associative"];
 const preferences = ["unrestricted", "alliteration", "exact-rhyme"];
 
+function lexicalKey(word) {
+  assert(typeof word === "string" && word.trim(), "Missing selected modifier or noun");
+  return word.normalize("NFC").trim().replace(/\s+/gu, " ").toLowerCase();
+}
+
 export async function collectTrace(hex, dimension, generateTrace) {
   assert(/^#?[0-9a-f]{6}$/i.test(hex), "Expected a six-digit hex color");
   const color = "#" + hex.replace(/^#/, "").toUpperCase();
@@ -18,6 +23,7 @@ export async function collectTrace(hex, dimension, generateTrace) {
     assert.equal(requestedPhoneticPreference, null);
     assert.equal(phoneticOutcome, "not-applicable");
   } else {
+    assert.notEqual(lexicalKey(trace.modifier), lexicalKey(trace.noun), "Experimental pairings must use distinct words");
     assert(pairings.includes(semanticPairing), "Unknown semantic pairing");
     assert(preferences.includes(requestedPhoneticPreference), "Unknown phonetic preference");
     const outcomes = requestedPhoneticPreference === "unrestricted" ? ["unrestricted"] : ["satisfied", "fallback"];
