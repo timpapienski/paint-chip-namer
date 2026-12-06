@@ -1,3 +1,5 @@
 index.html -text
 style.css -text
 script.js -text
+vocabulary/source/** -text
+vocabulary/runtime/** -text

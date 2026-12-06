@@ -1,0 +1,30 @@
+{
+  "total": 1000,
+  "categories": {
+    "noun": 700,
+    "adjective": 300
+  },
+  "source_pos": {
+    "n": 700,
+    "a": 300
+  },
+  "territories": {
+    "circumstance": 80,
+    "clothing": 70,
+    "commerce": 85,
+    "domestic": 90,
+    "industry": 110,
+    "institution": 100,
+    "modifiers": 300,
+    "municipal": 85,
+    "obsolete": 80
+  },
+  "exact_pronunciation_entries": 630,
+  "missing_pronunciation_entries": 370,
+  "graph_discoveries": 83,
+  "editorial_seed_matches": 917,
+  "ai_generated_additions": 0,
+  "wordnet_archive_sha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+  "cmudict_data_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "cmudict_package_version": "1.1.3"
+}
