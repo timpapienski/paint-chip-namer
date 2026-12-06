@@ -15,7 +15,7 @@ The converter verifies the supplied record counts, grammatical classes, provenan
 
 The immutable `traditional-v1.0.0/traditional.json` contains the three tables from the tagged baseline. The extraction keeps each list in source order. The parity check compares the original script with the same naming algorithm supplied with parsed JSON, including every RGB color when run with `--all-colors`. The quick test checks a 4,096-color grid and the five anchors.
 
-The generated `grunge-review-1` directory is an immutable single-dimension review bundle. Use a new version directory for any changed output. The release vocabulary bundle will combine the validated Traditional and Grunge banks with the other three experimental dimensions and the shared perceptual and associative pools. Include the applicable notices with the release vocabulary files. This review bundle is for development.
+The generated `grunge-review-1` directory is an immutable single-dimension review bundle. Use a new version directory for any changed output. Traditional, Grunge, and Steam Punk have validated local banks. The release vocabulary bundle also needs Goth, Oxytocin, and the shared perceptual and associative pools. Include the applicable notices with the release vocabulary files. This review bundle is for development.
 
 ## Name diagnostics
 
@@ -31,4 +31,4 @@ The release order is Traditional, Grunge, Goth, Oxytocin, and Steam Punk. Creati
 
 ## Steam Punk acquisition
 
-See the [Steam Punk review records](source/steam-punk/README.md) and [reusable local acquisition tools](../tools/acquisition/README.md).
+Steam Punk is source-validated, editorially accepted, and staged locally as the immutable [steam-punk-1 runtime bank](runtime/steam-punk-1/steam-punk.json). See the [acceptance and reproducibility records](source/steam-punk/README.md) and [reusable local acquisition tools](../tools/acquisition/README.md).
