@@ -1,0 +1,129 @@
+{
+  "approved_edits": {
+    "oxytocin": [
+      {
+        "submitted_entry": "ceramic",
+        "territory": "family_and_domestic_life",
+        "submitted_synsets": [
+          "03026954-a"
+        ],
+        "proposal": "earthen",
+        "verified_synset": "02916363-a",
+        "reason": "Replace the adjective copy of a shared spelling while preserving the original noun and adjective quotas."
+      },
+      {
+        "submitted_entry": "hand-me-down",
+        "territory": "nostalgia_and_cultural_memory",
+        "submitted_synsets": [
+          "01643862-s"
+        ],
+        "proposal": "bygone",
+        "verified_synset": "01733151-s",
+        "reason": "Replace the adjective copy of a shared spelling while preserving the original noun and adjective quotas."
+      },
+      {
+        "submitted_entry": "Frisbee",
+        "territory": "childhood_and_discovery",
+        "submitted_synsets": [
+          "03402783-n"
+        ],
+        "proposal": "discus",
+        "verified_synset": "03211323-n",
+        "reason": "Use the pinned WordNet noun sense for a disk used in throwing competitions; flying disc and flying disk are absent."
+      },
+      {
+        "submitted_entry": "thermos",
+        "territory": "childhood_and_discovery",
+        "submitted_synsets": [
+          "04429862-n"
+        ],
+        "proposal": "vacuum flask",
+        "verified_synset": "04525427-n",
+        "reason": "Use the source-verified generic name for the insulated vessel."
+      }
+    ],
+    "associative": [
+      {
+        "submitted_entry": "thermos",
+        "territory": "Domestic life",
+        "submitted_synsets": [
+          "04429862-n"
+        ],
+        "proposal": "vacuum flask",
+        "verified_synset": "04525427-n",
+        "reason": "Use a verified generic surface form for the domestic object."
+      },
+      {
+        "submitted_entry": "column",
+        "territory": "Architecture and inhabited environments",
+        "submitted_synsets": [
+          "03078578-n"
+        ],
+        "proposal": "colonnade",
+        "verified_synset": "03075164-n",
+        "reason": "Use a specific architectural structure in the place of the submitted chromatography sense."
+      },
+      {
+        "submitted_entry": "form",
+        "territory": "Bureaucracy and institutions",
+        "submitted_synsets": [
+          "06301417-n"
+        ],
+        "proposal": "form",
+        "verified_synset": "06485234-n",
+        "reason": "Use the printed document sense for Bureaucracy and institutions."
+      },
+      {
+        "submitted_entry": "bowl",
+        "territory": "Domestic life",
+        "submitted_synsets": [
+          "02884638-n"
+        ],
+        "proposal": "bowl",
+        "verified_synset": "02884435-n",
+        "reason": "Use the household vessel sense for Domestic life."
+      },
+      {
+        "submitted_entry": "bill",
+        "territory": "Food and hospitality",
+        "submitted_synsets": [
+          "02842193-n"
+        ],
+        "proposal": "corkage",
+        "verified_synset": "13329017-n",
+        "reason": "Use a specific restaurant charge in the place of the submitted cutting-tool sense."
+      },
+      {
+        "submitted_entry": "Host",
+        "territory": "Food and hospitality",
+        "submitted_synsets": [
+          "07698883-n"
+        ],
+        "proposal": "host",
+        "verified_synset": "10206749-n",
+        "reason": "Use the person who welcomes guests sense for Food and hospitality."
+      }
+    ]
+  },
+  "normalizations": {
+    "oxytocin": [
+      "Exact spelling sense keys",
+      "Stress-free rhyme keys from pinned CMUdict"
+    ],
+    "perceptual": [
+      "Pinned-source phonetic key ordering for brooch and misshapen"
+    ]
+  },
+  "creative_acceptance": {
+    "goth": "accepted",
+    "oxytocin": "accepted after approved name corrections",
+    "associative": "accepted after approved edits",
+    "perceptual": "targeted review pending acceptance"
+  },
+  "synonym_policy": "Preserve distinct lexical expressions; semantic overlap alone is not an exclusion.",
+  "source_sha256": {
+    "wordnet_archive": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+    "cmudict_data": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+  },
+  "release_status": "Goth, Oxytocin, and Shared Associative accepted for local staging; Shared Perceptual pending final acceptance"
+}

@@ -29,7 +29,7 @@ function enumerateClassifier() {
   return buckets;
 }
 
-function verifyPerceptual(coverage, data) {
+export function verifyPerceptual(coverage, data) {
   const { bank, summary } = convertVocabulary("perceptual", data.records, data.counts);
   const entries = new Map(bank.modifiers.map(word => [word.text, word]));
   const expected = new Map();
@@ -77,29 +77,26 @@ async function createDrafts(dir, coverage) {
   const inputs = async name => read(join(dir, name + "-normalized.json"));
   const goth = await inputs("goth");
   const oxytocin = await inputs("oxytocin");
-  const oxytocinProposal = await inputs("oxytocin-conditional");
+  const oxytocinRevised = await inputs("oxytocin-revised");
   const associative = await inputs("associative");
   const associativeRevised = await inputs("associative-revised");
-  const associativeProposal = await inputs("associative-conditional");
   const perceptual = await inputs("perceptual");
   const originalOxytocin = () => convertVocabulary("oxytocin", oxytocin.records, oxytocin.counts);
   assert.throws(originalOxytocin, /Duplicate spelling: ceramic/);
   const gothResult = convertVocabulary("goth", goth.records, goth.counts);
-  const oxResult = convertVocabulary("oxytocin", oxytocinProposal.records, oxytocinProposal.counts);
+  const oxResult = convertVocabulary("oxytocin", oxytocinRevised.records, oxytocinRevised.counts);
   const assocResult = convertVocabulary("associative", associative.records, associative.counts);
   const assocRevised = convertVocabulary("associative", associativeRevised.records, associativeRevised.counts);
-  const assocProposal = convertVocabulary("associative", associativeProposal.records, associativeProposal.counts);
   const perception = verifyPerceptual(coverage, perceptual);
   return {
     banks: {
       "goth.json": gothResult.bank,
-      "oxytocin-conditional.json": oxResult.bank,
+      "oxytocin-accepted.json": oxResult.bank,
       "shared.json": { perceptualModifiers: perception.pools, associativeNouns: assocResult.bank.nouns },
       "shared-approved-edits.json": { perceptualModifiers: perception.pools, associativeNouns: assocRevised.bank.nouns },
-      "shared-conditional.json": { perceptualModifiers: perception.pools, associativeNouns: assocProposal.bank.nouns },
     },
-    stats: { goth: gothResult.summary, oxytocinConditional: oxResult.summary, perceptual: perception.stats,
-      associative: assocResult.summary, associativeApprovedEdits: assocRevised.summary, associativeConditional: assocProposal.summary },
+    stats: { goth: gothResult.summary, oxytocinAccepted: oxResult.summary, perceptual: perception.stats,
+      associative: assocResult.summary, associativeApprovedEdits: assocRevised.summary },
   };
 }
 

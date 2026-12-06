@@ -1,0 +1,601 @@
+[
+  {
+    "text": "delicatessen",
+    "remove": [
+      "teal:bright",
+      "teal:classic",
+      "teal:pale"
+    ],
+    "add": [],
+    "rationale": "Keep the existing neutral association with counters and display or shelving hardware. The venue does not reliably suggest teal."
+  },
+  {
+    "text": "grocery store",
+    "remove": [
+      "teal:bright",
+      "teal:classic",
+      "teal:pale"
+    ],
+    "add": [],
+    "rationale": "Keep the existing neutral association with counters and display or shelving hardware. The venue does not reliably suggest teal."
+  },
+  {
+    "text": "diner",
+    "remove": [
+      "teal:bright",
+      "teal:pale"
+    ],
+    "add": [],
+    "rationale": "Keep classic teal for a recognizable retro enamel or vinyl palette. Drop the unsupported pale and vivid extremes."
+  },
+  {
+    "text": "laundry",
+    "remove": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "teal:bright",
+      "teal:classic",
+      "teal:pale"
+    ],
+    "add": [
+      "neutral:white"
+    ],
+    "rationale": "Keep pale and muted blue for laundry bluing and faded wash. White linens have a clearer association than an institutional teal interior."
+  },
+  {
+    "text": "deadbolt",
+    "remove": [
+      "yellow:deep"
+    ],
+    "add": [],
+    "rationale": "Keep classic brass-yellow and neutral steel hardware. Depth of yellow is not inherent to a deadbolt."
+  },
+  {
+    "text": "hair curler",
+    "remove": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale"
+    ],
+    "add": [
+      "neutral:mid"
+    ],
+    "rationale": "Metal rollers and clips support a mid-neutral material association. Salon packaging does not establish a magenta hue."
+  },
+  {
+    "text": "curtain",
+    "remove": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [
+      "neutral:pale"
+    ],
+    "rationale": "Pale sheers and diffused window light support a quieter association than blanket purple or magenta."
+  },
+  {
+    "text": "drape",
+    "remove": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [],
+    "rationale": "Deep violet remains a credible indirect cue from heavy theatrical drapes. Other purple and magenta moods were overassigned."
+  },
+  {
+    "text": "ruffle",
+    "remove": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [
+      "neutral:pale"
+    ],
+    "rationale": "Undyed or light cotton trim supports pale neutral. A fabric construction does not determine purple or magenta."
+  },
+  {
+    "text": "scarf",
+    "remove": [
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [],
+    "rationale": "Keep a narrow bright magenta cue for a strongly dyed accessory and drop the blanket mood assignments."
+  },
+  {
+    "text": "sweater",
+    "remove": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:bright",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [
+      "neutral:pale"
+    ],
+    "rationale": "Pale undyed wool is a recognizable material cue. The garment does not establish a purple or magenta mood."
+  },
+  {
+    "text": "celluloid",
+    "remove": [
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [],
+    "rationale": "Preserve bright material and light cues across hues. Reflectance, fluorescence, and jewel or film finishes do not justify blanket low-light and muted assignments."
+  },
+  {
+    "text": "reflective",
+    "remove": [
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [],
+    "rationale": "Preserve bright material and light cues across hues. Reflectance, fluorescence, and jewel or film finishes do not justify blanket low-light and muted assignments."
+  },
+  {
+    "text": "fluorescent",
+    "remove": [
+      "blue:classic",
+      "blue:dark",
+      "blue:deep",
+      "blue:muted",
+      "blue:pale",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [],
+    "rationale": "Preserve bright material and light cues across hues. Reflectance, fluorescence, and jewel or film finishes do not justify blanket low-light and muted assignments."
+  },
+  {
+    "text": "rhinestone",
+    "remove": [
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [],
+    "rationale": "Preserve bright material and light cues across hues. Reflectance, fluorescence, and jewel or film finishes do not justify blanket low-light and muted assignments."
+  },
+  {
+    "text": "sequin",
+    "remove": [
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:muted",
+      "magenta:pale",
+      "violet:classic",
+      "violet:dark",
+      "violet:deep",
+      "violet:muted",
+      "violet:pale"
+    ],
+    "add": [],
+    "rationale": "Preserve bright material and light cues across hues. Reflectance, fluorescence, and jewel or film finishes do not justify blanket low-light and muted assignments."
+  },
+  {
+    "text": "raddled",
+    "remove": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:pale"
+    ],
+    "add": [],
+    "rationale": "Retain red associations and a narrow set of deeper or muted magenta cues from flushed or uneven skin."
+  },
+  {
+    "text": "bloodshot",
+    "remove": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:pale"
+    ],
+    "add": [],
+    "rationale": "Retain red associations and a narrow set of deeper or muted magenta cues from flushed or uneven skin."
+  },
+  {
+    "text": "blotchy",
+    "remove": [
+      "magenta:bright",
+      "magenta:classic",
+      "magenta:dark",
+      "magenta:deep",
+      "magenta:pale"
+    ],
+    "add": [],
+    "rationale": "Keep an uneven muted stain cue and the broad texture fallback. Blotching does not justify the full magenta range."
+  },
+  {
+    "text": "hard hat",
+    "remove": [
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "add": [],
+    "rationale": "Safety yellow supports bright and classic. The same object should not imply pale or dingy yellow by default."
+  },
+  {
+    "text": "burlap",
+    "remove": [
+      "orange:bright",
+      "yellow:bright"
+    ],
+    "add": [],
+    "rationale": "Preserve natural fiber, warm wood, and muted or pale associations. The unqualified material does not imply a vivid orange or yellow."
+  },
+  {
+    "text": "calico",
+    "remove": [
+      "yellow:bright"
+    ],
+    "add": [],
+    "rationale": "Preserve natural fiber, warm wood, and muted or pale associations. The unqualified material does not imply a vivid orange or yellow."
+  },
+  {
+    "text": "plywood",
+    "remove": [
+      "orange:bright",
+      "yellow:bright"
+    ],
+    "add": [],
+    "rationale": "Preserve natural fiber, warm wood, and muted or pale associations. The unqualified material does not imply a vivid orange or yellow."
+  },
+  {
+    "text": "soap powder",
+    "remove": [
+      "yellow:bright",
+      "yellow:classic",
+      "yellow:deep",
+      "yellow:muted",
+      "yellow:pale"
+    ],
+    "add": [],
+    "rationale": "Keep the existing white powder cue. Product packaging is insufficient evidence for a yellow assignment."
+  },
+  {
+    "text": "mold",
+    "remove": [
+      "lime:bright"
+    ],
+    "add": [],
+    "rationale": "Biological staining and decay carry green or yellow-green associations in less luminous moods. Bright lime was the least credible assignment."
+  },
+  {
+    "text": "mildew",
+    "remove": [
+      "lime:bright"
+    ],
+    "add": [],
+    "rationale": "Biological staining and decay carry green or yellow-green associations in less luminous moods. Bright lime was the least credible assignment."
+  },
+  {
+    "text": "septic",
+    "remove": [
+      "lime:bright"
+    ],
+    "add": [],
+    "rationale": "Biological staining and decay carry green or yellow-green associations in less luminous moods. Bright lime was the least credible assignment."
+  },
+  {
+    "text": "sludge",
+    "remove": [
+      "lime:bright"
+    ],
+    "add": [],
+    "rationale": "Biological staining and decay carry green or yellow-green associations in less luminous moods. Bright lime was the least credible assignment."
+  },
+  {
+    "text": "institutional",
+    "remove": [
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "green:dark"
+    ],
+    "add": [],
+    "rationale": "A subdued institutional paint association is credible. It does not support vivid or very dark lime by itself."
+  },
+  {
+    "text": "jaundiced",
+    "remove": [
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted",
+      "yellow:bright"
+    ],
+    "add": [],
+    "rationale": "Retain the yellow skin cue in compatible moods. Jaundice does not suggest saturated neon lime or fluorescent yellow."
+  },
+  {
+    "text": "rubber band",
+    "remove": [
+      "lime:bright",
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted"
+    ],
+    "add": [
+      "yellow:muted"
+    ],
+    "rationale": "Natural amber-tan rubber gives a subdued warm cue. A generic elastic band has no characteristic lime hue."
+  },
+  {
+    "text": "slicker",
+    "remove": [
+      "lime:classic",
+      "lime:dark",
+      "lime:deep",
+      "lime:muted"
+    ],
+    "add": [
+      "yellow:bright"
+    ],
+    "rationale": "A conspicuous rain slicker can suggest vivid safety yellow or lime. Dark and muted lime were overassigned."
+  },
+  {
+    "text": "snowplow",
+    "remove": [
+      "orange:deep",
+      "orange:muted"
+    ],
+    "add": [
+      "neutral:mid"
+    ],
+    "rationale": "Keep conspicuous orange for road equipment and add the steel blade association. Low-chroma orange depends on the individual machine."
+  },
+  {
+    "text": "copper",
+    "remove": [
+      "teal:bright"
+    ],
+    "add": [],
+    "rationale": "Keep the quieter blue-green patina and warm metal associations. Bright teal is unnecessarily specific for an oxidized surface."
+  },
+  {
+    "text": "oxidation",
+    "remove": [
+      "teal:bright"
+    ],
+    "add": [],
+    "rationale": "Keep the quieter blue-green patina and warm metal associations. Bright teal is unnecessarily specific for an oxidized surface."
+  },
+  {
+    "text": "galvanized iron",
+    "remove": [
+      "blue:bright",
+      "blue:dark",
+      "blue:deep",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep"
+    ],
+    "add": [],
+    "rationale": "Keep the neutral metal and softer blue-gray or teal-gray cues. Bare zinc and sheet finishes are weak sources of vivid or deeply saturated color."
+  },
+  {
+    "text": "sheet metal",
+    "remove": [
+      "blue:bright",
+      "blue:dark",
+      "blue:deep",
+      "teal:bright",
+      "teal:classic",
+      "teal:deep"
+    ],
+    "add": [],
+    "rationale": "Keep the neutral metal and softer blue-gray or teal-gray cues. Bare zinc and sheet finishes are weak sources of vivid or deeply saturated color."
+  },
+  {
+    "text": "nickel",
+    "remove": [
+      "teal:bright",
+      "teal:classic",
+      "teal:deep"
+    ],
+    "add": [],
+    "rationale": "Retain the silver-gray metal and subdued cool associations. Strong teal depends on coloring outside the source material."
+  },
+  {
+    "text": "sewage",
+    "remove": [
+      "teal:bright",
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "add": [],
+    "rationale": "Retain murky green and the deep neutral association. A teal palette is weak for this material, particularly at high brightness."
+  },
+  {
+    "text": "faded",
+    "remove": [
+      "blue:bright",
+      "blue:dark",
+      "blue:deep"
+    ],
+    "add": [],
+    "rationale": "Retain pale and muted fading cues, including familiar faded blue cloth. Fading does not itself imply vivid or saturated dark blue."
+  },
+  {
+    "text": "dishwater",
+    "remove": [
+      "blue:bright",
+      "blue:classic",
+      "blue:dark",
+      "blue:deep"
+    ],
+    "add": [],
+    "rationale": "Cloudy rinse water supports pale or muted gray-blue. It gives little basis for a vivid or strongly saturated blue."
+  },
+  {
+    "text": "frozen",
+    "remove": [
+      "blue:bright",
+      "blue:dark"
+    ],
+    "add": [],
+    "rationale": "Preserve colder ice and wet-snow blues, especially pale and muted. The unqualified physical state is a weak highly luminous or very dark cue."
+  },
+  {
+    "text": "sleet",
+    "remove": [
+      "blue:bright",
+      "blue:dark"
+    ],
+    "add": [],
+    "rationale": "Preserve colder ice and wet-snow blues, especially pale and muted. The unqualified physical state is a weak highly luminous or very dark cue."
+  },
+  {
+    "text": "slush",
+    "remove": [
+      "blue:bright",
+      "blue:dark"
+    ],
+    "add": [],
+    "rationale": "Preserve colder ice and wet-snow blues, especially pale and muted. The unqualified physical state is a weak highly luminous or very dark cue."
+  },
+  {
+    "text": "mailbox",
+    "remove": [
+      "blue:bright",
+      "blue:dark",
+      "blue:pale"
+    ],
+    "add": [],
+    "rationale": "Retain familiar municipal mailbox blue and weathered blue paint. Identifying blue mailboxes need not imply all brightness extremes."
+  },
+  {
+    "text": "linoleum",
+    "remove": [
+      "teal:bright",
+      "teal:deep"
+    ],
+    "add": [],
+    "rationale": "Retain familiar floor, bathroom enamel, and tile-adjacent teal associations in classic and muted tones. Vivid and deep versions depend on the specific fixture."
+  },
+  {
+    "text": "shower curtain",
+    "remove": [
+      "teal:bright",
+      "teal:deep"
+    ],
+    "add": [],
+    "rationale": "Retain familiar floor, bathroom enamel, and tile-adjacent teal associations in classic and muted tones. Vivid and deep versions depend on the specific fixture."
+  },
+  {
+    "text": "soap dish",
+    "remove": [
+      "teal:bright",
+      "teal:deep"
+    ],
+    "add": [],
+    "rationale": "Retain familiar floor, bathroom enamel, and tile-adjacent teal associations in classic and muted tones. Vivid and deep versions depend on the specific fixture."
+  },
+  {
+    "text": "patent leather",
+    "remove": [
+      "teal:classic",
+      "teal:deep",
+      "teal:muted"
+    ],
+    "add": [],
+    "rationale": "Keep the reflective bright finish and the strong association with black patent leather. A gloss finish alone does not establish muted or deep teal."
+  }
+]

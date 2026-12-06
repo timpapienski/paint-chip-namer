@@ -1,6 +1,5 @@
 """Prepare reviewed vocabulary records; preserve submitted banks and unresolved proposals."""
 from collections import Counter
-from copy import deepcopy
 from pathlib import Path
 import json
 import sys
@@ -12,14 +11,16 @@ OX_EDITS = (
     ("ceramic", "earthen", "02916363-a", "Replace the adjective copy of a shared spelling while preserving the original noun and adjective quotas."),
     ("hand-me-down", "bygone", "01733151-s", "Replace the adjective copy of a shared spelling while preserving the original noun and adjective quotas."),
 )
+OX_NOUN_EDITS = (
+    ("Frisbee", "discus", "03211323-n", "Use the pinned WordNet noun sense for a disk used in throwing competitions; flying disc and flying disk are absent."),
+    ("thermos", "vacuum flask", "04525427-n", "Use the source-verified generic name for the insulated vessel."),
+)
 ASSOC_APPROVED = (
     ("thermos", "vacuum flask", "04525427-n", "Use a verified generic surface form for the domestic object."),
-)
-ASSOC_PENDING = (
-    ("column", "colonnade", "03075164-n", "Use a specific architectural structure without duplicating the selected pillar synset."),
+    ("column", "colonnade", "03075164-n", "Use a specific architectural structure in the place of the submitted chromatography sense."),
     ("form", "form", "06485234-n", "Use the printed document sense for Bureaucracy and institutions."),
     ("bowl", "bowl", "02884435-n", "Use the household vessel sense for Domestic life."),
-    ("bill", "corkage", "13329017-n", "Use a specific restaurant charge without duplicating the selected invoice synset."),
+    ("bill", "corkage", "13329017-n", "Use a specific restaurant charge in the place of the submitted cutting-tool sense."),
     ("Host", "host", "10206749-n", "Use the person who welcomes guests sense for Food and hospitality."),
 )
 
@@ -68,26 +69,22 @@ def main(args):
 
     oxytocin = input_json(root, "oxytocin-normalized.json")
     oxytocin_edits = apply_edits(oxytocin, OX_EDITS, "a", index, dictionary)
-    save(root, "oxytocin-conditional-normalized.json", oxytocin)
+    oxytocin_edits.extend(apply_edits(oxytocin, OX_NOUN_EDITS, "n", index, dictionary))
     save(root, "oxytocin-revised-normalized.json", oxytocin)
 
     associative = input_json(root, "associative-normalized.json")
     approved = apply_edits(associative, ASSOC_APPROVED, "n", index, dictionary)
     save(root, "associative-revised-normalized.json", associative)
-    all_proposals = deepcopy(associative)
-    pending = apply_edits(all_proposals, ASSOC_PENDING, "n", index, dictionary)
-    save(root, "associative-conditional-normalized.json", all_proposals)
-    save(root, "editorial-proposals.json", {"oxytocin": oxytocin_edits, "associative": approved + pending})
     save(root, "editorial-decisions-approved.json", {
         "approved_edits": {"oxytocin": oxytocin_edits, "associative": approved},
         "normalizations": {
             "oxytocin": ["Exact spelling sense keys", "Stress-free rhyme keys from pinned CMUdict"],
             "perceptual": ["Pinned-source phonetic key ordering for brooch and misshapen"],
         },
-        "pending_editorial_proposals": {"associative": pending},
+        "creative_acceptance": {"goth": "accepted", "oxytocin": "accepted after approved name corrections", "associative": "accepted after approved edits", "perceptual": "targeted review pending acceptance"},
         "synonym_policy": "Preserve distinct lexical expressions; semantic overlap alone is not an exclusion.",
         "source_sha256": {"wordnet_archive": ARCHIVE_SHA256, "cmudict_data": CMUDICT_SHA256},
-        "release_status": "Awaiting final creative acceptance; runtime staging pending",
+        "release_status": "Goth, Oxytocin, and Shared Associative accepted for local staging; Shared Perceptual pending final acceptance",
     })
 
 

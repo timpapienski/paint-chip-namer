@@ -1,0 +1,47 @@
+{
+  "goth-1": {
+    "entries": 1000,
+    "nouns": 700,
+    "adjectives": 300,
+    "withPronunciation": 665,
+    "withoutPronunciation": 335,
+    "alternatePronunciations": 50,
+    "multipleInitialKeys": 4,
+    "multipleRhymeKeys": 39,
+    "graphDiscoveries": 172,
+    "nounAdjuncts": 700,
+    "modifiers": 1000,
+    "goth.json": "36349a18ff04b395c5c2a65e20b8def11a4268a8ca91917ae6907ff5fd409452",
+    "notices.json": "f7140fb81623d86d2d0bcbd4b27d4f0c5972705f24bab2def26745efcaaefe9b"
+  },
+  "oxytocin-1": {
+    "entries": 1000,
+    "nouns": 700,
+    "adjectives": 300,
+    "withPronunciation": 642,
+    "withoutPronunciation": 358,
+    "alternatePronunciations": 53,
+    "multipleInitialKeys": 7,
+    "multipleRhymeKeys": 38,
+    "graphDiscoveries": 229,
+    "nounAdjuncts": 700,
+    "modifiers": 1000,
+    "oxytocin.json": "c3afcbe91a9f0b273e0b2c4d9283b426fafd301c965f5e1ea06c79c94df3e72f",
+    "notices.json": "f7140fb81623d86d2d0bcbd4b27d4f0c5972705f24bab2def26745efcaaefe9b"
+  },
+  "shared-associative-1": {
+    "entries": 1000,
+    "nouns": 1000,
+    "adjectives": 0,
+    "withPronunciation": 894,
+    "withoutPronunciation": 106,
+    "alternatePronunciations": 92,
+    "multipleInitialKeys": 7,
+    "multipleRhymeKeys": 48,
+    "graphDiscoveries": 360,
+    "nounAdjuncts": 1000,
+    "modifiers": 1000,
+    "shared.json": "953dd0e72dfdd784c192cb265c639ef0372d5ea65a088777049913390f56389e",
+    "notices.json": "f7140fb81623d86d2d0bcbd4b27d4f0c5972705f24bab2def26745efcaaefe9b"
+  }
+}

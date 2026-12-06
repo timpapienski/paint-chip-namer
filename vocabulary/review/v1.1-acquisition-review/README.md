@@ -1,6 +1,6 @@
 # Vocabulary technical review
 
-The four submissions and their prompts are preserved separately from proposals and runtime previews. The [editorial samples](../../../docs/vocabulary-editorial-samples.md) show the words for final creative review. The original submissions remain alongside the corrected interchange.
+The four submissions and their prompts are preserved separately from the historical technical audit, accepted runtime staging, and the current Perceptual proposal. The [editorial samples](../../../docs/vocabulary-editorial-samples.md) show the words for final creative review. The original submissions remain alongside the corrected interchange.
 
 | Bank | Submitted entries | Unique spellings | Exact CMUdict matches | Verified graph discoveries | Conversion status |
 |---|---:|---:|---:|---:|---|
@@ -46,8 +46,8 @@ The existing converter was used without a schema change. Each projection was rep
 
 ## Approved revisions and remaining editorial review
 
-The [owner-approved changes](editorial-decisions-approved.json) retain **earthen** and **bygone** as Oxytocin adjectives, reconcile the original sense keys and stress-free rhyme keys, restore source ordering for **brooch** and **misshapen**, and substitute **vacuum flask** for **thermos** in Shared Associative. The Oxytocin and Associative revised interchange files remain in this review directory. All other associative entries, including distinct synonymous expressions, are retained. The five remaining sense or lexical proposals are still open. The [approved-edit conversion proof](approved-edits-proof.json) records the reproducible preview hashes.
+The [owner-approved changes](editorial-decisions-approved.json) retain **earthen** and **bygone** as Oxytocin adjectives, reconcile the original sense keys and stress-free rhyme keys, restore source ordering for **brooch** and **misshapen**, and substitute **vacuum flask** for **thermos** in Shared Associative. The Oxytocin and Associative revised interchange files remain in this review directory. All other associative entries, including distinct synonymous expressions, are retained. The [approved-edit conversion proof](approved-edits-proof.json) records the preview hashes from the earlier editorial review.
 
 The [source notices](source-notices/README.md) reconcile the original package notices against the pinned WordNet and CMUdict data. The accepted exhaustive classifier measurements are also recorded in the [project acceptance documentation](../../../docs/acceptance.md).
 
-Final creative acceptance remains pending before runtime staging.
+Goth, Oxytocin, and Shared Associative are creatively accepted and [staged locally](accepted/README.md). The separate [Shared Perceptual targeted review](perceptual-targeted-review/README.md) is pending final creative acceptance.

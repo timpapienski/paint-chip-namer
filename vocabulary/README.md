@@ -15,7 +15,7 @@ The converter verifies the supplied record counts, grammatical classes, provenan
 
 The immutable `traditional-v1.0.0/traditional.json` contains the three tables from the tagged baseline. The extraction keeps each list in source order. The parity check compares the original script with the same naming algorithm supplied with parsed JSON, including every RGB color when run with `--all-colors`. The quick test checks a 4,096-color grid and the five anchors.
 
-The generated `grunge-review-1` directory is an immutable single-dimension review bundle. Use a new version directory for any changed output. Traditional, Grunge, and Steam Punk have validated local banks. The release vocabulary bundle also needs Goth, Oxytocin, and the shared perceptual and associative pools. Include the applicable notices with the release vocabulary files. This review bundle is for development.
+The generated `grunge-review-1` directory is an immutable single-dimension review bundle. Use a new version directory for any changed output. Traditional, Grunge, Steam Punk, Goth, Oxytocin, and Shared Associative have validated local banks. The combined shared release bank awaits creative acceptance of the revised Shared Perceptual assignments. Include the applicable notices with the release vocabulary files. This review bundle is for development.
 
 ## Name diagnostics
 
@@ -33,6 +33,6 @@ The release order is Traditional, Grunge, Goth, Oxytocin, and Steam Punk. Creati
 
 Steam Punk is source-validated, editorially accepted, and staged locally as the immutable [steam-punk-1 runtime bank](runtime/steam-punk-1/steam-punk.json). See the [acceptance and reproducibility records](source/steam-punk/README.md) and [reusable local acquisition tools](../tools/acquisition/README.md).
 
-## Acquisition submissions pending editorial acceptance
+## Acquisition acceptance and staging
 
-The [technical review](review/v1.1-acquisition-review/README.md) and [four editorial samples](../docs/vocabulary-editorial-samples.md) cover Goth, Oxytocin, Shared Perceptual, and Shared Associative.
+See the [accepted local banks](review/v1.1-acquisition-review/accepted/README.md) for Goth, Oxytocin, and Shared Associative and the [targeted reassignment review](review/v1.1-acquisition-review/perceptual-targeted-review/README.md) for Shared Perceptual. The [earlier editorial samples](../docs/vocabulary-editorial-samples.md) and original submissions remain available.

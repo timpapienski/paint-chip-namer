@@ -41,6 +41,8 @@ The owner accepted the exhaustive coverage check for the baseline classifier. Th
 
 The [classifier evidence](../vocabulary/review/v1.1-acquisition-review/classifier-buckets.json) records a witness color and exact RGB population for every reachable bucket. The [technical review](../vocabulary/review/v1.1-acquisition-review/README.md) gives the reproduction commands.
 
+The [targeted Shared Perceptual editorial review](../vocabulary/review/v1.1-acquisition-review/perceptual-targeted-review/README.md) preserves the measured 65-bucket coverage and the minimum of eight entries per exact bucket. The revised assignments await creative acceptance.
+
 ## Experimental generator acceptance
 
 Development-harness acceptance passed with fixtures for unrestricted, satisfied, and fallback outcomes and for rejecting identical lexical pairs. During v1.1 acceptance, repeat these checks using traces from the actual generator for Grunge, Goth, Oxytocin, and Steam Punk.
