@@ -1,0 +1,256 @@
+:root {
+  --selected-color: #ffad42;
+  --ink: #202124;
+  --muted: #62666d;
+  --paper: #fbfbf8;
+  --panel: #ffffff;
+  --line: #dad7ce;
+  --button: #243b53;
+  --button-hover: #1b2d40;
+  --accent: #0f766e;
+  --shadow: 0 18px 42px rgba(25, 28, 33, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, rgba(15, 118, 110, 0.08) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(36, 59, 83, 0.08) 1px, transparent 1px),
+    var(--paper);
+  background-size: 44px 44px;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.app-shell {
+  width: min(920px, 100%);
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(300px, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.tool-panel,
+.chip-panel {
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.tool-panel {
+  display: grid;
+  align-content: start;
+  gap: 22px;
+  padding: clamp(22px, 4vw, 34px);
+}
+
+.heading-row {
+  display: grid;
+  gap: 8px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.3rem, 7vw, 4.8rem);
+  line-height: 0.92;
+  letter-spacing: 0;
+}
+
+.picker-row,
+.hex-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+label,
+.hex-row span {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+input[type="color"] {
+  width: 84px;
+  height: 48px;
+  flex: 0 0 auto;
+  padding: 0;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 4px;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: 0;
+  border-radius: 5px;
+}
+
+input[type="color"]::-moz-color-swatch {
+  border: 0;
+  border-radius: 5px;
+}
+
+output {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+button {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  background: var(--button);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+button:hover {
+  background: var(--button-hover);
+  transform: translateY(-1px);
+}
+
+button:focus-visible,
+input[type="color"]:focus-visible {
+  outline: 3px solid rgba(15, 118, 110, 0.35);
+  outline-offset: 3px;
+}
+
+.chip-panel {
+  display: grid;
+  grid-template-rows: minmax(270px, 1fr) auto;
+  overflow: hidden;
+}
+
+.paint-swatch {
+  min-height: 330px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0) 46%),
+    var(--selected-color);
+}
+
+.chip-footer {
+  min-height: 132px;
+  display: grid;
+  align-items: center;
+  padding: 22px clamp(22px, 4vw, 34px);
+  border-top: 1px solid var(--line);
+  background: #ffffff;
+}
+
+.result-name {
+  min-height: 1.1em;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 6vw, 4.2rem);
+  line-height: 0.96;
+  letter-spacing: 0;
+}
+
+@media (max-width: 720px) {
+  body {
+    min-height: 100svh;
+    padding: clamp(8px, 3vw, 16px);
+    place-items: stretch center;
+  }
+
+  .app-shell {
+    width: min(100%, 440px);
+    height: calc(100svh - clamp(16px, 6vw, 32px));
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .tool-panel {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .heading-row {
+    gap: 6px;
+  }
+
+  .eyebrow {
+    font-size: 0.72rem;
+  }
+
+  h1 {
+    font-size: clamp(1.95rem, 10vw, 2.65rem);
+    line-height: 0.95;
+  }
+
+  .picker-row,
+  .hex-row {
+    min-height: 42px;
+    padding-block: 5px;
+  }
+
+  input[type="color"] {
+    width: 64px;
+    height: 36px;
+  }
+
+  output {
+    font-size: 0.95rem;
+  }
+
+  button {
+    min-height: 44px;
+    margin-top: 2px;
+  }
+
+  .chip-panel {
+    min-height: 0;
+    grid-template-rows: minmax(56px, 1fr) auto;
+  }
+
+  .paint-swatch {
+    min-height: 0;
+  }
+
+  .chip-footer {
+    min-height: 80px;
+    padding: 14px 16px;
+  }
+
+  .result-name {
+    font-size: clamp(1.7rem, 7.5vw, 2.45rem);
+    line-height: 1;
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paint Chip Namer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="tool-panel" aria-labelledby="page-title">
+        <div class="heading-row">
+          <p class="eyebrow">Color counter</p>
+          <h1 id="page-title">Paint Chip Namer</h1>
+        </div>
+
+        <div class="picker-row">
+          <label for="colorPicker">Color</label>
+          <input id="colorPicker" type="color" value="#ffad42">
+        </div>
+
+        <div class="hex-row" aria-label="Selected hex value">
+          <span>Hex</span>
+          <output id="hexValue" for="colorPicker">#FFAD42</output>
+        </div>
+
+        <button id="nameButton" type="button">Name the Color</button>
+      </section>
+
+      <section class="chip-panel" aria-label="Paint chip">
+        <div id="paintSwatch" class="paint-swatch"></div>
+        <div class="chip-footer">
+          <p id="resultName" class="result-name" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
