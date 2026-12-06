@@ -1,0 +1,13 @@
+{
+  "entries": 1000,
+  "nouns": 700,
+  "adjectives": 300,
+  "withPronunciation": 790,
+  "withoutPronunciation": 210,
+  "alternatePronunciations": 75,
+  "multipleInitialKeys": 7,
+  "multipleRhymeKeys": 45,
+  "graphDiscoveries": 48,
+  "nounAdjuncts": 700,
+  "modifiers": 1000
+}

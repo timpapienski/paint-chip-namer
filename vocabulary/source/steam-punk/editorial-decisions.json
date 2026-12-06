@@ -1,0 +1,466 @@
+{
+  "replacements": {
+    "air valve": {
+      "entry": "throttle valve",
+      "graph": {
+        "seed": "accelerator",
+        "relation": "synonym",
+        "target_synset": "02672816-n"
+      }
+    },
+    "chain drive": {
+      "entry": "pinion and crown wheel",
+      "graph": {
+        "seed": "bevel gear",
+        "relation": "synonym",
+        "target_synset": "02836998-n"
+      }
+    },
+    "gear train": {
+      "entry": "detent",
+      "graph": {
+        "seed": "pawl",
+        "relation": "synonym",
+        "target_synset": "03907626-n"
+      }
+    },
+    "hydraulic accumulator": {
+      "entry": "vacuum pump",
+      "graph": {
+        "seed": "air pump",
+        "relation": "synonym",
+        "target_synset": "02695372-n"
+      }
+    },
+    "needle valve": {
+      "entry": "needle bearing",
+      "graph": {
+        "seed": "ball bearing",
+        "relation": "synonym",
+        "target_synset": "02783338-n"
+      }
+    },
+    "rotary pump": {
+      "entry": "centrifugal pump"
+    },
+    "gearwheel": {
+      "entry": "water tube",
+      "graph": {
+        "seed": "boiler",
+        "relation": "mero_part",
+        "target_synset": "92449818-n"
+      }
+    },
+    "boiler room": {
+      "entry": "shop floor",
+      "graph": {
+        "seed": "factory",
+        "relation": "mero_part",
+        "target_synset": "04210557-n"
+      }
+    },
+    "mine shaft": {
+      "entry": "power station",
+      "graph": {
+        "seed": "powerhouse",
+        "relation": "synonym",
+        "target_synset": "04003013-n"
+      }
+    },
+    "rail yard": {
+      "entry": "conveyor belt",
+      "graph": {
+        "seed": "conveyor",
+        "relation": "synonym",
+        "target_synset": "03105548-n"
+      }
+    },
+    "boilermaker": {
+      "entry": "smeltery",
+      "graph": {
+        "seed": "smelter",
+        "relation": "synonym",
+        "target_synset": "04253284-n"
+      }
+    },
+    "patent examiner": {
+      "entry": "patentee"
+    },
+    "scientific society": {
+      "entry": "lyceum"
+    },
+    "trade fair": {
+      "entry": "expo",
+      "graph": {
+        "seed": "exhibition",
+        "relation": "synonym",
+        "target_synset": "08424576-n"
+      }
+    },
+    "foundryman": {
+      "entry": "warehouseman"
+    },
+    "switchyard": {
+      "entry": "crosstie",
+      "graph": {
+        "seed": "railroad tie",
+        "relation": "synonym",
+        "target_synset": "04440719-n"
+      }
+    },
+    "railway carriage": {
+      "entry": "charabanc",
+      "graph": {
+        "seed": "coach",
+        "relation": "synonym",
+        "target_synset": "02927500-n"
+      }
+    },
+    "railway signal": {
+      "entry": "pilothouse",
+      "graph": {
+        "seed": "wheelhouse",
+        "relation": "synonym",
+        "target_synset": "03945953-n"
+      }
+    },
+    "signal lamp": {
+      "entry": "escape hatch",
+      "graph": {
+        "seed": "aeroplane",
+        "relation": "mero_part",
+        "target_synset": "03300857-n"
+      }
+    },
+    "scale model": {
+      "entry": "alidade",
+      "graph": {
+        "seed": "transit",
+        "relation": "mero_part",
+        "target_synset": "02699881-n"
+      }
+    },
+    "compass rose": {
+      "entry": "Crookes tube"
+    },
+    "seismometer": {
+      "entry": "celestial globe"
+    },
+    "baroscope": {
+      "entry": "ocular",
+      "graph": {
+        "seed": "eyepiece",
+        "relation": "synonym",
+        "target_synset": "03314410-n"
+      }
+    },
+    "hand lens": {
+      "entry": "object glass",
+      "graph": {
+        "seed": "objective",
+        "relation": "synonym",
+        "target_synset": "03843818-n"
+      }
+    },
+    "telegraph office": {
+      "entry": "stock ticker",
+      "graph": {
+        "seed": "ticker",
+        "relation": "synonym",
+        "target_synset": "04439527-n"
+      }
+    },
+    "linotype": {
+      "entry": "patchboard",
+      "graph": {
+        "seed": "switchboard",
+        "relation": "synonym",
+        "target_synset": "04380351-n"
+      },
+      "reason": "Avoid branded printing technology"
+    },
+    "monotype": {
+      "entry": "radio chassis",
+      "graph": {
+        "seed": "receiver",
+        "relation": "mero_part",
+        "target_synset": "04049156-n"
+      },
+      "reason": "Avoid branded printing technology"
+    },
+    "cardboard": {
+      "entry": "filigree",
+      "reason": "Favor an evocative craft process"
+    },
+    "oil": {
+      "entry": "Venetian red",
+      "graph": {
+        "seed": "mahogany",
+        "relation": "synonym",
+        "target_synset": "04980653-n"
+      },
+      "reason": "Broaden the material palette"
+    },
+    "smoke": {
+      "entry": "pearlite",
+      "graph": {
+        "seed": "steel",
+        "relation": "mero_substance",
+        "target_synset": "15002404-n"
+      },
+      "reason": "Favor a specific metallurgical material"
+    },
+    "chimney sweep": {
+      "entry": "clocksmith",
+      "graph": {
+        "seed": "clockmaker",
+        "relation": "synonym",
+        "target_synset": "09949560-n"
+      }
+    },
+    "instrument maker": {
+      "entry": "artificer",
+      "graph": {
+        "seed": "inventor",
+        "relation": "synonym",
+        "target_synset": "10234307-n"
+      }
+    },
+    "chemist's assistant": {
+      "entry": "amanuensis",
+      "graph": {
+        "seed": "stenographer",
+        "relation": "synonym",
+        "target_synset": "10673454-n"
+      }
+    },
+    "operator": {
+      "entry": "comptroller",
+      "graph": {
+        "seed": "accountant",
+        "relation": "synonym",
+        "target_synset": "09780826-n"
+      },
+      "reason": "Favor a specific bureaucratic occupation"
+    },
+    "spats": {
+      "entry": "fob",
+      "graph": {
+        "seed": "watch chain",
+        "relation": "synonym",
+        "target_synset": "03379684-n"
+      }
+    },
+    "rolltop desk": {
+      "entry": "inkstand"
+    },
+    "fan": {
+      "entry": "dumbwaiter",
+      "reason": "Favor an evocative domestic mechanism"
+    },
+    "dragonfly": {
+      "entry": "darning needle",
+      "graph": {
+        "seed": "dragonfly",
+        "relation": "synonym",
+        "target_synset": "02271095-n"
+      },
+      "reason": "Use an attested figurative term for the same animal"
+    },
+    "crater": {
+      "entry": "volcanic crater",
+      "graph": {
+        "seed": "crater",
+        "relation": "synonym",
+        "target_synset": "09495543-n"
+      },
+      "reason": "Favor a particular geological feature"
+    },
+    "reciprocating": {
+      "entry": "orbital",
+      "graph": {
+        "seed": "rotary",
+        "relation": "synonym",
+        "target_synset": "00679539-s"
+      }
+    },
+    "levered": {
+      "entry": "pliant",
+      "graph": {
+        "seed": "flexible",
+        "relation": "synonym",
+        "target_synset": "01031778-s"
+      }
+    },
+    "riveted": {
+      "entry": "embossed"
+    },
+    "bolted": {
+      "entry": "inlaid"
+    },
+    "screwed": {
+      "entry": "engraved"
+    },
+    "hinged": {
+      "entry": "braided"
+    },
+    "counterweighted": {
+      "entry": "leaden",
+      "graph": {
+        "seed": "weighted",
+        "relation": "synonym",
+        "target_synset": "01193396-s"
+      }
+    },
+    "pressurized": {
+      "entry": "semiautomatic",
+      "graph": {
+        "seed": "automatic",
+        "relation": "similar",
+        "target_synset": "00183204-s"
+      }
+    },
+    "insulated": {
+      "entry": "quilted"
+    },
+    "nonferrous": {
+      "entry": "glazed",
+      "graph": {
+        "seed": "glassy",
+        "relation": "synonym",
+        "target_synset": "01091077-s"
+      }
+    },
+    "cast": {
+      "entry": "etched"
+    },
+    "machined": {
+      "entry": "machinelike",
+      "graph": {
+        "seed": "automatic",
+        "relation": "synonym",
+        "target_synset": "01503678-s"
+      }
+    },
+    "plated": {
+      "entry": "lustrous",
+      "graph": {
+        "seed": "burnished",
+        "relation": "synonym",
+        "target_synset": "01817522-s"
+      }
+    },
+    "silvered": {
+      "entry": "silken"
+    },
+    "enameled": {
+      "entry": "woven"
+    },
+    "lacquered": {
+      "entry": "felted"
+    },
+    "patinated": {
+      "entry": "supple",
+      "graph": {
+        "seed": "flexible",
+        "relation": "similar",
+        "target_synset": "01027843-s"
+      }
+    },
+    "grimed": {
+      "entry": "soiled",
+      "graph": {
+        "seed": "sooty",
+        "relation": "similar",
+        "target_synset": "00420808-a"
+      }
+    },
+    "leathern": {
+      "entry": "woolen"
+    },
+    "polarized": {
+      "entry": "barometric"
+    },
+    "artisanal": {
+      "entry": "donnish",
+      "graph": {
+        "seed": "academic",
+        "relation": "synonym",
+        "target_synset": "02091054-s"
+      }
+    },
+    "traveling": {
+      "entry": "jury-rigged",
+      "graph": {
+        "seed": "improvised",
+        "relation": "synonym",
+        "target_synset": "01761723-s"
+      }
+    },
+    "sepia": {
+      "entry": "opaline",
+      "graph": {
+        "seed": "iridescent",
+        "relation": "synonym",
+        "target_synset": "00282886-s"
+      }
+    },
+    "sienna": {
+      "entry": "ruddy",
+      "graph": {
+        "seed": "reddish",
+        "relation": "synonym",
+        "target_synset": "00382159-s"
+      }
+    },
+    "turquoise": {
+      "entry": "sky-blue",
+      "graph": {
+        "seed": "azure",
+        "relation": "synonym",
+        "target_synset": "00371329-s"
+      }
+    },
+    "emerald": {
+      "entry": "cerise",
+      "graph": {
+        "seed": "reddish",
+        "relation": "synonym",
+        "target_synset": "00382159-s"
+      }
+    },
+    "malachite": {
+      "entry": "limpid",
+      "graph": {
+        "seed": "clear",
+        "relation": "similar",
+        "target_synset": "00430851-s"
+      }
+    },
+    "compressive": {
+      "entry": "antic",
+      "graph": {
+        "seed": "fantastic",
+        "relation": "synonym",
+        "target_synset": "00970835-s"
+      }
+    },
+    "extraordinary": {
+      "entry": "wistful",
+      "reason": "Broaden the emotional range"
+    },
+    "unlikely": {
+      "entry": "melancholy",
+      "reason": "Broaden the emotional range"
+    },
+    "remote": {
+      "entry": "ulterior",
+      "graph": {
+        "seed": "subterranean",
+        "relation": "synonym",
+        "target_synset": "01712186-s"
+      },
+      "reason": "Explore a speculative association"
+    }
+  }
+}

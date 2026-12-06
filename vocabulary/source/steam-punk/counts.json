@@ -1,0 +1,58 @@
+{
+  "total": 1000,
+  "categories": {
+    "noun": 700,
+    "adjective": 300
+  },
+  "source_pos": {
+    "n": 700,
+    "a": 300
+  },
+  "territories": {
+    "mechanical_engineering": 115,
+    "industrial_civilization": 80,
+    "aviation_transportation": 100,
+    "scientific_discovery": 105,
+    "communication_information": 65,
+    "materials_craftsmanship": 70,
+    "human_civilization": 70,
+    "domestic_institutions": 50,
+    "organic_speculative": 45,
+    "mechanical_material": 80,
+    "scientific_measurement": 60,
+    "historical_social": 50,
+    "perceptual_chromatic": 60,
+    "atmospheric_speculative": 50
+  },
+  "oewn_source_validated_entries": 1000,
+  "wordnet_lexical_entries": 128009,
+  "wordnet_casefold_lookup_keys": 127311,
+  "wordnet_synsets": 107519,
+  "exact_pronunciation_entries": 790,
+  "missing_pronunciation_entries": 210,
+  "phonetic_coverage_percent": 79.0,
+  "entries_with_alternate_pronunciations": 75,
+  "pronunciation_variants": 870,
+  "multiword_or_hyphenated_entries": 107,
+  "graph_discoveries": 48,
+  "editorial_seed_matches": 952,
+  "graph_discovery_percent": 4.8,
+  "replacement_reasons": {
+    "spelling absent from pinned source": 51,
+    "Avoid branded printing technology": 2,
+    "Favor an evocative craft process": 1,
+    "Broaden the material palette": 1,
+    "Favor a specific metallurgical material": 1,
+    "Favor a specific bureaucratic occupation": 1,
+    "Favor an evocative domestic mechanism": 1,
+    "Use an attested figurative term for the same animal": 1,
+    "Favor a particular geological feature": 1,
+    "required grammatical class unavailable": 7,
+    "Broaden the emotional range": 2,
+    "Explore a speculative association": 1
+  },
+  "ai_generated_additions": 0,
+  "wordnet_archive_sha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+  "cmudict_data_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "cmudict_package_version": "1.1.3"
+}

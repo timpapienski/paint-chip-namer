@@ -28,3 +28,7 @@ Experimental candidate pairs must use distinct entries. Compare the full lexical
 ## v1.1 release scope
 
 The release order is Traditional, Grunge, Goth, Oxytocin, and Steam Punk. Creative acceptance starts with pairing weights of 35% perceptual plus dimensional, 45% fully dimensional, and 20% dimensional plus associative. The requested phonetic preference starts at 65% unrestricted, 25% alliteration, and 10% exact rhyme. Acceptance records should distinguish requested preferences from matches and fallbacks.
+
+## Steam Punk acquisition
+
+See the [Steam Punk review records](source/steam-punk/README.md) and [reusable local acquisition tools](../tools/acquisition/README.md).

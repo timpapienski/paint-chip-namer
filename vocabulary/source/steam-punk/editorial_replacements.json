@@ -1,0 +1,422 @@
+[
+  {
+    "provisional": "air valve",
+    "replacement": "throttle valve",
+    "territory": "mechanical_engineering",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "chain drive",
+    "replacement": "pinion and crown wheel",
+    "territory": "mechanical_engineering",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "gear train",
+    "replacement": "detent",
+    "territory": "mechanical_engineering",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "hydraulic accumulator",
+    "replacement": "vacuum pump",
+    "territory": "mechanical_engineering",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "needle valve",
+    "replacement": "needle bearing",
+    "territory": "mechanical_engineering",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "rotary pump",
+    "replacement": "centrifugal pump",
+    "territory": "mechanical_engineering",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "gearwheel",
+    "replacement": "water tube",
+    "territory": "mechanical_engineering",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "boiler room",
+    "replacement": "shop floor",
+    "territory": "industrial_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "mine shaft",
+    "replacement": "power station",
+    "territory": "industrial_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "rail yard",
+    "replacement": "conveyor belt",
+    "territory": "industrial_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "boilermaker",
+    "replacement": "smeltery",
+    "territory": "industrial_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "patent examiner",
+    "replacement": "patentee",
+    "territory": "industrial_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "scientific society",
+    "replacement": "lyceum",
+    "territory": "industrial_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "trade fair",
+    "replacement": "expo",
+    "territory": "industrial_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "foundryman",
+    "replacement": "warehouseman",
+    "territory": "industrial_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "switchyard",
+    "replacement": "crosstie",
+    "territory": "aviation_transportation",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "railway carriage",
+    "replacement": "charabanc",
+    "territory": "aviation_transportation",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "railway signal",
+    "replacement": "pilothouse",
+    "territory": "aviation_transportation",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "signal lamp",
+    "replacement": "escape hatch",
+    "territory": "aviation_transportation",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "scale model",
+    "replacement": "alidade",
+    "territory": "scientific_discovery",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "compass rose",
+    "replacement": "Crookes tube",
+    "territory": "scientific_discovery",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "seismometer",
+    "replacement": "celestial globe",
+    "territory": "scientific_discovery",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "baroscope",
+    "replacement": "ocular",
+    "territory": "scientific_discovery",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "hand lens",
+    "replacement": "object glass",
+    "territory": "scientific_discovery",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "linotype",
+    "replacement": "patchboard",
+    "territory": "communication_information",
+    "reason": "Avoid branded printing technology"
+  },
+  {
+    "provisional": "monotype",
+    "replacement": "radio chassis",
+    "territory": "communication_information",
+    "reason": "Avoid branded printing technology"
+  },
+  {
+    "provisional": "telegraph office",
+    "replacement": "stock ticker",
+    "territory": "communication_information",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "cardboard",
+    "replacement": "filigree",
+    "territory": "materials_craftsmanship",
+    "reason": "Favor an evocative craft process"
+  },
+  {
+    "provisional": "oil",
+    "replacement": "Venetian red",
+    "territory": "materials_craftsmanship",
+    "reason": "Broaden the material palette"
+  },
+  {
+    "provisional": "smoke",
+    "replacement": "pearlite",
+    "territory": "materials_craftsmanship",
+    "reason": "Favor a specific metallurgical material"
+  },
+  {
+    "provisional": "operator",
+    "replacement": "comptroller",
+    "territory": "human_civilization",
+    "reason": "Favor a specific bureaucratic occupation"
+  },
+  {
+    "provisional": "chimney sweep",
+    "replacement": "clocksmith",
+    "territory": "human_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "instrument maker",
+    "replacement": "artificer",
+    "territory": "human_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "chemist's assistant",
+    "replacement": "amanuensis",
+    "territory": "human_civilization",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "spats",
+    "replacement": "fob",
+    "territory": "domestic_institutions",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "fan",
+    "replacement": "dumbwaiter",
+    "territory": "domestic_institutions",
+    "reason": "Favor an evocative domestic mechanism"
+  },
+  {
+    "provisional": "rolltop desk",
+    "replacement": "inkstand",
+    "territory": "domestic_institutions",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "dragonfly",
+    "replacement": "darning needle",
+    "territory": "organic_speculative",
+    "reason": "Use an attested figurative term for the same animal"
+  },
+  {
+    "provisional": "crater",
+    "replacement": "volcanic crater",
+    "territory": "organic_speculative",
+    "reason": "Favor a particular geological feature"
+  },
+  {
+    "provisional": "reciprocating",
+    "replacement": "orbital",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "levered",
+    "replacement": "pliant",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "riveted",
+    "replacement": "embossed",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "bolted",
+    "replacement": "inlaid",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "screwed",
+    "replacement": "engraved",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "hinged",
+    "replacement": "braided",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "counterweighted",
+    "replacement": "leaden",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "pressurized",
+    "replacement": "semiautomatic",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "insulated",
+    "replacement": "quilted",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "nonferrous",
+    "replacement": "glazed",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "cast",
+    "replacement": "etched",
+    "territory": "mechanical_material",
+    "reason": "required grammatical class unavailable"
+  },
+  {
+    "provisional": "machined",
+    "replacement": "machinelike",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "plated",
+    "replacement": "lustrous",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "silvered",
+    "replacement": "silken",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "enameled",
+    "replacement": "woven",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "lacquered",
+    "replacement": "felted",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "patinated",
+    "replacement": "supple",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "grimed",
+    "replacement": "soiled",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "leathern",
+    "replacement": "woolen",
+    "territory": "mechanical_material",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "polarized",
+    "replacement": "barometric",
+    "territory": "scientific_measurement",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "artisanal",
+    "replacement": "donnish",
+    "territory": "historical_social",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "traveling",
+    "replacement": "jury-rigged",
+    "territory": "historical_social",
+    "reason": "required grammatical class unavailable"
+  },
+  {
+    "provisional": "sepia",
+    "replacement": "opaline",
+    "territory": "perceptual_chromatic",
+    "reason": "required grammatical class unavailable"
+  },
+  {
+    "provisional": "sienna",
+    "replacement": "ruddy",
+    "territory": "perceptual_chromatic",
+    "reason": "required grammatical class unavailable"
+  },
+  {
+    "provisional": "turquoise",
+    "replacement": "sky-blue",
+    "territory": "perceptual_chromatic",
+    "reason": "required grammatical class unavailable"
+  },
+  {
+    "provisional": "emerald",
+    "replacement": "cerise",
+    "territory": "perceptual_chromatic",
+    "reason": "required grammatical class unavailable"
+  },
+  {
+    "provisional": "malachite",
+    "replacement": "limpid",
+    "territory": "perceptual_chromatic",
+    "reason": "required grammatical class unavailable"
+  },
+  {
+    "provisional": "compressive",
+    "replacement": "antic",
+    "territory": "atmospheric_speculative",
+    "reason": "spelling absent from pinned source"
+  },
+  {
+    "provisional": "unlikely",
+    "replacement": "melancholy",
+    "territory": "atmospheric_speculative",
+    "reason": "Broaden the emotional range"
+  },
+  {
+    "provisional": "extraordinary",
+    "replacement": "wistful",
+    "territory": "atmospheric_speculative",
+    "reason": "Broaden the emotional range"
+  },
+  {
+    "provisional": "remote",
+    "replacement": "ulterior",
+    "territory": "atmospheric_speculative",
+    "reason": "Explore a speculative association"
+  }
+]

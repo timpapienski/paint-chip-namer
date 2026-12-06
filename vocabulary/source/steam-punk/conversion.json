@@ -1,0 +1,15 @@
+{
+    "nounAdjunctExclusions":  [
+
+                              ],
+    "attribution":  {
+                        "wordnet":  "Derived from Princeton WordNet under the WordNet License and further developed by the Open English WordNet team under CC BY 4.0.",
+                        "wordnetRelease":  "2025-edition",
+                        "wordnetCommit":  "dc343f2683279ecbb13fab4e2fd778d7b162d287",
+                        "wordnetSource":  "https://github.com/globalwordnet/english-wordnet/tree/2025-edition",
+                        "wordnetLicense":  "https://creativecommons.org/licenses/by/4.0/",
+                        "cmudict":  "The Carnegie Mellon Pronouncing Dictionary, Carnegie Mellon University.",
+                        "cmudictSource":  "https://github.com/cmusphinx/cmudict",
+                        "changes":  "Steam Punk lexical selection, editorial replacement, phonetic enrichment, and projection to grammatical roles and phonetic keys."
+                    }
+}
