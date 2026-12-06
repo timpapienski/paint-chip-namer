@@ -1,0 +1,133 @@
+{
+  "bundleVersion": "v1.1-vocabulary-1",
+  "traditional": {
+    "anchors": 5,
+    "neutralEntries": 30,
+    "chromaticEntries": 300,
+    "originalTableOrder": true
+  },
+  "dimensions": {
+    "grunge": {
+      "entries": 1000,
+      "nouns": 700,
+      "adjectives": 300,
+      "withPronunciation": 630,
+      "withoutPronunciation": 370,
+      "alternatePronunciations": 45,
+      "multipleInitialKeys": 4,
+      "multipleRhymeKeys": 30,
+      "graphDiscoveries": 83,
+      "nounAdjuncts": 700,
+      "modifiers": 1000
+    },
+    "goth": {
+      "entries": 1000,
+      "nouns": 700,
+      "adjectives": 300,
+      "withPronunciation": 665,
+      "withoutPronunciation": 335,
+      "alternatePronunciations": 50,
+      "multipleInitialKeys": 4,
+      "multipleRhymeKeys": 39,
+      "graphDiscoveries": 172,
+      "nounAdjuncts": 700,
+      "modifiers": 1000
+    },
+    "oxytocin": {
+      "entries": 1000,
+      "nouns": 700,
+      "adjectives": 300,
+      "withPronunciation": 642,
+      "withoutPronunciation": 358,
+      "alternatePronunciations": 53,
+      "multipleInitialKeys": 7,
+      "multipleRhymeKeys": 38,
+      "graphDiscoveries": 229,
+      "nounAdjuncts": 700,
+      "modifiers": 1000
+    },
+    "steam-punk": {
+      "entries": 1000,
+      "nouns": 700,
+      "adjectives": 300,
+      "withPronunciation": 790,
+      "withoutPronunciation": 210,
+      "alternatePronunciations": 75,
+      "multipleInitialKeys": 7,
+      "multipleRhymeKeys": 45,
+      "graphDiscoveries": 48,
+      "nounAdjuncts": 700,
+      "modifiers": 1000
+    }
+  },
+  "sharedAssociative": {
+    "entries": 1000,
+    "nouns": 1000,
+    "adjectives": 0,
+    "withPronunciation": 894,
+    "withoutPronunciation": 106,
+    "alternatePronunciations": 92,
+    "multipleInitialKeys": 7,
+    "multipleRhymeKeys": 48,
+    "graphDiscoveries": 360,
+    "nounAdjuncts": 1000,
+    "modifiers": 1000
+  },
+  "sharedPerceptual": {
+    "entries": 500,
+    "nouns": 328,
+    "adjectives": 172,
+    "withPronunciation": 332,
+    "withoutPronunciation": 168,
+    "alternatePronunciations": 18,
+    "multipleInitialKeys": 3,
+    "multipleRhymeKeys": 13,
+    "graphDiscoveries": 38,
+    "nounAdjuncts": 328,
+    "modifiers": 500,
+    "rgbInputs": 16777216,
+    "reachableExactBuckets": 65,
+    "exactBucketMinimum": 8,
+    "exactBucketMaximum": 132,
+    "fallbackFamilies": 10,
+    "identicalFallbackPools": true,
+    "fallbackPoolEntries": 116,
+    "membershipAssignments": 3317,
+    "keyArrayOrderDifferences": [
+      "misshapen",
+      "brooch"
+    ]
+  },
+  "wordnetArchiveSha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+  "cmudictDataSha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+  "files": {
+    "traditional.json": {
+      "sha256": "09d302adb5425d0f373224962e634c528a4a7468e726bd5f7c842c7e627b8b81",
+      "bytes": 5884
+    },
+    "grunge.json": {
+      "sha256": "ccc0d20a06153a6e557315f99b412beddd1bad3b3e2714715cd326786a3748cc",
+      "bytes": 72587
+    },
+    "goth.json": {
+      "sha256": "36349a18ff04b395c5c2a65e20b8def11a4268a8ca91917ae6907ff5fd409452",
+      "bytes": 77309
+    },
+    "oxytocin.json": {
+      "sha256": "c3afcbe91a9f0b273e0b2c4d9283b426fafd301c965f5e1ea06c79c94df3e72f",
+      "bytes": 73970
+    },
+    "steam-punk.json": {
+      "sha256": "7f3a59ebd0abb189e08bef7817e80610b7eda04756c4b19b8cfb2dc1778e9757",
+      "bytes": 83890
+    },
+    "shared.json": {
+      "sha256": "3b9d35e1452c03145143bfadae83690aa90df643b3378a7c7b5df80e5a031bfa",
+      "bytes": 213576
+    },
+    "notices.json": {
+      "sha256": "f7140fb81623d86d2d0bcbd4b27d4f0c5972705f24bab2def26745efcaaefe9b",
+      "bytes": 24930
+    }
+  }
+}

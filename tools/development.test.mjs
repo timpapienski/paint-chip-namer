@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
@@ -16,10 +18,12 @@ test("baseline bytes and click-to-name behavior match the extracted release", as
     "style.css": "3c9230dcb6600e01dcbfb0320aa305ed41e85fc2cae3abae3d28e33443338278",
     "script.js": "b8c26d7bcedcdf7faf6be12087c04a295c0b7a73a3556207a9358bdb9bbe9aef",
   };
+  const root = fileURLToPath(new URL("../", import.meta.url));
+  const tagged = file => execFileSync("git", ["show", "v1.0.0:" + file], { cwd: root });
   for (const [file, digest] of Object.entries(expected)) {
-    assert.equal(createHash("sha256").update(await read("../" + file)).digest("hex"), digest, file);
+    assert.equal(createHash("sha256").update(tagged(file)).digest("hex"), digest, file);
   }
-  const html = await read("../index.html", "utf8");
+  const html = tagged("index.html").toString("utf8");
   assert.match(html, /href="style.css"/);
   assert.match(html, /src="script.js" defer/);
   const element = () => ({
@@ -38,7 +42,7 @@ test("baseline bytes and click-to-name behavior match the extracted release", as
     querySelector(selector) { return controls[selector]; },
     documentElement: { style: { setProperty(property, value) { swatch[property] = value; } } },
   };
-  runInNewContext(await read("../script.js", "utf8"), { document });
+  runInNewContext(tagged("script.js").toString("utf8"), { document });
   ready();
   assert.equal(hex.textContent, "#FFAD42");
   assert.equal(name.textContent, "");

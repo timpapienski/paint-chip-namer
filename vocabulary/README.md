@@ -15,7 +15,7 @@ The converter verifies the supplied record counts, grammatical classes, provenan
 
 The immutable `traditional-v1.0.0/traditional.json` contains the three tables from the tagged baseline. The extraction keeps each list in source order. The parity check compares the original script with the same naming algorithm supplied with parsed JSON, including every RGB color when run with `--all-colors`. The quick test checks a 4,096-color grid and the five anchors.
 
-The generated `grunge-review-1` directory is an immutable single-dimension review bundle. Use a new version directory for any changed output. Traditional, Grunge, Steam Punk, Goth, Oxytocin, and Shared Associative have validated local banks. The combined shared release bank awaits creative acceptance of the revised Shared Perceptual assignments. Include the applicable notices with the release vocabulary files. This review bundle is for development.
+The generated `grunge-review-1` directory is an immutable single-dimension review bundle. Use a new version directory for any changed output. All accepted banks are frozen together in the [v1.1-vocabulary-1 runtime bundle](runtime/v1.1-vocabulary-1). It contains the five dimension files, the accepted combined shared bank, and the source notices. See the [implementation preflight](../docs/v1.1-preflight.md) for the starting conditions.
 
 ## Name diagnostics
 

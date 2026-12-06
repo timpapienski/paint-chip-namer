@@ -12,9 +12,15 @@ For Oxytocin, the pinned WordNet archive has no noun entry for **flying disc** o
 
 Shared Associative includes the five approved sense or spelling changes and the previously approved **vacuum flask** correction. **Gramophone** and **yo-yo** remain in ordinary noun usage. Distinct synonymous entries remain eligible.
 
-The local shared artifact contains the accepted associative pool under `associativeNouns`. The [Shared Perceptual review](../perceptual-targeted-review/README.md) is pending creative acceptance before assembling the combined shared bank.
+The owner granted final creative acceptance for [Shared Perceptual](../perceptual-targeted-review/README.md) and the combined shared bank. All five dimensions and the combined shared bank are staged in [v1.1-vocabulary-1](../../../runtime/v1.1-vocabulary-1). The earlier associative-only staging remains available for provenance.
 
-Reproduce the staged files with:
+Reproduce the frozen bundle from the repository root:
+
+~~~text
+node tools/acquisition/freeze-vocabulary.mjs
+~~~
+
+Pass an output directory followed by `--verify-classifier` to repeat the exhaustive RGB coverage check during conversion. See the [frozen conversion proof](frozen-bundle-proof.json) for byte hashes and counts. The prior individual-bank staging can be reproduced with:
 
 ~~~text
 node tools/acquisition/stage-accepted-vocabulary.mjs vocabulary/review/v1.1-acquisition-review/accepted vocabulary/review/v1.1-acquisition-review/source-notices vocabulary/runtime

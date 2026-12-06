@@ -41,7 +41,7 @@ The owner accepted the exhaustive coverage check for the baseline classifier. Th
 
 The [classifier evidence](../vocabulary/review/v1.1-acquisition-review/classifier-buckets.json) records a witness color and exact RGB population for every reachable bucket. The [technical review](../vocabulary/review/v1.1-acquisition-review/README.md) gives the reproduction commands.
 
-The [targeted Shared Perceptual editorial review](../vocabulary/review/v1.1-acquisition-review/perceptual-targeted-review/README.md) preserves the measured 65-bucket coverage and the minimum of eight entries per exact bucket. The revised assignments await creative acceptance.
+The [targeted Shared Perceptual editorial review](../vocabulary/review/v1.1-acquisition-review/perceptual-targeted-review/README.md) preserves the measured 65-bucket coverage and the minimum of eight entries per exact bucket. The owner granted final creative acceptance to the revised assignments and the combined shared bank. The accepted revision contains 3,317 assignments across 500 entries, 65 exact buckets with 8 to 132 entries each, and all 10 unchanged family fallbacks.
 
 ## Experimental generator acceptance
 
@@ -51,4 +51,4 @@ Development-harness acceptance passed with fixtures for unrestricted, satisfied,
 - Verify a satisfied phonetic preference and an unrestricted fallback. Record requested preferences separately from realized matches.
 - Verify that identical modifier and noun entries are excluded when selecting an unrestricted pair, a phonetic match, or a fallback pair.
 
-Actual-generator acceptance is pending the validated vocabulary banks and v1.1 implementation.
+The frozen banks passed preflight. Actual-generator acceptance is pending v1.1 implementation.

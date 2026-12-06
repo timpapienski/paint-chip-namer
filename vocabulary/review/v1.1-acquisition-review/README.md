@@ -50,4 +50,4 @@ The [owner-approved changes](editorial-decisions-approved.json) retain **earthen
 
 The [source notices](source-notices/README.md) reconcile the original package notices against the pinned WordNet and CMUdict data. The accepted exhaustive classifier measurements are also recorded in the [project acceptance documentation](../../../docs/acceptance.md).
 
-Goth, Oxytocin, and Shared Associative are creatively accepted and [staged locally](accepted/README.md). The separate [Shared Perceptual targeted review](perceptual-targeted-review/README.md) is pending final creative acceptance.
+Goth, Oxytocin, and Shared Associative are creatively accepted and [staged locally](accepted/README.md). The owner granted final creative acceptance to the [Shared Perceptual reassignment](perceptual-targeted-review/README.md) and the combined shared bank. See the [frozen bundle](../../runtime/v1.1-vocabulary-1) and [final acceptance record](accepted/final-creative-acceptance.json).

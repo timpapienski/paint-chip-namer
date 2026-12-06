@@ -1,10 +1,10 @@
 # Shared Perceptual targeted editorial review
 
-**Proposed for final creative acceptance.** This pass preserves the submitted 500-word lexicon. It reviews the four flagged examples and similar patterns, including color attributed to entire shops or venues, objects assigned all moods of a single hue, and vivid assignments for materials whose typical cues are muted, pale, or neutral.
+**Final creative acceptance granted.** This pass preserves the submitted 500-word lexicon. It reviews the four flagged examples and similar patterns, including color attributed to entire shops or venues, objects assigned all moods of a single hue, and vivid assignments for materials whose typical cues are muted, pale, or neutral.
 
 The [reassignment ledger](perceptual-reassignment-proof.json) lists each change and its reason. Across 49 existing entries, the proposal removes 240 exact-bucket memberships and adds eight. It preserves hue-neutral and tactile fallback vocabulary. The 500 source records and original pronunciation records remain intact.
 
-| Check | Submitted | Proposed |
+| Check | Submitted | Accepted |
 | --- | ---: | ---: |
 | Unique modifiers | 500 | 500 |
 | Reachable exact buckets covered | 65 of 65 | 65 of 65 |
@@ -44,4 +44,4 @@ Reproduce after running the existing pinned-source audit:
 node tools/acquisition/review-perceptual-assignments.mjs <audit-output>/perceptual-normalized.json vocabulary/review/v1.1-acquisition-review/classifier-buckets.json vocabulary/review/v1.1-acquisition-review/perceptual-targeted-review/perceptual-reassignments.json <review-output>
 ~~~
 
-The proposed assignments remain in the review area. The published application and runtime architecture are outside this review.
+The accepted assignments are frozen in the [combined shared bank](../../../runtime/v1.1-vocabulary-1/shared.json). The full [conversion proof](../accepted/frozen-bundle-proof.json) records the byte hashes for the local staged bundle.

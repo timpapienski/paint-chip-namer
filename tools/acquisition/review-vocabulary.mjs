@@ -10,7 +10,7 @@ import { readTaggedScript } from "../extract-traditional.mjs";
 const read = async file => JSON.parse(await readFile(file, "utf8"));
 const sha = bytes => createHash("sha256").update(bytes).digest("hex");
 
-function enumerateClassifier() {
+export function enumerateClassifier() {
   const global = {};
   compileFunction(readTaggedScript(), ["globalThis", "document"])(global, undefined);
   const bytes = Array.from({ length: 256 }, (_, value) => value.toString(16).toUpperCase().padStart(2, "0"));
