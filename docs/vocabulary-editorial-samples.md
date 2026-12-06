@@ -1,6 +1,6 @@
 # Vocabulary editorial samples
 
-Each section presents the 50 entries from the submitted review sample in its original order. The grammatical roles and territories were checked against the acquisition records. Shared Perceptual also shows the submitted review bucket. Proposed changes are documented separately from these samples.
+Each section presents 50 entries for creative review. The grammatical roles and territories were checked against the acquisition records. The Oxytocin and Shared Associative samples reflect the approved changes. Shared Perceptual shows one representative bucket per entry. The original CSVs are preserved.
 
 ## Goth
 
@@ -59,9 +59,9 @@ Each section presents the 50 entries from the submitted review sample in its ori
 | 49 | threadbare | Adjective | antique textiles garments |
 | 50 | ashen | Adjective | materials light weather |
 
-## Oxytocin
+## Oxytocin, revised
 
-28 noun entries, 22 modifier (adjective) entries. [Original CSV](../vocabulary/source/oxytocin/submission/editorial_sample_50.csv)
+28 noun entries, 22 adjective entries. Two review slots now show the approved replacements: **earthen** takes the sample slot for **domestic**, and **bygone** takes the sample slot for **out-of-date**. Both original sample words stay in the bank. [Original CSV](../vocabulary/source/oxytocin/submission/editorial_sample_50.csv)
 
 | # | Entry | Grammatical class | Semantic territory |
 |---:|---|---|---|
@@ -92,7 +92,7 @@ Each section presents the 50 entries from the submitted review sample in its ori
 | 25 | viscous | Modifier (adjective) | childhood and discovery |
 | 26 | unironed | Modifier (adjective) | childhood and discovery |
 | 27 | worn | Modifier (adjective) | family and domestic life |
-| 28 | domestic | Modifier (adjective) | family and domestic life |
+| 28 | earthen | Modifier (adjective) | family and domestic life |
 | 29 | intimate | Modifier (adjective) | family and domestic life |
 | 30 | hand-crafted | Modifier (adjective) | family and domestic life |
 | 31 | local | Modifier (adjective) | belonging and community |
@@ -105,7 +105,7 @@ Each section presents the 50 entries from the submitted review sample in its ori
 | 38 | consolatory | Modifier (adjective) | affection and companionship |
 | 39 | old-fashioned | Modifier (adjective) | nostalgia and cultural memory |
 | 40 | antique | Modifier (adjective) | nostalgia and cultural memory |
-| 41 | out-of-date | Modifier (adjective) | nostalgia and cultural memory |
+| 41 | bygone | Modifier (adjective) | nostalgia and cultural memory |
 | 42 | analogue | Modifier (adjective) | nostalgia and cultural memory |
 | 43 | rough | Modifier (adjective) | sensory experience |
 | 44 | hot | Modifier (adjective) | sensory experience |
@@ -173,13 +173,13 @@ Each section presents the 50 entries from the submitted review sample in its ori
 | 49 | cassette tape | Noun adjunct | obsolete | neutral:black |
 | 50 | exhaust | Noun adjunct | circumstance | neutral:black |
 
-## Shared Associative
+## Shared Associative, revised
 
 50 noun entries. [Original CSV](../vocabulary/source/shared-associative/submission/editorial_sample_50.csv)
 
 | # | Entry | Grammatical class | Semantic territory |
 |---:|---|---|---|
-| 1 | thermos | Noun | Domestic life |
+| 1 | vacuum flask | Noun | Domestic life |
 | 2 | turnstile | Noun | Public life |
 | 3 | accordion | Noun | Recreation and culture |
 | 4 | affidavit | Noun | Bureaucracy and institutions |

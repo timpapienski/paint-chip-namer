@@ -1,13 +1,13 @@
 # Vocabulary technical review
 
-The four submissions and their prompts are preserved separately from proposals and runtime previews. The archived [editorial samples](../../../docs/vocabulary-editorial-samples.md) show the exact submitted terms. None of the four inputs has been promoted to the staged runtime directory.
+The four submissions and their prompts are preserved separately from proposals and runtime previews. The [editorial samples](../../../docs/vocabulary-editorial-samples.md) show the words for final creative review. The original submissions remain alongside the corrected interchange.
 
 | Bank | Submitted entries | Unique spellings | Exact CMUdict matches | Verified graph discoveries | Conversion status |
 |---|---:|---:|---:|---:|---|
 | Goth | 1,000 | 1,000 | 665 | 172 | Passes the existing converter. |
 | Oxytocin | 1,000 | 998 | 642 | 229 | Submitted bank fails the uniqueness check. The conditional revision passes. |
 | Shared Perceptual | 500 | 500 | 332 | 38 | Passes projection after canonical key ordering and license reconciliation. |
-| Shared Associative | 1,000 | 1,000 | 896 | 361 | Passes projection as submitted. Editorial and license review remain open. |
+| Shared Associative | 1,000 | 1,000 | 896 | 361 | Passes projection as submitted and with the owner's approved lexical edit. |
 
 Every submitted lexical entry was traced to a pinned OEWN record. The four Oxytocin sense-key differences were reconciled against the exact source spelling and original synset. The pinned CMUdict ARPABET strings, alternate pronunciations, and availability counts match all four submissions. The local lexical index was reused. The package manifests for Goth, Oxytocin, and Shared Perceptual matched every listed file. Shared Associative supplied source fingerprints and the received ZIP hash is recorded.
 
@@ -28,7 +28,7 @@ The supplied key arrays for **brooch** and **misshapen** contain the correct val
 
 The bundle identifies itself as provisional for contextual sense review and interchange acceptance. Its 1,000 distinct nouns cover all 15 declared territories with 59 to 75 entries per territory. There are 487 terms with multiple possible WordNet noun senses, including 30 with eight or more. The chosen senses contain zero repeated synsets. Looking across unselected senses yields 55 overlap groups, including **parlor / sitting room** and **passage / passageway**. These are review leads. Top-level generic words **thing**, **object**, and **information** are absent. Ordinary objects and social circumstances remain represented.
 
-The [proposed editorial changes](editorial-proposals.json) address specific sense drift and a brand-derived term. They replace **column** with **colonnade**, **bill** with **corkage**, and **thermos** with **vacuum flask**. They select better-attested contextual senses for **form**, **bowl**, and **host**. The proposal preserves the noun count and territory counts and introduces zero repeated selected synsets. The original sample remains the basis for review. **Gramophone** and **yo-yo** were flagged for historical-name review, and **squeegee** resolves to a generic tool sense in the source. [Thermos brand history](https://thermos.com/pages/history) · [Library of Congress on the gramophone](https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/)
+The [proposed editorial changes](editorial-proposals.json) address specific sense drift and a brand-derived term. They replace **column** with **colonnade**, **bill** with **corkage**, and **thermos** with **vacuum flask**. They select better-attested contextual senses for **form**, **bowl**, and **host**. The proposal preserves the noun count and territory counts and introduces zero repeated selected synsets. The original sample remains archived with the submission. **Gramophone** and **yo-yo** were flagged for historical-name review, and **squeegee** resolves to a generic tool sense in the source. [Thermos brand history](https://thermos.com/pages/history) · [Library of Congress on the gramophone](https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/)
 
 The [reconciled associative interchange](associative-normalized.json) uses the established Grunge fields and stress-free phonetic keys. Its submitted and conditional projections both produce 1,000 entries in `shared.json` under `associativeNouns`. Preserve the original attribution and supply the [pinned Princeton notice](../../source/steam-punk/wordnet_WNDB_License.txt), which was absent as a separate file in the submission.
 
@@ -44,4 +44,10 @@ node tools/acquisition/review-vocabulary.mjs <audit-output> <preview-output>
 
 The existing converter was used without a schema change. Each projection was reproduced byte for byte. The [conversion proof](conversion-proof.json) records SHA-256 values for the drafts. The [classifier evidence](classifier-buckets.json) includes one RGB witness and the measured population for every exact bucket.
 
-Final runtime staging remains pending editorial acceptance and a decision on the Oxytocin duplicates and proposed Associative edits.
+## Approved revisions and remaining editorial review
+
+The [owner-approved changes](editorial-decisions-approved.json) retain **earthen** and **bygone** as Oxytocin adjectives, reconcile the original sense keys and stress-free rhyme keys, restore source ordering for **brooch** and **misshapen**, and substitute **vacuum flask** for **thermos** in Shared Associative. The Oxytocin and Associative revised interchange files remain in this review directory. All other associative entries, including distinct synonymous expressions, are retained. The five remaining sense or lexical proposals are still open. The [approved-edit conversion proof](approved-edits-proof.json) records the reproducible preview hashes.
+
+The [source notices](source-notices/README.md) reconcile the original package notices against the pinned WordNet and CMUdict data. The accepted exhaustive classifier measurements are also recorded in the [project acceptance documentation](../../../docs/acceptance.md).
+
+Final creative acceptance remains pending before runtime staging.

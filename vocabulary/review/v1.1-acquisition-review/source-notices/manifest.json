@@ -1,0 +1,29 @@
+{
+  "applies_to": [
+    "goth",
+    "oxytocin",
+    "shared-perceptual",
+    "shared-associative"
+  ],
+  "wordnet": {
+    "release": "2025-edition",
+    "commit": "dc343f2683279ecbb13fab4e2fd778d7b162d287",
+    "archive_sha256": "09f8de8c640e461a8e7c57e916fb27fa5a6274ec9c723067a51fc85aa7ad8fbd",
+    "source": "https://github.com/globalwordnet/english-wordnet/tree/2025-edition",
+    "attribution": "Derived from Princeton WordNet under the WordNet License and further developed by the Open English WordNet team under CC BY 4.0.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "cmudict": {
+    "package_version": "1.1.3",
+    "data_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "source": "https://github.com/cmusphinx/cmudict",
+    "attribution": "The Carnegie Mellon Pronouncing Dictionary, Carnegie Mellon University."
+  },
+  "changes": "Editorial selection, lexical provenance reconciliation, phonetic enrichment, and projection of vocabulary into the approved grammatical roles and perceptual buckets.",
+  "files_sha256": {
+    "wordnet_LICENSE.md": "672cc8b5663e8dc74c4b07a9dcf477193853575b119908fd3dc0aeeb60a9dbbb",
+    "wordnet_WNDB_License.txt": "df30ec18fbabcdaf031b79ea026d3e6b959010cffe6dd7be9ac137822175b904",
+    "wordnet_citation.bib": "4a793e057c7c770acf11261ada397ff583275378440b33b4566058f1b03f0af7",
+    "cmudict_LICENSE.txt": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+  }
+}

@@ -79,6 +79,7 @@ async function createDrafts(dir, coverage) {
   const oxytocin = await inputs("oxytocin");
   const oxytocinProposal = await inputs("oxytocin-conditional");
   const associative = await inputs("associative");
+  const associativeRevised = await inputs("associative-revised");
   const associativeProposal = await inputs("associative-conditional");
   const perceptual = await inputs("perceptual");
   const originalOxytocin = () => convertVocabulary("oxytocin", oxytocin.records, oxytocin.counts);
@@ -86,6 +87,7 @@ async function createDrafts(dir, coverage) {
   const gothResult = convertVocabulary("goth", goth.records, goth.counts);
   const oxResult = convertVocabulary("oxytocin", oxytocinProposal.records, oxytocinProposal.counts);
   const assocResult = convertVocabulary("associative", associative.records, associative.counts);
+  const assocRevised = convertVocabulary("associative", associativeRevised.records, associativeRevised.counts);
   const assocProposal = convertVocabulary("associative", associativeProposal.records, associativeProposal.counts);
   const perception = verifyPerceptual(coverage, perceptual);
   return {
@@ -93,10 +95,11 @@ async function createDrafts(dir, coverage) {
       "goth.json": gothResult.bank,
       "oxytocin-conditional.json": oxResult.bank,
       "shared.json": { perceptualModifiers: perception.pools, associativeNouns: assocResult.bank.nouns },
+      "shared-approved-edits.json": { perceptualModifiers: perception.pools, associativeNouns: assocRevised.bank.nouns },
       "shared-conditional.json": { perceptualModifiers: perception.pools, associativeNouns: assocProposal.bank.nouns },
     },
     stats: { goth: gothResult.summary, oxytocinConditional: oxResult.summary, perceptual: perception.stats,
-      associative: assocResult.summary, associativeConditional: assocProposal.summary },
+      associative: assocResult.summary, associativeApprovedEdits: assocRevised.summary, associativeConditional: assocProposal.summary },
   };
 }
 

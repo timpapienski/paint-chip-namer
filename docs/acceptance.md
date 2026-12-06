@@ -26,6 +26,21 @@ The regular development test suite checks a 4,096-color grid and the anchors and
 node --test tools/development.test.mjs
 ```
 
+## Shared Perceptual classifier coverage
+
+The owner accepted the exhaustive coverage check for the baseline classifier. The development verifier ran **all 16,777,216 RGB inputs** through the tagged application classifier and compared its output to the Shared Perceptual bucket index.
+
+| Measurement | Result |
+| --- | ---: |
+| Reachable exact buckets covered | 65 of 65 |
+| Chromatic family and mood buckets | 60 |
+| Neutral lightness buckets | 5 |
+| Vocabulary entries per exact bucket | 8 to 130 |
+| Chromatic family fallbacks | 10, each with the same 116 modifiers |
+| Total bucket assignments | 3,549 across 500 entries |
+
+The [classifier evidence](../vocabulary/review/v1.1-acquisition-review/classifier-buckets.json) records a witness color and exact RGB population for every reachable bucket. The [technical review](../vocabulary/review/v1.1-acquisition-review/README.md) gives the reproduction commands.
+
 ## Experimental generator acceptance
 
 Development-harness acceptance passed with fixtures for unrestricted, satisfied, and fallback outcomes and for rejecting identical lexical pairs. During v1.1 acceptance, repeat these checks using traces from the actual generator for Grunge, Goth, Oxytocin, and Steam Punk.
