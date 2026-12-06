@@ -3,3 +3,4 @@ style.css -text
 script.js -text
 vocabulary/source/** -text
 vocabulary/runtime/** -text
+vocabulary/review/v1.1-acquisition-review/source-notices/* -text
