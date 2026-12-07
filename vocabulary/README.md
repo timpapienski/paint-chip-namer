@@ -1,6 +1,16 @@
 # Vocabulary development
 
-`source/grunge/` preserves the supplied Grunge interchange JSON, CSV, review sample, counts, licenses, citation, and acquisition materials. The supplied Python scripts and seed list are acquisition provenance. They were preserved as supplied and were not executed; their original paths and dependencies are documented in the package. The actual acquisition prompts were outside the archive. WordNet record references and pinned source fingerprints come from the supplied provenance.
+`source/grunge/` preserves the supplied Grunge interchange JSON, CSV, review sample, counts, licenses, citation, scripts, and editorial seeds. The supplied scripts and seed list were preserved as acquisition provenance. WordNet record references and pinned source fingerprints come from the supplied provenance. The original Grunge acquisition prompt is unavailable. The preserved methodology describes the process used to acquire and verify the bank. [Grunge provenance and methodology](source/grunge/README.md)
+
+## Original acquisition prompts
+
+- [Goth](source/goth/acquisition-prompt.txt)
+- [Oxytocin](source/oxytocin/acquisition-prompt.txt)
+- [Steam Punk](source/steam-punk/acquisition_prompt.md)
+- [Shared Associative](source/shared-associative/acquisition-prompt.txt)
+- [Shared Perceptual](source/shared-perceptual/acquisition-prompt.txt)
+
+Traditional uses the vocabulary preserved from the `v1.0.0` baseline.
 
 From the repository root, run:
 

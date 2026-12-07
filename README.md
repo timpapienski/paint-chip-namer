@@ -1,19 +1,27 @@
 # Paint Fiction
 
-Paint Fiction explores how color and language can evoke memory and imagination through deterministic paint naming.
+**Every color is a story you already know.**
 
-## v1.1
+A deterministic color-naming experiment in constrained serendipity.
 
-Serve the repository root over HTTP and open `index.html`. Any static file server that serves JavaScript modules and JSON works. For example, with Python installed, run `python -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`.
+Choose a color and one of five creative dimensions. Traditional is the default, followed by Grunge, Goth, Oxytocin, and Steam Punk. The name updates as either selection changes. Paint Fiction generates names in the browser with the frozen vocabulary shipped alongside the app. [Try the production demo](https://paint-chip-namer-tim.s3.us-west-2.amazonaws.com/index.html)
 
-Choose a color and a dimension. The name updates as either selection changes. Traditional is the default, followed by Grunge, Goth, Oxytocin, and Steam Punk. The browser uses the frozen vocabulary served with the app and generates names locally.
+## Project history
 
-See the [acceptance methodology and results](docs/acceptance.md) for the exhaustive RGB comparison, experimental generator diagnostics, and browser checks.
+- The original **two-hour proof of concept** explored deterministic paint naming. The `v1.0.0` tag preserves the standalone Paint Chip Namer baseline.
+- **Product discovery and vocabulary preparation** defined the five dimensions and the naming rules, then sourced, reviewed, converted, and froze the vocabulary. [Acquisition and vocabulary records](vocabulary/README.md)
+- The subsequent **v1.1 engineering sprint** implemented and verified the accepted design in **11 minutes 58 seconds**. Traditional matched all **16,777,216** baseline RGB results. The cosmetic corrections and production release followed the sprint. [Engineering acceptance](docs/acceptance.md) · [Post-sprint corrections](docs/v1.1-post-sprint-cosmetics.md) · [v1.1.0 release](docs/releases/v1.1.0.md)
 
-## v1.0.0 baseline
+## Run locally
 
-Open `index.html` in a browser, choose a color, and select **Name the Color**. The baseline retains the original Paint Chip Namer title and interaction. It runs locally without a build step, external requests, or additional dependencies.
+Serve the repository root over HTTP with a static file server that serves JavaScript modules and JSON. With Python available, run this command from the repository root.
 
-The three runtime files were extracted byte for byte from `codex-sandbox` commit `bc8fa4672c037da7a34655e31bde908b8abb9da4`, historically labeled “v2.0 mobile responsive, moved to S3 on AWS”. This is the first standalone release of the recovered application.
+```text
+python -m http.server 8000 --bind 127.0.0.1
+```
 
-The original application code is available under the [MIT License](LICENSE).
+Open the local app in your browser. [Local app](http://127.0.0.1:8000/)
+
+## Licensing
+
+The original application code is MIT-licensed. The vocabulary includes separately attributed data from Open English WordNet, Princeton WordNet, and the Carnegie Mellon Pronouncing Dictionary. [MIT application license](LICENSE) · [Vocabulary source notices](vocabulary/runtime/v1.1-vocabulary-1/notices.json)

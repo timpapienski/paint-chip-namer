@@ -1,0 +1,232 @@
+{
+  "release": "v1.1.0",
+  "bucket": "paint-chip-namer-tim",
+  "region": "us-west-2",
+  "productionUrl": "https://paint-chip-namer-tim.s3.us-west-2.amazonaws.com/index.html",
+  "stagingUrl": "https://paint-chip-namer-tim.s3.us-west-2.amazonaws.com/staging/v1.1/index.html",
+  "applicationCommit": "f59cd5ca63fafb262deebb4059f569348e412c09",
+  "engineeringCheckpoint": "48c6616d3cbc709c5d15f9ae166b4da563cc864a",
+  "engineeringSprintDuration": "00:11:58",
+  "vocabularyBundle": "v1.1-vocabulary-1",
+  "verificationComplete": true,
+  "stagingUnchanged": true,
+  "accessUnchanged": true,
+  "rollback": {
+    "gitTag": "v1.0.0",
+    "gitCommit": "626b1a8f24f44ef6e1aed48c94082caa0c9e1ebc",
+    "objects": [
+      {
+        "key": "style.css",
+        "bytes": 4509,
+        "sha256": "3c9230dcb6600e01dcbfb0320aa305ed41e85fc2cae3abae3d28e33443338278",
+        "contentType": "text/css",
+        "cacheControl": null,
+        "etag": "\"7223624b0fe8194072e1a7bd9d07f5b5\"",
+        "httpsStatus": 200,
+        "restoreArguments": [
+          "--content-type",
+          "text/css",
+          "--server-side-encryption",
+          "AES256"
+        ],
+        "savedGitPath": "style.css"
+      },
+      {
+        "key": "script.js",
+        "bytes": 11559,
+        "sha256": "b8c26d7bcedcdf7faf6be12087c04a295c0b7a73a3556207a9358bdb9bbe9aef",
+        "contentType": "text/javascript",
+        "cacheControl": null,
+        "etag": "\"d84ea8d0b7a10bebf91cee949feaac4c\"",
+        "httpsStatus": 200,
+        "restoreArguments": [
+          "--content-type",
+          "text/javascript",
+          "--server-side-encryption",
+          "AES256"
+        ],
+        "savedGitPath": "script.js"
+      },
+      {
+        "key": "index.html",
+        "bytes": 1236,
+        "sha256": "1dfba7c0943265fdcd63ab5050075ec1679453da79abba3bc11c9e19a8bb1862",
+        "contentType": "text/html",
+        "cacheControl": null,
+        "etag": "\"8d5a8cd57b404e079e298569e472fb9b\"",
+        "httpsStatus": 200,
+        "restoreArguments": [
+          "--content-type",
+          "text/html",
+          "--server-side-encryption",
+          "AES256"
+        ],
+        "savedGitPath": "index.html"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "key": "vocabulary/runtime/v1.1-vocabulary-1/traditional.json",
+      "bytes": 5884,
+      "sha256": "09d302adb5425d0f373224962e634c528a4a7468e726bd5f7c842c7e627b8b81",
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "etag": "\"f6dbb4360f5ed6f2a47bec0fab34f1ed\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/vocabulary/runtime/v1.1-vocabulary-1/traditional.json",
+      "conditionalHttpsStatus": null
+    },
+    {
+      "key": "vocabulary/runtime/v1.1-vocabulary-1/grunge.json",
+      "bytes": 72587,
+      "sha256": "ccc0d20a06153a6e557315f99b412beddd1bad3b3e2714715cd326786a3748cc",
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "etag": "\"5a61f4933b3940d824208947816bf2ff\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/vocabulary/runtime/v1.1-vocabulary-1/grunge.json",
+      "conditionalHttpsStatus": null
+    },
+    {
+      "key": "vocabulary/runtime/v1.1-vocabulary-1/goth.json",
+      "bytes": 77309,
+      "sha256": "36349a18ff04b395c5c2a65e20b8def11a4268a8ca91917ae6907ff5fd409452",
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "etag": "\"84cc92bd16a7726087c0ebdc16baef05\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/vocabulary/runtime/v1.1-vocabulary-1/goth.json",
+      "conditionalHttpsStatus": null
+    },
+    {
+      "key": "vocabulary/runtime/v1.1-vocabulary-1/oxytocin.json",
+      "bytes": 73970,
+      "sha256": "c3afcbe91a9f0b273e0b2c4d9283b426fafd301c965f5e1ea06c79c94df3e72f",
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "etag": "\"4f5a65558d5e4431dc1cf47c0861e586\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/vocabulary/runtime/v1.1-vocabulary-1/oxytocin.json",
+      "conditionalHttpsStatus": null
+    },
+    {
+      "key": "vocabulary/runtime/v1.1-vocabulary-1/steam-punk.json",
+      "bytes": 83890,
+      "sha256": "7f3a59ebd0abb189e08bef7817e80610b7eda04756c4b19b8cfb2dc1778e9757",
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "etag": "\"d835b8cedccdbe516b59031dcfeb7757\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/vocabulary/runtime/v1.1-vocabulary-1/steam-punk.json",
+      "conditionalHttpsStatus": null
+    },
+    {
+      "key": "vocabulary/runtime/v1.1-vocabulary-1/shared.json",
+      "bytes": 213576,
+      "sha256": "3b9d35e1452c03145143bfadae83690aa90df643b3378a7c7b5df80e5a031bfa",
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "etag": "\"20f01295245ed3a0fa98e32ee662a952\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/vocabulary/runtime/v1.1-vocabulary-1/shared.json",
+      "conditionalHttpsStatus": null
+    },
+    {
+      "key": "vocabulary/runtime/v1.1-vocabulary-1/notices.json",
+      "bytes": 24930,
+      "sha256": "f7140fb81623d86d2d0bcbd4b27d4f0c5972705f24bab2def26745efcaaefe9b",
+      "contentType": "application/json",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "etag": "\"d776ec6236ce79ebb6efda7e86ef3d11\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/vocabulary/runtime/v1.1-vocabulary-1/notices.json",
+      "conditionalHttpsStatus": null
+    },
+    {
+      "key": "naming.mjs",
+      "bytes": 7938,
+      "sha256": "173f506748067e87bbb8ebcaa1b7d3bb5eaf2d6425c5d7cfcb0058c915dba1ca",
+      "contentType": "text/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "etag": "\"faf09eabeca33297b920567980bb5df3\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/naming.mjs",
+      "conditionalHttpsStatus": 304
+    },
+    {
+      "key": "style.css",
+      "bytes": 4410,
+      "sha256": "989bf2af5b639254be18f7eedc4577c2e030c9ea2adac8c8a780f8e1b57775a3",
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "etag": "\"abc51bb80645a0a8d16d66739e0cef4e\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/style.css",
+      "conditionalHttpsStatus": 304
+    },
+    {
+      "key": "script.js",
+      "bytes": 2281,
+      "sha256": "38c5b4d9719acfaf6e639137d80beb9c0af360df88d5dbddc7ab22786bcd31ee",
+      "contentType": "text/javascript; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "etag": "\"9bb27b51f670cfaa79244cb3df33dbc6\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/script.js",
+      "conditionalHttpsStatus": 304
+    },
+    {
+      "key": "index.html",
+      "bytes": 1511,
+      "sha256": "2523047026917358479f08369240c1fa46835089e78915251f9e59d640803cb9",
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "etag": "\"d99b7ae888dd8e163209bb9c92118066\"",
+      "httpsStatus": 200,
+      "sourceKey": "staging/v1.1/index.html",
+      "conditionalHttpsStatus": 304
+    }
+  ],
+  "verifiedAtUtc": "2026-12-07T22:14:43.747Z",
+  "browserSmoke": {
+    "chrome": "Chrome/158.0.8127.108",
+    "viewports": [
+      {
+        "width": 1280,
+        "height": 800,
+        "mobile": false
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "mobile": true
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "mobile": true
+      }
+    ],
+    "title": "Paint Fiction",
+    "compactHeading": true,
+    "runtimeAssetsLoaded": 10,
+    "https": true,
+    "names": {
+      "traditional": "Pencil Smudge",
+      "grunge": "Muffled Jury",
+      "goth": "Uncanny Cadaver",
+      "oxytocin": "Typewriter Tomato",
+      "steam-punk": "Alloy Apprenticeship"
+    },
+    "uncaughtExceptions": 0
+  },
+  "acceptance": {
+    "engineering": "granted",
+    "humanExperiential": "granted",
+    "physicalMobile": "granted",
+    "finalVisual": "granted",
+    "productionRelease": "authorized",
+    "postSprintCosmetics": "docs/v1.1-post-sprint-cosmetics.md"
+  }
+}

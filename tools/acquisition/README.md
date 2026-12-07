@@ -4,7 +4,7 @@
 
 The index checks the original archive's SHA-256 on every run. A new cache is written on a cold run when a cache path is supplied. The bundled Steam Punk validation measured 41.85 seconds for a fresh source parse and 2.03 seconds for loading the cache. The final acquisition files were byte-identical across both runs.
 
-On the acquisition workstation, the cache is available at `%LOCALAPPDATA%\PaintFiction\lexical-index\oewn-2025-index-v1.json.gz`. Pass its path to `WordNet(archive, cache)` in another acquisition script. The pinned source archive is still required. Use Python 3.12 and PyYAML 6.0.2 with libyaml. The cache is local and can be regenerated from the pinned archive.
+Choose a local cache path and pass it to `WordNet(archive, cache)` in an acquisition script. Use the pinned source archive, Python 3.12, and PyYAML 6.0.2 with libyaml. The cache can be regenerated from the archive.
 
 ## Steam Punk reproduction
 

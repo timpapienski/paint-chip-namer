@@ -1,5 +1,27 @@
 # Acceptance methodology and results
 
+## v1.1 engineering sprint closeout
+
+Engineering acceptance was granted on December 6, 2026. The timed sprint closed at **11 minutes 58 seconds** against its original **60-minute** budget, with **48 minutes 2 seconds** unused.
+
+| Record | Accepted result |
+| --- | --- |
+| Starting commit | `3472851cee6d66941069527d8bbb4d20224a7234` |
+| Engineering acceptance checkpoint | Local tag `v1.1-engineering-accepted` at `48c6616d3cbc709c5d15f9ae166b4da563cc864a` |
+| Vocabulary bundle | `v1.1-vocabulary-1`, all seven files matched their frozen SHA-256 hashes |
+| Development suite | 10 passed, 0 failed in 60.45 seconds with exhaustive parity enabled |
+| Traditional parity | 16,777,216 RGB inputs, 0 mismatches in 58.42 seconds |
+| Experimental naming | 16,400 cases across four dimensions, 5,601 satisfied phonetic requests, and 4 verified fallbacks |
+| Chrome 158 browser acceptance | 1 passed, 0 failed in 6.01 seconds across 1280 × 800 desktop and 390 × 844 and 320 × 568 emulated mobile viewports |
+| Outstanding defects or specification deviations | None reported |
+| Human experiential acceptance | Granted after desktop and physical mobile review |
+| Final visual acceptance | Granted after review of the post-sprint corrections on staging |
+| Production release authorization | Granted |
+
+For `#808080`, the accepted run reported **Pencil Smudge** (Traditional), **Muffled Jury** (Grunge), **Uncanny Cadaver** (Goth), **Typewriter Tomato** (Oxytocin), and **Alloy Apprenticeship** (Steam Punk). Grunge `#CBF9BA` produced **Pasty Grease** when its exact-rhyme request used the unrestricted fallback.
+
+The [post-sprint cosmetic record](v1.1-post-sprint-cosmetics.md) and [production release record](releases/v1.1.0.md) document the work after the timed sprint.
+
 ## Traditional naming parity
 
 The `v1.0.0` tag provides the reference browser script. The release verifier compares that script with the v1.1 browser's generator using the frozen Traditional JSON. It compares the exact generated name for every six-digit RGB color from `#000000` to `#FFFFFF`.
